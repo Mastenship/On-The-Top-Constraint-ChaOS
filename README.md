@@ -88,6 +88,16 @@ The paper uses the long-horizon player-character role as a motivating case — n
 
 ---
 
+## The Measurement Problem at the Mutation Boundary
+
+**[Full paper: The Measurement Problem at the Mutation Boundary — Observability, Epistemic Attribution, and Longitudinal Evaluation of Opaque Generative Systems](The%20Measurement%20Problem%20at%20the%20Mutation%20Boundary.md)**
+
+This methodological companion to the research agenda asks the next question: once a mutation boundary is governed, how could an independent investigator know whether that governance actually works across time? Short-horizon task success, formally legal transactions, and well-formed audit prose can coexist with cumulative drift, unresponsiveness to evidence, or wrongful refusal of warranted change.
+
+The paper distinguishes observation, measurement, evaluation, and causal explanation; ties each measurement claim to the distinctions the retained record actually preserves; and proposes a comparative protocol spanning ingress and egress, with candidate measures such as epistemic promotion integrity, correction latency, wrongful suppression, and biased governed drift. It compares architectures by function rather than by vocabulary, so its general argument stands independently of OTTC. Within OTTC the invariants remain mandatory, while their implementation is domain-specific; the Semantic Abacus is OTTC's proposed downstream measurement instrument, explained in [Bridging Document 06](BRIDGING_DOCUMENTS/06%20The%20Semantic%20Abacus%20From%20Governed%20Meaning%20to%20Longitudinal%20Measurement.md). The paper proposes tests; it does not report results.
+
+---
+
 ## OTTC and the Governance of Opaque Generative Systems
 
 **[Full document: OTTC and the Governance of Opaque Generative Systems](OTTC%20and%20the%20Governance%20of%20Opaque%20Generative%20Systems.md)**
@@ -235,6 +245,9 @@ Honest scope is what separates a framework from a promise.
 The Mutation Boundary Problem - A Research Agenda for Stateful Opaque Generative Systems/
                               — Abstract plus nine numbered research-agenda chapters,
                                 including the ingress boundary and test proposals
+The Measurement Problem at the Mutation Boundary.md
+                              — Methodological companion: observability, epistemic
+                                attribution, and longitudinal evaluation
 OTTC and the Governance of Opaque Generative Systems.md
                               — Philosophical foundation: authorization vs. mechanism,
                                 vantage-relative opacity, and epistemically typed error
@@ -243,19 +256,20 @@ OTTC/                         — Kernel, proper-use scope, assay gate, DSL, bui
 CHARACTER_OPERATING_SYSTEM/   — 70-file ChaOS narrative architecture in seven layers
 AUDIENCE_RENDERINGS/          — Renderings for researchers, developers, game masters,
                                 and enterprise governance readers
-BRIDGING_DOCUMENTS/           — Five focused bridges from construction to research
+BRIDGING_DOCUMENTS/           — Six focused bridges from construction to research
 LICENSE                       — CC BY-NC 4.0
 ```
 
 ### Reading Guide to the Bridging Documents
 
-The five bridges complement rather than replace OTTC's qualification and build documents:
+The six bridges complement rather than replace OTTC's qualification and build documents:
 
 1. **[01 — Substrate Physics](BRIDGING_DOCUMENTS/01%20Substrate%20Physics%20The%20Geometric%20Language%20of%20Governance%20Coupling.md)** — A geometric vocabulary for model-relative constraint effects; where empirical tests must qualify the metaphor.
 2. **[02 — Producing a Square](BRIDGING_DOCUMENTS/02%20Producing%20a%20Square%20A%20Method%20Demonstration.md)** — The historically square-first construction method, explicit domain authority, and failures such as tacit completion.
 3. **[03 — Federated Governance](BRIDGING_DOCUMENTS/03%20Federated%20Governance%20and%20the%20Multi-Disciplinary%20Cognitive%20Substrate.md)** — How two sovereign squares might exchange authorized, admissible information; a proposed two-authority design, not a validated build.
 4. **[04 — The Future of Domain Expertise](BRIDGING_DOCUMENTS/04%20Mutation%20Boundary%20Governance%20and%20the%20Future%20of%20Domain%20Expertise.md)** — Constitutional authorship, reuse, local maintenance, and supervised apprenticeship, without a net-employment prediction.
 5. **[05 — Layer Distinction](BRIDGING_DOCUMENTS/05%20Layer%20Distinction%20How%20Interpretability%20and%20Boundary%20Governance%20Compose.md)** — Interpretability as mechanistic evidence rather than automatic authorization, with invariant 10 governing epistemic claims from both behavioral and interior methods.
+6. **[06 — The Semantic Abacus](BRIDGING_DOCUMENTS/06%20The%20Semantic%20Abacus%20From%20Governed%20Meaning%20to%20Longitudinal%20Measurement.md)** — How governed semantic events become longitudinal measurements: the model proposes semantic beads, governance adjudicates their movement, and a downstream deterministic instrument measures the retained history; an explanation of OTTC 09's contract and OTTC 10's tests, not a validated instrument.
 
 For practitioners building a new machine, start with [OTTC 04 — Qualification Range](OTTC/04_OTTC_QUALIFICATION_RANGE.txt) and follow [OTTC 06 — Build SOP](OTTC/06_OTTC_BUILD_OUR_OWN_MACHINE_SOP.txt); neither bridge-document review nor model agreement substitutes for the prescribed pre-build gate.
 
