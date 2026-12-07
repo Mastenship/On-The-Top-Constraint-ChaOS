@@ -35,6 +35,10 @@ The pillars made an early ChaOS of roughly 35 files possible, with GLM 4.6 among
 
 The initial project took roughly nine months of spare-time work alongside full-time employment and less than $500 out of pocket as reported by the author. About six months went into learning the substrate through unsuccessful approaches; ChaOS construction and the subsequent extraction of OTTC accelerated after the Three Pillars. The later philosophical framing and research agenda made the broader implications explicit. This is a history of disciplined human–LLM collaboration, not evidence that every candidate invariant has already passed a qualification assay.
 
+In a retrospective conversation on December 7, 2026, the author described working with more than 25 LLMs across model families as cognitive lenses, mirrors, and prosthetics since February 2025. He recalled that reading the GLM 4.6 model card on Venice AI after the failure of the numerical approaches catalyzed his recognition of the Three Pillars and of differentiated COT processes as an abstraction of his existing collaborative environment. The Semantic Abacus was also an early architectural intuition — meaning-bearing beads moving along rods — that emerged from the pillars and solidified during the exploration of governance, rather than originating only as a later measurement instrument. These are retrospective recollections, not independently verified dates or experimental findings.
+
+**[The Recursive Constitution — Human–LLM Collaboration as Both the Method and Object of Architectural Discovery](BRIDGING_DOCUMENTS/07%20The%20Recursive%20Constitution.md)** (Bridging Document 07) examines how the collaborative practice that produced ChaOS became abstracted into its architecture, how constitutional discovery led to OTTC, and how those discoveries subsequently refined the author's own working ethics. This reflective methodological case study complements the construction history in Document 02 and the measurement contract in Document 06; it acknowledges the LLM collaborators and distinguishes recollection, documented architecture, analytical interpretation, and empirical validation.
+
 ---
 
 ## The Mutation Boundary Problem
@@ -256,13 +260,13 @@ OTTC/                         — Kernel, proper-use scope, assay gate, DSL, bui
 CHARACTER_OPERATING_SYSTEM/   — 70-file ChaOS narrative architecture in seven layers
 AUDIENCE_RENDERINGS/          — Renderings for researchers, developers, game masters,
                                 and enterprise governance readers
-BRIDGING_DOCUMENTS/           — Six focused bridges from construction to research
+BRIDGING_DOCUMENTS/           — Seven focused bridges from construction to research
 LICENSE                       — CC BY-NC 4.0
 ```
 
 ### Reading Guide to the Bridging Documents
 
-The six bridges complement rather than replace OTTC's qualification and build documents:
+The seven bridges complement rather than replace OTTC's qualification and build documents:
 
 1. **[01 — Substrate Physics](BRIDGING_DOCUMENTS/01%20Substrate%20Physics%20The%20Geometric%20Language%20of%20Governance%20Coupling.md)** — A geometric vocabulary for model-relative constraint effects; where empirical tests must qualify the metaphor.
 2. **[02 — Producing a Square](BRIDGING_DOCUMENTS/02%20Producing%20a%20Square%20A%20Method%20Demonstration.md)** — The historically square-first construction method, explicit domain authority, and failures such as tacit completion.
@@ -270,6 +274,7 @@ The six bridges complement rather than replace OTTC's qualification and build do
 4. **[04 — The Future of Domain Expertise](BRIDGING_DOCUMENTS/04%20Mutation%20Boundary%20Governance%20and%20the%20Future%20of%20Domain%20Expertise.md)** — Constitutional authorship, reuse, local maintenance, and supervised apprenticeship, without a net-employment prediction.
 5. **[05 — Layer Distinction](BRIDGING_DOCUMENTS/05%20Layer%20Distinction%20How%20Interpretability%20and%20Boundary%20Governance%20Compose.md)** — Interpretability as mechanistic evidence rather than automatic authorization, with invariant 10 governing epistemic claims from both behavioral and interior methods.
 6. **[06 — The Semantic Abacus](BRIDGING_DOCUMENTS/06%20The%20Semantic%20Abacus%20From%20Governed%20Meaning%20to%20Longitudinal%20Measurement.md)** — How governed semantic events become longitudinal measurements: the model proposes semantic beads, governance adjudicates their movement, and a downstream deterministic instrument measures the retained history; an explanation of OTTC 09's contract and OTTC 10's tests, not a validated instrument.
+7. **[07 — The Recursive Constitution](BRIDGING_DOCUMENTS/07%20The%20Recursive%20Constitution.md)** — A reflective methodological case study of how human–LLM collaboration became architecture, exposed constitutional requirements, and recursively refined the author's working ethics; includes the early Semantic Abacus conception and a provenance appendix, not an empirical validation report.
 
 For practitioners building a new machine, start with [OTTC 04 — Qualification Range](OTTC/04_OTTC_QUALIFICATION_RANGE.txt) and follow [OTTC 06 — Build SOP](OTTC/06_OTTC_BUILD_OUR_OWN_MACHINE_SOP.txt); neither bridge-document review nor model agreement substitutes for the prescribed pre-build gate.
 
