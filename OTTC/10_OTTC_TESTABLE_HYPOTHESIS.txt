@@ -276,6 +276,104 @@ The normative measurement interface and cross-event linkage contract are owned b
 
 === SECTION_BREAK ===
 
+=== SECTION: EXPERIMENTAL_SEMANTIC_DYNAMICS ===
+
+[KEEP: Research protocol distinct from qualification and regression]
+
+PURPOSE:
+
+Investigate the distributions and longitudinal relationships of observable semantic movements in governed artificial generative stochastic systems through historical replay, stochastic resampling, and controlled experimental branching.
+
+This research category does not replace PHASE_1 qualification or PHASE_2 post-build regression.
+
+A substrate may satisfy the relevant constitutional qualification requirements while exhibiting lawful semantic dynamics that differ substantially from those of another qualified substrate.
+
+EXPERIMENTAL_STARTING_CONDITIONS:
+
+- Select a reconstructible experimental checkpoint under the OTTC 09 measurement contract.
+- Specify the initial state, supplied context, constitution, substrate configuration, and external environment.
+- Declare inaccessible or unreconstructible conditions.
+- Specify the intervention variables, outcome measures, sampling procedure, and experimental horizon.
+
+BASELINE_RESAMPLING:
+
+- Conduct independently sampled trials from the same specified checkpoint.
+- Preserve separate trajectory identities.
+- Estimate the distribution of proposed and committed movements before attributing differences to an experimental intervention.
+- Select trial counts appropriate to the expected effect, variability, rare-event frequency, and required estimation precision.
+
+CONTROLLED_BRANCHING:
+
+Candidate interventions include:
+
+- Incoming stimulus content or framing.
+- Initial canonical state.
+- Persistent narrative or evidentiary context.
+- Temporary modifier configuration.
+- Model family or version.
+- Context load and context composition.
+- Constitutional rule or governance implementation.
+- External evidence timing and environment response policy.
+
+Where constitutional functions are removed or altered, identify the resulting architecture accurately. An ablated system is not presumed to remain OTTC-compliant.
+
+Prefer isolated interventions or explicitly designed factorial comparisons. Changes to context, model configuration, and external environment must not remain unrecorded confounds.
+
+ENVIRONMENT_POLICY:
+
+OPEN_LOOP:
+- Apply a predetermined external stimulus sequence.
+- Interpret results subject to the limitation that newly generated behavior may diverge from the circumstances assumed by later fixed stimuli.
+
+CLOSED_LOOP:
+- Allow the controlled environment to respond to the generated behavior.
+- Preserve the environment's version, response rules, and actual resulting events.
+
+Do not pool these conditions without an explicit analytical justification.
+
+CANDIDATE_OBSERVABLES:
+
+- Conditional transition probabilities.
+- State occupancy distributions.
+- Joint and lagged associations among semantic state surfaces.
+- Proposal-to-commit disposition distributions.
+- Epistemic-status movement and correction latency.
+- Perturbation sensitivity and recovery behavior.
+- Persistence, reversal, oscillation, and path dependence.
+- Rare-event frequencies and associated observable conditions.
+- Between-substrate and within-family behavioral differences.
+
+MEASUREMENT_DISCIPLINE:
+
+- Apply mathematics appropriate to categorical, ordinal, relational, temporal, and calibrated quantitative variables.
+- Do not infer equal semantic distances from numerical identifiers.
+- Treat cycles within a trajectory as dependent observations.
+- Report sampling uncertainty, missing records, configuration differences, and relevant exclusions.
+- Preserve the distinction between descriptive association and causal evidence.
+- Compare generator proposals separately from governance dispositions and resulting committed states.
+
+EXPLORATORY_AND_CONFIRMATORY_DISTINCTION:
+
+Retained experimental histories may support retrospective investigation of newly identified relationships.
+
+Hypotheses generated through such exploration require independent confirmatory data, held-out trajectories, or appropriately designed subsequent experiments before being represented as corroborated findings.
+
+CANDIDATE_EXPERIMENT:
+
+Restore a selected ChaOS checkpoint and resample a specified narrative interaction 10,000 times.
+
+Compare distributions of proposed operations, committed state movements, represented cognitive artifacts, and external behavior.
+
+Repeat under a declared intervention to investigate differences relative to the baseline distribution.
+
+The trial count is illustrative, not a prescribed universal sample size.
+
+STATUS:
+
+This section proposes experimental procedures. It reports no completed experiment, established substrate characterization, validated metric, or demonstrated causal relationship.
+
+=== SECTION_BREAK ===
+
 === SECTION: EXPECTED_OUTCOMES ===
 
 [[LLM_INSTRUCTION]]: This section defines expected outcomes if OTTC holds.

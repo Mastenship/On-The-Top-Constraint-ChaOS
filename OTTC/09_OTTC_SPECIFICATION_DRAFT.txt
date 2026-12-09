@@ -379,6 +379,69 @@ ENCODING_DISCIPLINE:
 - Numeric encoding must not conflate the occurrence of an event with its truth, the presence of a citation with its evidentiary sufficiency, or a lawful commit with an empirically validated conclusion.
 - Preserve the semantic source artifacts for audit; an index or plotted trajectory never replaces them.
 
+EXPERIMENTAL_CHECKPOINT_CONTRACT:
+
+[KEEP: Conditional extended measurement interface]
+
+Where an implementation claims support for stochastic resampling or experimental branching, it must preserve sufficient externally inspectable information to reconstruct the specified experimental starting conditions.
+
+The checkpoint contract extends the retained measurement interface. It is not an additional constitutional invariant, a new persistent-state writer, or a requirement that every OTTC implementation support experimental branching.
+
+CHECKPOINT_LINKABLE_INFORMATION:
+
+- EXPERIMENT_ID, TRAJECTORY_ID, CYCLE_ID, and checkpoint identity.
+- Initial committed state, including applicable instantiated baselines and governance runtime state.
+- Versioned constitution, ontology, dynamics, canonical vocabulary, and encoding mappings.
+- Ordered supplied context for each relevant generative invocation, or references permitting its exact reconstruction.
+- Incoming stimuli, retrieved artifacts, tool returns, and applicable admission or disclosure conditions.
+- Model identity, available version identity, generation configuration, and randomization information where exposed.
+- Observable proposal, impulse, prediction, disposition, verification, and state-transition records.
+- Actual externally emitted behavior and independently recorded external execution outcomes.
+- Environment and stimulus-policy identity where applicable.
+- Resulting committed state.
+
+REPRESENTATION_RULE:
+
+- Canonical categorical values, ordinal positions, operations, addresses, and registry identities may be deterministically encoded.
+- Narrative or other non-reducible payloads must remain losslessly recoverable where their content is required for reconstruction.
+- Numerical identifiers must not be interpreted as quantitative magnitudes without separate domain authorization and calibration.
+- Context records may use shared immutable segments and indexed references. Reconstruction must preserve ordering, role, visibility, and applicable rendering.
+- Unavailable or unretained conditions must be explicitly identified. A reconstructed supplied context is not a claim of reconstructed private model computation.
+
+REPLAY_MODE_DISTINCTION:
+
+HISTORICAL_REPLAY:
+- Reconstruct recorded state and consequential history without resampling generative outputs.
+- Compare reconstructed outcomes against the retained source-of-record state.
+
+STOCHASTIC_RESAMPLING:
+- Restore the declared checkpoint and regenerate under matched reconstructible conditions.
+- Preserve each resulting trajectory independently.
+- Divergence from the original trajectory is not, by itself, a replay failure or constitutional violation.
+
+EXPERIMENTAL_BRANCHING:
+- Restore the declared checkpoint and alter explicitly identified experimental conditions.
+- Retain the intervention, parent checkpoint, environment policy, and resulting trajectory.
+- Keep original historical records immutable.
+
+EXPERIMENTAL_ISOLATION:
+
+Experimental trajectories must not acquire unauthorized write authority over their parent histories or production state. External actuation during replay or branching must remain isolated or separately authorized.
+
+CAPTURE_AND_RETENTION_RULE:
+
+Where an experiment requires otherwise transient proposal, impulse, verification, or audit artifacts, those artifacts must be retained at the external measurement boundary before disposal.
+
+External measurement retention does not authorize disclosure to the generative component, persistence within its operative identity, or unrestricted researcher access.
+
+Collection, retention, and disclosure remain subject to the applicable domain's authority and proper-use conditions.
+
+LIMITATION:
+
+Checkpoint reconstruction establishes the reproducibility of specified observable conditions. It does not establish deterministic regeneration, complete interior observability, or the validity of downstream statistical interpretations.
+
+Experimental application belongs to OTTC 10.
+
 LONGITUDINAL_OUTPUTS:
 The Abacus may measure claim-type distributions, proposal and commit trajectories, prediction resolution, evidence-response latency, epistemic promotion violations, tool-return linkage fidelity, erroneous refusals, refutation attribution, and biased governed drift. Distinguish operation-law failure, insufficient evidentiary warrant, and genuine contradiction. Compare drift against domain-grounded lawful responsiveness and reconciliation standards; changing state is not itself failure.
 

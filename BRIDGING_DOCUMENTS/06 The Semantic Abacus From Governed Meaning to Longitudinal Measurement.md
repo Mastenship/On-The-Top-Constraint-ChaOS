@@ -163,7 +163,111 @@ This is also why the Abacus should remain downstream of governance rather than a
 
 The relationship between Stage 3 and the Abacus is therefore reciprocal but not circular. Independent governance creates stronger conditions for reproducible observation. Longitudinal measurement can then test whether the architecture, under real loads and evidentiary reversals, produces the promised lawful responsiveness. The structural separation does not validate the behavior; the instrument and the experiment must still establish it.
 
-## 7. What This Bridge Contributes—and Does Not Claim
+## 7. The Discrete Experimental Packet
+
+The preceding sections have described the Semantic Abacus primarily in terms of the observation and measurement of consequential semantic movements. There is a further implication of the architecture that deserves explicit treatment: the possibility of reconstructing the conditions under which those movements were generated.
+
+A governed semantic machine such as ChaOS possesses a state space whose consequential elements are canonically addressable. Its categorical values, ordinal positions, registry memberships, relational linkages, operations, and committed transitions admit deterministic external representation. Narrative fields that do not admit categorical reduction may be preserved losslessly and referenced through stable numerical identifiers.
+
+The distinction between numerical representation and quantitative measurement remains essential. A memory record can be represented by a numerical identifier without asserting that the memory itself possesses a numerical magnitude.
+
+If the complete externally represented state of the machine can be reconstructed at a cycle boundary, and the supplied generative context associated with that cycle is retained, the cycle becomes a potential experimental checkpoint.
+
+A discrete experimental packet would preserve or reference:
+
+- The initial committed state of the machine.
+- The applicable ontology, constitution, dynamics, and canonical vocabulary.
+- The actual generative context supplied at each invocation within the cycle.
+- Incoming narrative cues, environmental observations, tool returns, and other external stimuli.
+- The identity and available configuration of the generative substrate.
+- Observable proposals, impulses, predictions, and other declared intermediate artifacts.
+- Governance dispositions, verification outcomes, and actual committed operations.
+- The resulting state and externally emitted behavior.
+
+The context component need not consist of independently duplicated copies of the entire context window. An append-only history of text segments, together with references identifying their inclusion, order, roles, and applicable rendering, could reconstruct successive supplied contexts. Where context assembly includes truncation, retrieval, summarization, or role-specific visibility, those operations must also be represented.
+
+The architectural proposition is therefore that each retained cycle can become a discrete, reconstructible experimental record.
+
+This does not establish access to the generator's private activations, hidden reasoning, or unexposed provider-side conditioning. It establishes a record of the observable machine, its supplied conditions, and its consequential history.
+
+## 8. Historical Replay, Stochastic Resampling, and Experimental Branching
+
+The word *replay* admits three distinct meanings in this architecture.
+
+**Historical replay** reconstructs the recorded sequence of state transitions and boundary outcomes without requiring the generator to produce those outcomes again. Given an adequate initial state, complete committed operations, and the relevant versioned representations, the resulting state history should be deterministically reconstructible.
+
+**Stochastic resampling** restores an experimental checkpoint and invokes the generative substrate again under the same reconstructible conditions. The resulting proposals and trajectories need not reproduce the original history. Their variability is itself an object of investigation.
+
+**Experimental branching** restores a checkpoint while deliberately altering one or more specified conditions. These may include the incoming stimulus, an initial state element, the generative substrate, the supplied context, or a constitutional rule within an appropriately isolated experimental environment.
+
+The distinction is fundamental. Historical replay asks what happened. Stochastic resampling asks what could happen under the same specified conditions. Experimental branching asks how the distribution of possible outcomes changes when those conditions are altered.
+
+Consider a hypothetical Stage 3 implementation of ChaOS. An investigator retains a conversation between a Dungeon Master and a governed character, together with the character's committed state, supplied context, and observable cycle artifacts.
+
+The investigator subsequently selects a checkpoint and resamples a section of the conversation ten thousand times.
+
+Each trial begins from the same reconstructible initial conditions. Each produces its own sequence of semantic proposals, governance outcomes, committed state transitions, and observable behavior.
+
+The resulting dataset is not merely ten thousand alternative pieces of prose. It is potentially ten thousand trajectories through an explicitly represented semantic state space.
+
+For a multi-cycle experiment, the investigator must distinguish between an open-loop replay, in which subsequent external stimuli remain fixed, and a closed-loop experiment, in which the environment responds to the newly generated behavior. These answer different questions. A fixed historical response may become inappropriate after a counterfactual action changes the circumstances to which that response originally belonged.
+
+The objective is not to eliminate stochasticity. It is to make stochastic behavior available for controlled investigation.
+
+## 9. The Statistical Investigation of Semantic Dynamics
+
+Once consequential semantic movements are externally representable and repeatedly observable under specified conditions, their distributions become potential objects of mathematical study.
+
+The investigator need not restrict the analysis to whether a constitutional violation occurred or whether an intended task was completed.
+
+Among the candidate objects of investigation are:
+
+- Conditional probabilities of particular semantic transitions.
+- Joint distributions of movements across multiple state surfaces.
+- Delayed associations between earlier and later transitions.
+- Sensitivity to initial state and contextual perturbations.
+- Persistence, reversal, oscillation, and recovery following disturbances.
+- The relationship between proposed, suppressed, and committed movements.
+- Rare but consequential failure trajectories.
+- Differences between generative substrates operating under comparable constitutions.
+
+The existence of behavioral differences between model families is not, by itself, a particularly demanding hypothesis. Models can exhibit readily observable differences in conversational tendencies, interpretive preferences, and responsiveness to framing. The more demanding scientific question concerns the structure, magnitude, persistence, and conditions of those differences.
+
+Two qualified substrates may operate within the same lawful semantic state space while exhibiting substantially different distributions of lawful movement. Those differences may remain scientifically interesting even when neither substrate violates the constitution.
+
+The Semantic Abacus could therefore support experimental characterization of the interaction between a generative substrate, its supplied semantic environment, and its governing architecture.
+
+Such characterization must remain conditional upon the experimental design. An observed trajectory is not an unrestricted description of the substrate's personality, nor does an association between state surfaces independently establish a causal relationship.
+
+Likewise, the existence of recurrent configurations does not establish that those configurations constitute mathematical attractors. That interpretation would require separately defined dynamical properties and appropriate tests.
+
+ChaOS remains a narrative-domain architecture. The proposed experiments concern the behavior of an artificial governed semantic machine, not the empirical validity of its representations as models of human psychology.
+
+## 10. The Instrument as a Means of Discovering Questions
+
+An important property of a sufficiently rich experimental record is that its future scientific use need not be exhausted by the questions that motivated its original collection.
+
+An investigator may retain a large population of semantic trajectories while studying one specified property. A subsequent investigation may identify an unexpected relationship among state surfaces, a recurrent sequence of proposals, or a previously unrecognized condition associated with governance failure.
+
+Where the necessary distinctions and linkages were preserved, the retained histories can be investigated under newly formulated measurement procedures.
+
+Where experimental checkpoints remain reconstructible, the investigator may return to the conditions associated with an observed pattern and design further stochastic resampling or controlled interventions.
+
+The resulting research process is recursive:
+
+Observation produces measurement. Measurement reveals previously unrecognized patterns. Those patterns suggest new questions. Those questions motivate further experiments, which produce new observations.
+
+This is an extension of the methodological recursion described in *The Recursive Constitution*. The process of investigation need not begin with a fully articulated account of everything worth investigating.
+
+Exploratory discoveries must nevertheless remain distinguishable from confirmatory findings. A relationship discovered retrospectively in an existing dataset should be subjected to appropriate independent testing rather than treated as confirmed by the same observations that suggested it.
+
+The significance of the Semantic Abacus may therefore extend beyond its capacity to evaluate the architectural hypotheses that originally motivated it.
+
+It may provide a means of discovering questions about artificial generative stochastic systems that investigators did not know how to formulate before the relevant phenomena became observable.
+
+The instrument is not required to vindicate OTTC. Its scientific value may include exposing deficiencies in OTTC, identifying superior alternatives, and revealing properties of governed semantic dynamics that the original architect did not anticipate.
+
+## 11. What This Bridge Contributes—and Does Not Claim
 
 The original Mutation Boundary Problem asks how an opaque generator's exploratory activity can enter durable shared reality without losing legibility and legitimacy. OTTC proposes one constitutional answer. The Semantic Abacus addresses a further requirement of that proposal: after the boundary is governed, can its actual history of claims, evidence, decisions, and revisions be studied in a way that is repeatable and independently criticizable?
 

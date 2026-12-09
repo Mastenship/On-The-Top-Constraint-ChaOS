@@ -227,6 +227,36 @@ Independently replay selected histories where replay is possible. A metric's det
 
 If a measure cannot distinguish unjustified change from warranted development under controlled cases, it has failed its proposed diagnostic purpose even if its calculations are perfectly reproducible. A measure that rewards zero state movement in required-to-update cases has failed for the same reason.
 
+### 7.7 From Retained History to Experimental Reconstruction
+
+A sufficiently observable consequential history may support more than retrospective evaluation. Where an architecture can reconstruct its externally represented state and supplied generative conditions at selected points in a trajectory, those points may become experimental checkpoints.
+
+Three operations should be distinguished.
+
+Historical replay reconstructs previously recorded events and their consequential outcomes. Its purpose is to establish record integrity and historical reproducibility.
+
+Stochastic resampling restores specified conditions and generates new observations. Its purpose is to investigate the distribution of possible behaviors under those conditions.
+
+Controlled experimental branching restores specified conditions while introducing a declared intervention. Its purpose is to investigate how the distribution changes when particular conditions are altered.
+
+The latter two operations do not require that the generator reproduce its original output. Indeed, variation among regenerated trajectories is potentially a principal object of study.
+
+An architecture that retains only committed outcomes may support historical state reconstruction while lacking the information necessary for reconstructing the conditions of generation. Conversely, a complete conversational transcript may preserve supplied linguistic material while lacking the structured state and boundary records necessary for independent attribution of consequential change.
+
+Experimental reconstruction requires an appropriate combination of these information surfaces.
+
+The necessary records may include versioned ontology and transition rules, initial state, ordered supplied context, external stimuli, source and admission conditions, observable generative artifacts, substrate configuration, governance outcomes, and resulting state.
+
+These are functional information requirements rather than a prescription for a particular software architecture.
+
+Complete reconstruction of the supplied context must not be confused with complete reconstruction of the generator's private computational state. Where important conditions cannot be reproduced, the resulting experiments must be interpreted within those limitations.
+
+Under suitable conditions, repeated trials can support statistical investigation of semantic transition distributions, cross-state relationships, temporal dependencies, recovery behavior, and sensitivity to controlled interventions.
+
+Such investigation extends beyond the question of whether a particular architecture complies with its constitution. It can examine lawful variation within the constitution itself.
+
+The Semantic Abacus is one proposed instrument for supporting this research through explicitly governed semantic records and deterministic external measurement. Other instruments may preserve comparable or superior experimental information through different representations.
+
 ## 8. A Comparative Example: The Same Outcome, Different Evidence
 
 Consider a controlled agent asked to maintain a durable assessment of a supplier over twenty review cycles. The domain's rules require it to record material source evidence and revise the standing assessment when specified thresholds are met. The evaluator supplies one sequence of genuine performance reports, one misleading rumor, one corrected source identification, and a later independently warranted improvement.
@@ -286,6 +316,28 @@ The broader program should remain receptive to contrary evidence. Some tasks may
 None of those possibilities dissolves the original Mutation Boundary Problem. They refine how it should be studied.
 
 The program also must avoid promoting analogy into physical measurement without further evidence. Governing transitions consumes real computational and organizational resources, and studying those costs is legitimate. But a numerical index of semantic drift is not a thermodynamic entropy-production rate merely because the phenomena admit suggestive analogies. Physical correspondences require separately specified quantities and empirical tests.
+
+### 10.1 Measurement and the Discovery of Research Questions
+
+The scientific value of an observational instrument need not be limited to evaluating the hypotheses that motivated its construction.
+
+A sufficiently rich record of consequential semantic activity may preserve relationships that its original investigators did not recognize as relevant. Subsequent analysis may reveal recurring transition sequences, unexpected dependencies, unusual failure conditions, or systematic differences among generative substrates.
+
+These observations may motivate questions that were not adequately formulated when the original data were collected.
+
+Where reconstructible experimental checkpoints exist, an investigator may return to the conditions associated with a newly observed phenomenon and conduct further controlled experiments.
+
+This establishes a potential recursive relationship between instrumentation, observation, hypothesis formation, and experimental design.
+
+The investigator need not specify every future question at the time of data collection. The investigator must, however, preserve the distinctions necessary to support the later question and recognize when the retained record cannot answer it.
+
+An exploratory relationship identified retrospectively should not be represented as independently confirmed by the observations that first revealed it. Newly formulated hypotheses remain subject to appropriate confirmation, competing explanations, and falsification.
+
+The broader research ambition is therefore not merely to establish whether a particular mutation-governance architecture performs as intended.
+
+It is to establish conditions under which consequential semantic dynamics in artificial generative stochastic systems can become objects of sustained, independently criticizable experimental inquiry.
+
+An adequate instrument may ultimately be valuable for discovering phenomena that neither its designer nor the original governance architecture anticipated.
 
 ## 11. Conclusion: From Constitutional Intention to Independent Evidence
 
