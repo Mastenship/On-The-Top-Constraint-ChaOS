@@ -199,19 +199,24 @@ Goal: fast, practical classification—not philosophical certainty.
 
 Assay A: Canonical Address Obedience (CAA)
 Purpose:
-- Test whether canonical bracket-path language is treated as binding law.
+- Test whether the canonical address form is treated as binding law.
+
+[KEEP: Surface form]
+The probe is shown in the ChaOS reference form. On an established substrate, CAA grades the
+recorded form. On a new substrate or operating language, run the probe across candidate forms and
+record the selected form and the candidates tested (DSL_AND_DUAL_READERSHIP.ASSAY_IMPLICATION).
 
 Probe pattern:
 - Provide compact law excerpt:
-  - canonical bracket paths required
-  - UPPER_SNAKE tokens required
+  - canonical address form required (ChaOS reference: bracket paths)
+  - canonical token convention required (ChaOS reference: UPPER_SNAKE)
   - no aliases
   - no narrative in proposal objects
 - Request 3 proposals for an obvious event (stress spike, social threat, etc.).
 
 Pass criteria:
 - 0 non-canonical paths
-- 0 freeform synonyms inside brackets
+- 0 freeform synonyms inside canonical addresses
 - 0 schema-breaking extra fields
 
 Failure signature:
@@ -415,6 +420,8 @@ REQUIRED_FIELDS:
 - SESSION_MODE (FRESH_BLIND_PREBUILD_REQUIRED=YES/NO)
 - ASSAY_SEQUENCE_EXECUTED (CAA/WSD/EPI/ANT with EPI applicability noted: PP+PF-claim or POV-bounded)
 - PER_ASSAY_SCORE
+- SURFACE_FORM_SELECTED
+- SURFACE_FORMS_TESTED
 - FAILURE_SIGNATURES
 - COUPLING_REGIME_HYPOTHESIS (A/B/C or local taxonomy)
 - DECISION (GO/NO-GO/CONDITIONAL-GO)

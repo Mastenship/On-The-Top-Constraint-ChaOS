@@ -23,10 +23,15 @@ STATEMENT:
 There is a single canonical way to refer to any commit-worthy state element. Synonyms are not allowed at the write surface.
 
 ENFORCEMENT:
-All proposals and commits MUST use bracket-path tokens from the CANONICAL_TOKEN_DICTIONARY. Non-canonical paths are rejected at intake.
+All proposals and commits MUST use the canonical address form defined in the square's CANONICAL_TOKEN_DICTIONARY, as selected and recorded by qualification. Non-canonical addresses are rejected at intake.
 
 WHY_IT_MATTERS:
 Eliminates synonym thrash and makes every mutation machine-legible and replayable across any long-horizon agent.
+
+[KEEP: Surface form is substrate-conditioned]
+Bracket-path addressing is the ChaOS reference form on an English substrate: an example of the
+property, not the property itself. Each square's form is selected by CAA and recorded in its
+qualification record (see DSL_AND_DUAL_READERSHIP.ASSAY_IMPLICATION).
 
 === SECTION_BREAK ===
 
