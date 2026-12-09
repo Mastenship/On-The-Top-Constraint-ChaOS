@@ -5,6 +5,8 @@
 
 The WIP directory provides a safe place to extend ChaOS, but **character-domain meaning and cross-module authority boundaries must come before file drafting**.
 
+Research lineages and candidate distinctions for each item below: [04 — Research anchors](04_RESEARCH_ANCHORS.md).
+
 ## Inventory / item continuity — ACTIVE DISCOVERY
 
 See [02_INVENTORY_DISCOVERY.md](02_INVENTORY_DISCOVERY.md). Proposed item records are sparse, line-oriented, governed by a broad schema and canonical token dictionary, and extendible as new DM-established facts enter the character's experience. Items can affect action affordances, skill performance, cascades, and personal meaning. No canonical schema adopted yet.
@@ -40,6 +42,8 @@ Potential distinction from existing modules:
 - `DEFERRED_NARRATIVE_CUES`: governance-related postponed update processing
 
 A potential `OBL_XX` is **only an assistant-side candidate**, not an approved record type. Prospective memory must allow the character to voluntarily postpone, ignore, reject, or abandon commitments; do not turn character cognition into a productivity application. Bounded active attention should not silently erase significant unresolved history. Integration decisions remain open.
+
+**2026-12-09 — USER-ESTABLISHED broadening:** The architect generalized this item from obligations to deferral as a whole, under the name "Asynchronous Processing." Cognition still runs in distinct cycles. Within them, characters defer things for many reasons (interruption, mental pressure, apathy, and others); the deferrals are stored, and may later resurface as relevant, be forgotten, or lose or gain importance as the character's viewpoint changes or new information arrives. The ability to defer is part of being a hypothesis machine. Obligations become one case of this capacity. The design order is unchanged unless the architect says otherwise. See [04 — Research anchors](04_RESEARCH_ANCHORS.md), section 8.
 
 ## Design order
 

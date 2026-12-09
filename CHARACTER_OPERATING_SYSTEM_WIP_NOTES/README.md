@@ -16,6 +16,7 @@ Keep these notes **outside the WIP module folder and its load-order table of con
 1. [01 — Architectural method and constraints](01_ARCHITECTURAL_METHOD.md) — why ChaOS's formatting, repetition, authority boundaries, and qualitative mechanics matter.
 2. [02 — Inventory discovery](02_INVENTORY_DISCOVERY.md) — the principal active design conversation; established directions and unresolved questions.
 3. [03 — Capability backlog](03_CAPABILITY_BACKLOG.md) — other future character capabilities and possible inventory dependencies.
+4. [04 — Research anchors](04_RESEARCH_ANCHORS.md) — research lineages and candidate distinctions for adjudicating the ontology of each backlog item; records the 2026-12-09 embodiment and deferral ("Asynchronous Processing") clarifications.
 
 ## Interpretation and maintenance
 
