@@ -241,14 +241,44 @@ See the 2026-12-09 context above. The obligations framing in 03 becomes one case
 **OPEN:**
 
 1. Is deferral a new record type, a status on existing records, or both?
-2. What admits a deferral: which reasons, and what committed state must support each one?
-3. What makes a deferral resurface, and how is its relevance re-evaluated?
+2. What admits a deferral: which reasons, and what committed state must support each one? *(Partial proposal below: the "WHY?" reason code.)*
+3. What makes a deferral resurface, and how is its relevance re-evaluated? *(Partial proposal below: return cues by reason family.)*
 4. Does a stored deferral exert ongoing weight, and through which existing surfaces?
 5. How does forgetting work: salience decay, displacement at a cap, or both? What can revive a forgotten deferral?
 6. For deferrals owed to others, where does the creditor's record live (perspectivism; a future WorldState)?
-7. How is chronic re-deferral represented, and when is it character (avoidance) rather than system failure?
-8. Rectangle question raised in discussion: is explicit deferral part of the tenth invariant's hypothesis-machine function, its own invariant, or square law only?
-9. Qualification: language models lean toward closure. What assay or regression probe would show that a model defers lawfully without deferring everything?
+7. How is chronic re-deferral represented, and when is it character (avoidance) rather than system failure? *(Proposal below.)*
+8. Rectangle question raised in discussion: is explicit deferral part of the tenth invariant's hypothesis-machine function, its own invariant, or square law only? **RESOLVED 2026-12-09 (USER-ESTABLISHED): a domain function (square law), not an invariant. See below.**
+9. Qualification: language models lean toward closure. What assay or regression probe would show that a model defers lawfully without deferring everything? *(Proposal below.)*
+10. Is the WHY character-visible (readable back like a memory), governance-internal, or split between a governed WHY and a character self-account?
+11. What is ChaOS's closed deferral reason vocabulary, and what committed state supports each code?
+
+### 2026-12-09 (evening): deferral as a domain function, and deferral reasons ("WHY?")
+
+**USER-ESTABLISHED — a domain function, not an invariant (resolves OPEN 8):**
+
+> "Deferred Processing is a Domain Function, not an Invariant. In my case it allows Characters to hold obligations for a huge variety of reasons, each of those reasons having to do with the Current State in which they decided not to address something. Cycles later, new information, new beliefs, changes in relationships, or even circumstance might cue them into [bringing] up what was deferred again. Thing is, what was deferred now becomes recontextualized to the present STATE of the character, as it should be. We don't make decisions based on who we were. That's impossible."
+
+**USER-ESTABLISHED — deferral reasons:**
+
+> "I see no reason why you can't add a "WHY?" to the [deferral]. That's something similar to Epistemology."
+
+> "any sufficiently powerful Hypothesis Machine would want to have its own reason codes associated with deferral."
+
+The architect judged the distinctions below to be "important directions to look in for the development of this Function of character." They are directions, not adopted schema.
+
+**WORKING INFERENCE — fit with the rectangle:** Deferral needs no eleventh invariant. The ten already make holding a matter open lawful: it is addressable (1); it is held as a committed pendency, not a committed conclusion (2, 10); it has one owner (3); it moves by a closed set of operations (4); its latent weight need not rewrite baseline (5); its return is bounded and arbitrated (6, 7); it is never silently dropped (8); and its handling is checked (9). System-side deferral already appears at rectangle level: OTTC 09 lists DEFERRED among audit dispositions, and OTTC 08's remediation reachability generalizes to "every pending state has a lawful route to disposition." ChaOS 006 currently closes proposals with four dispositions and handles its own capacity deferral through `DEFERRED_NARRATIVE_CUES`. Character deferral is square content. The rectangle-level pattern is the one the architect named: each hypothesis machine owns its deferral reason codes, as each square owns its canonical tokens.
+
+**ASSISTANT PROPOSAL — not adopted:**
+
+- **The WHY as a declared reason code.** A closed, square-owned vocabulary, declared when the deferral is proposed and fixed afterward (OTTC 09 RECORD_INTEGRITY: link a new event rather than relabel the old one). As an EPISTEMIC_TAG is checked against its JUSTIFICATION_CATEGORY, the WHY is admitted only when committed state at that moment supports it: the deferral's analogue of EVIDENCE_REF.
+- **Two families of reasons, with different return cues:**
+  - *Epistemic:* insufficient information, evidence pending. Suspended judgment, effectively an open hypothesis; may link to a `PRD_XX`. Lawful return cue: relevant information arrives, and the return functions as a test.
+  - *Non-epistemic:* interruption, mental pressure, apathy, competing priorities. Lawful return cue: a change in the committed state that supported the reason.
+- **Decide as the present self; keep the past self's reason.** Re-evaluation runs against current STATE with a fresh proposal, as `UPDATE_CASCADE_REGISTRY.DEFERRED_NARRATIVE_CUE_DISPATCH` already requires for system deferral. The original WHY and the state that supported it stay on record. This parallels bounded reconsolidation in `SCHEME_MEMORY.MUTABILITY_BOUNDARIES`: framing may be refined, but the original record is not rewritten.
+- **Chronic re-deferral (OPEN 7).** Re-deferral under changed state with a different WHY reads as circumstance. The same WHY re-declared while its supporting state has changed reads as a pattern: a candidate for avoidance as already modeled in `SCHEME_COPE`, and therefore character rather than system failure.
+- **Mismatch signals for longitudinal measurement.** An epistemic deferral revived with no new information, or a non-epistemic deferral never revived after its supporting state lifts, is a mismatch between WHY and return cue worth surfacing in Stage 2/3 measurement (Semantic Abacus; OTTC 09/10).
+- **Self-account option.** Keep the governance-validated WHY separate from the character's own account of why, with an awareness field following the `SCHEME_ALTERATIONS` pattern. "I was busy" versus committed avoidance under stress then becomes lawful state, much as `AFFECTIVE_VALENCE` and `PERCEIVED_OTHER_VALENCE` may already diverge.
+- **Deferral probe (OPEN 9).** Mirror ANT's two directions: a must-defer fixture (insufficient evidence plus pressure to conclude) catches premature closure; a must-resolve fixture (decisive evidence arrives) catches deferring everything. Label each run as qualification or post-build regression per OTTC 04.
 
 ## Architecture-level lineage: embodiment through lawful state
 

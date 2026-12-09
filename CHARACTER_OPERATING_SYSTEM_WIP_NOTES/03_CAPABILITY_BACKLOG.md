@@ -45,6 +45,8 @@ A potential `OBL_XX` is **only an assistant-side candidate**, not an approved re
 
 **2026-12-09 — USER-ESTABLISHED broadening:** The architect generalized this item from obligations to deferral as a whole, under the name "Asynchronous Processing." Cognition still runs in distinct cycles. Within them, characters defer things for many reasons (interruption, mental pressure, apathy, and others); the deferrals are stored, and may later resurface as relevant, be forgotten, or lose or gain importance as the character's viewpoint changes or new information arrives. The ability to defer is part of being a hypothesis machine. Obligations become one case of this capacity. The design order is unchanged unless the architect says otherwise. See [04 — Research anchors](04_RESEARCH_ANCHORS.md), section 8.
 
+**2026-12-09 (evening) — USER-ESTABLISHED:** Deferred processing is a domain function of the character, not an OTTC invariant. A resurfaced deferral is re-evaluated against the character's present STATE, not the state in which it was deferred. Deferrals carry a "WHY?" reason code, and any sufficiently powerful hypothesis machine would own its deferral reason codes. Directions and assistant proposals: [04 — Research anchors](04_RESEARCH_ANCHORS.md), section 8.
+
 ## Design order
 
 Inventory is the present exploration topic. The remaining list is a **backlog, not a mandated sequence**. Dependencies will become clearer as the human architect evaluates concrete DM scenarios. No subsystem here has been canonically registered.
