@@ -1,11 +1,20 @@
 # OTTC — On-The-Top Constraint
-### A Governance Protocol for the Mutation Boundary Problem
+### A Constitutional Architecture for Governable and Measurable Generative Systems
 
 Long-horizon LLM agents do not fail only through wrong answers or unsafe actions. They fail when persistent state, identity, commitments, or shared context mutate in ways that become **illegible, unbounded, or unauditable over time**. Memory drifts. Transient moods harden into permanent identity. Speculation congeals into committed fact without evidence. Fluent output masks the absence of any accountable logic of change.
 
-This corpus names that challenge the **Mutation Boundary Problem** — the problem of governing the transition between generative exploration and durable state change in stateful opaque generative systems — and offers **OTTC** as one provisional, constructive response. In-model OTTC does not change model weights or give stochastic generation deterministic guarantees; the staged architecture can later move persistent state, commitment, and verification to deterministic software. Its proposed constitution makes state addressable, separates proposals from commits under a single accountable writer, bounds transitions and epistemic claims, and demands audit closure and independent verification appropriate to its stage. **ChaOS** (Character Operating System) is the included working example: a **psychologically informed narrative character state machine** with 70 structured files governing personality, physiology, memory, relationships, beliefs, goals, and cognition. Its constructs are narrative control surfaces, not a clinical or empirical model of human psychology.
+This corpus identifies two complementary research problems of the same level of generality:
 
-The Mutation Boundary Problem is the intellectual capstone of this corpus, recognized as the wider problem through work that began with ChaOS and led to OTTC. ChaOS and OTTC are constructive examples of possible responses. **Neither claims to have solved it.** Their value should be judged against real alternatives — ad hoc state mutation, vague memory, hidden authority, prose-level accountability, and unexamined long-horizon drift — not fantasies of perfect interpretability or control. The research hypothesis is that accountable, canonical propose→commit boundaries, bounded transitions, epistemic-status typing, audit closure, and verification can improve governability; the strongest comparative performance and minimality claims still require qualification, regression testing, and ablation.
+- **The Mutation Boundary Problem** — under what conditions may generative exploration acquire durable, lawful, and accountable consequence?
+- **The Measurement Problem at the Mutation Boundary** — under what conditions can the exercise of that authority, and the resulting consequential history, be independently examined and evaluated?
+
+The two problems are functionally distinct but architecturally coupled. Governance produces consequential events that must be subject to examination; measurement requirements constrain what governance must make observable and preserve before relevant information is lost. Neither successful governance nor adequate measurement can be inferred from the existence of the other.
+
+**OTTC** (On-The-Top Constraint) offers one provisional constitutional response. Its proposed architecture makes state addressable, separates proposals from commitments, establishes accountable write authority, bounds transitions and epistemic claims, and requires audit closure and verification. The **Semantic Abacus** is its proposed downstream instrument for measuring the consequential history of those governed semantic movements.
+
+**ChaOS** (Character Operating System) is the included working example: a psychologically informed narrative character state machine with 70 structured files governing personality, physiology, memory, relationships, beliefs, goals, and cognition. Its constructs are narrative control surfaces, not a clinical or empirical model of human psychology.
+
+The Mutation Boundary Problem and the Measurement Problem together constitute the general research concerns of this corpus. Both would remain even if OTTC and the Semantic Abacus were superseded by alternative architectures. Neither problem is claimed to have been solved. The proposed architecture, its measurement interface, and the universal minimality of its ten-function constitutional kernel remain independently investigable.
 
 ---
 
@@ -96,9 +105,21 @@ The paper uses the long-horizon player-character role as a motivating case — n
 
 **[Full paper: The Measurement Problem at the Mutation Boundary — Observability, Epistemic Attribution, and Longitudinal Evaluation of Opaque Generative Systems](The%20Measurement%20Problem%20at%20the%20Mutation%20Boundary.md)**
 
-This methodological companion to the research agenda asks the next question: once a mutation boundary is governed, how could an independent investigator know whether that governance actually works across time? Short-horizon task success, formally legal transactions, and well-formed audit prose can coexist with cumulative drift, unresponsiveness to evidence, or wrongful refusal of warranted change.
+The Measurement Problem stands alongside the Mutation Boundary Problem as a complementary general research problem. It concerns not merely the subsequent evaluation of an existing governance arrangement, but the observational requirements that must inform its construction.
 
-The paper distinguishes observation, measurement, evaluation, and causal explanation; ties each measurement claim to the distinctions the retained record actually preserves; and proposes a comparative protocol spanning ingress and egress, with candidate measures such as epistemic promotion integrity, correction latency, wrongful suppression, and biased governed drift. It compares architectures by function rather than by vocabulary, so its general argument stands independently of OTTC. Within OTTC the invariants remain mandatory, while their implementation is domain-specific; the Semantic Abacus is OTTC's proposed downstream measurement instrument, explained in [Bridging Document 06](BRIDGING_DOCUMENTS/06%20The%20Semantic%20Abacus%20From%20Governed%20Meaning%20to%20Longitudinal%20Measurement.md). The paper proposes tests; it does not report results.
+**Prospective measurability** requires that distinctions necessary for independent evaluation be captured and lawfully retained before they become unrecoverable. Governance itself, rather than only the generator it regulates, must remain an object of investigation.
+
+At a minimum, consequential governance must make it possible to examine:
+
+- Whether authority was exercised lawfully under the applicable rules.
+- Whether changes required by those rules and admitted evidence were wrongfully prevented or left unperformed.
+- Whether the resulting trajectory satisfies applicable domain obligations, including those assessable only over time.
+
+Short-horizon task success, individually lawful transactions, and structurally complete audits do not independently establish these properties. An apparently stable system may be suppressing warranted development; a sequence of lawful commits may accumulate into biased governed drift.
+
+The paper distinguishes observation, measurement, evaluation, and causal explanation. It establishes that measurement depends on the adequacy of retained records and independently justified reference standards. Numerical reproducibility does not establish measurement validity, and constitutional compliance does not establish governance efficacy.
+
+OTTC's Semantic Abacus is one proposed instrument within this broader research space. Its usefulness, reliability, and comparative advantages remain empirical questions. The general Measurement Problem does not depend upon OTTC's particular constitutional vocabulary or architecture.
 
 ---
 
@@ -111,6 +132,16 @@ This top-level artifact is the philosophical and constitutional argument for *wh
 OTTC asks how an opaque generator's outputs may lawfully become durable consequences. The first reason for boundary governance does not depend on permanent opacity: **authorization is not mechanism**. Even a complete explanation of why a proposal was generated would not establish permission to commit it. A second, vantage-relative reason is that output-only observers cannot recover a unique interior cause from outward behavior. This combination grounds a constitutional boundary while leaving room for interpretability evidence and authorized upstream interventions.
 
 The philosophical point is that **governability does not require exhaustive interior visibility**: durable changes need intelligible references, bounded permissions, traceable decisions, and verification. This rejects both fluency-as-integrity and the assumption that interpretability by itself supplies authority. [Layer Distinction](BRIDGING_DOCUMENTS/05%20Layer%20Distinction%20How%20Interpretability%20and%20Boundary%20Governance%20Compose.md) separates causal inquiry from commitment and shows how evidence from interior and behavioral instruments can be jointly assessed. Interior access does not automatically yield trustworthy mind-reading, and Stage 3 enforcement can constrain specified consequences even when motives are uncertain. Deceptive semantic compliance remains a serious unresolved risk beyond the conditions a gate can actually check.
+
+The exercise of governance authority must itself remain independently examinable. Explicit constitutional rules do not necessarily make their application observable, and an institution may reproduce hidden governance even while presenting formally complete audit artifacts.
+
+This obligation is now articulated in the seventeenth philosophical axiom:
+
+**[MEASURABILITY_AXIOM](OTTC/01_OTTC_AXIOMS.txt)**
+
+> The exercise of consequential authority must preserve the observable distinctions necessary for independent evaluation of its obligations and cumulative consequences over time. Governance itself is subject to measurement.
+
+The seventeen philosophical axioms operate at a broader level than the ten mandatory Rectangle invariants. The measurability axiom articulates a framework-level commitment supported by the existing constitutional architecture and its measurement contract; it does not introduce an eleventh kernel invariant.
 
 ---
 
@@ -133,6 +164,19 @@ These are OTTC's **ten prescribed kernel invariants**. The first nine specify th
   
 **Epistemic status is not provenance or permission.** A source identifier says *who or what supplied a claim*. Disclosure authorization says *whether information may cross*. Supporting evidence bears on *whether the claim is warranted*. The epistemic tag says *what kind of knowledge the receiving square or writer is claiming*. All four may need cross-checking, but none should be collapsed into the tag. The first nine regulate lawful state mutation; the tenth prevents unearned promotion of epistemic standing at that boundary.
 
+### The Operational and Observational Surfaces
+
+The ten invariants have significance not only for the exercise of governance but also for its independent investigation.
+
+- **Operational surface:** The constraints, distinctions, authorities, and procedures through which consequential mutation is governed.
+- **Observational surface:** The contemporaneous, retained distinctions through which the exercise of those functions and their consequences can be independently examined.
+
+Canonical addressing, for example, supplies both an unambiguous mutation target and a stable referent for longitudinal measurement. Propose–commit separation distinguishes exploratory activity from authorized consequence while preserving the distinction between attempted and enacted changes. Explicit operations preserve mutation intent; hard-state and modifier separation distinguishes enduring development from transient fluctuation; audit closure makes the submitted proposal population available for examination.
+
+These are complementary responsibilities that may be served by the same architectural properties. Their successful realization, however, remains independently testable. A constitutional function may operate successfully while its history is inadequately observable, or it may fail while an adequate instrument faithfully measures that failure.
+
+The relationship between these two surfaces supplies additional grounds for investigating the ten invariants without presupposing their universal minimality.
+
 These ten requirements define the proposed **rectangle**; a domain-specific implementation is a **square**. ChaOS is the narrative character square. Clinical, legal, scientific, or enterprise domains would need their own legitimate authorities, schemas, permissions, evidentiary standards, and lawful transitions rendered into a qualified interface. An address cannot be chosen until the domain specifies what is worth addressing, and a generic rectangle does not itself confer professional authority.
 
 ### Key Properties
@@ -140,10 +184,37 @@ These ten requirements define the proposed **rectangle**; a domain-specific impl
 - **Hypothesis Machine (kernel typing; empirical operation to test)** — Invariant 10 makes proposals' epistemic standing explicit so predictions, supporting evidence, refutations, and corrections can be traced without silently promoting speculation to fact. A functioning hypothesis machine additionally needs **actual predictions, independent tests capable of contradiction, truthful evidence handling, and updates responsive to results**. The tags and audit interfaces are necessary to the proposed account; they are not sufficient to produce a real falsification cycle merely by being present.
 - **Qualification Assay doctrine** — Mandatory fresh, minimally conditioned, **blind pre-build** model-role probes of Canonical Address Obedience (CAA), Write-Surface Discipline (WSD), Epistemic POV Integrity (EPI), and Audit Non-Theater (ANT). They inform GO/NO-GO and authority assignment before architecture design. Blind here does not guarantee that a model cannot infer evaluation; post-build regression and longitudinal tests are distinct instruments, not substitute qualification results.
 - **Substrate physics** — An engineering vocabulary of **mass**, **fields**, and **perceived slopes** for substrate-relative conditioning. **Anti-mass** names the *intended* suppression of competing forms by local prohibition, not a guaranteed effect: naming a forbidden alias might suppress, prime, or leave it unchanged. These are design hypotheses to measure per model, language, and context, not claims that the physics metaphor directly measures neural mechanisms.
-- **Semantic Abacus** — Canonical semantic tokens are the model-facing beads: the model interprets and proposes, governance determines lawful movement, and external deterministic machinery encodes and compares retained post-audit events. Contemporaneous EPISTEMIC_TAG declarations and evidence/tool provenance give the longitudinal instrument claim-kind observables that implicit reasoning cannot supply to an independent auditor. Different categories require type-appropriate numeric treatments, not a universal confidence ladder. The proposed Abacus measures prediction correction, evidentiary attribution, and biased governed drift across cycles; its metric validity remains to be tested (OTTC 09/10).
+- **Semantic Abacus** — Canonical semantic tokens are the model-facing beads: the generator interprets and proposes, governance adjudicates consequential movement, and an independent downstream instrument encodes and compares the retained event history.
+
+  The measurement contract preserves original proposals and epistemic declarations, consequential incoming events and evidence exposure, governance dispositions, actual state transitions, and successful, failed, or unresolved verification outcomes. Incoming events remain observable even when they produce no proposal.
+
+  Independent reference standards establish whether a change was warranted or required; the instrument must not depend upon the generator recognizing and reporting its own omissions.
+
+  This separation permits investigation of generative behavior, governance performance, and cumulative consequential trajectories as distinguishable objects of study. Categorical, ordinal, and calibrated quantitative distinctions require appropriate mathematical treatment. The Abacus neither exercises commit authority nor establishes truth through numerical encoding. Its measurement validity and empirical usefulness remain to be tested ([OTTC 09](OTTC/09_OTTC_SPECIFICATION_DRAFT.txt) / [OTTC 10](OTTC/10_OTTC_TESTABLE_HYPOTHESIS.txt)).
 - **Governed tool calls** — TOOL_REQUEST is an outgoing EPISTEMIC_TAG declaring requested external contact, not a completed action or a state-mutation operation. Governance authorizes or refuses; the external executor performs authorized requests; provenance-stamped returns are separately admitted as evidence. The model interprets the return and submits newly typed proposals, retaining links to the earlier request and result.
 - **Maturity path** — Blind pre-build qualification → semantic discovery and Stage 1 in-model development → hybrid separation → Stage 3 deterministic state ownership, commitment, audit, and verification where warranted. A stable, qualified model-facing interface and correct lawful specification are prerequisites for migration; internal "deep binding" is **not** a prerequisite for an external gate to reject illegal writes. Preserve necessary semantic scaffolding while testing the gate, lawful responsiveness, recovery paths, and post-build regression.
 - **Federation** — Independent squares would exchange information through **source-side disclosure authorization, negotiated representation translation, and receiving-side admissibility**, without surrendering their separate commit authorities. Tabletop practice offers a human **pre-federation precedent** under one GM, not qualification of the proposed two-authority machinery. A genuine federation and its Hypothesis Machines remain research designs. Shared proposer contexts also create an ingress-contamination risk to measure or mitigate through context isolation.
+
+### Investigating the Constitutional Kernel
+
+OTTC's ten invariants are prescribed constitutional requirements of the framework. Whether they constitute an irreducibly minimal kernel remains an open research hypothesis.
+
+The operational and observational surfaces provide complementary directions of investigation. Researchers can examine what happens to governed state evolution when a constitutional function is removed or altered, and separately examine what happens to independent evaluation when its observable distinctions are removed or withheld.
+
+Where coherent experimental comparisons can be constructed, [OTTC 10](OTTC/10_OTTC_TESTABLE_HYPOTHESIS.txt) proposes four conditions:
+
+| Experimental condition | Constitutional function | Observational interface |
+|---|---|---|
+| Reference | Present | Present |
+| Observational intervention | Present | Reduced or withheld |
+| Functional intervention | Removed | Independently observed |
+| Combined intervention | Removed | Reduced or withheld |
+
+These comparisons must distinguish removal of a function from removal of its named representation. They must also account for cross-invariant dependencies, observational interventions that alter the generator's behavior, and cases where independent instrumentation inadvertently restores the function under investigation.
+
+An unavailable measurement is UNMEASURABLE, not evidence of zero failures. An incoherent experimental condition is not empirical confirmation of necessity.
+
+The purpose of this methodology is to expose the constitutional functions to more discriminating investigation, not to establish minimality by definition. Alternative architectures, equivalent representations, and contrary empirical findings remain legitimate challenges to OTTC's architectural claims.
 
 ---
 
@@ -217,7 +288,7 @@ ChaOS is a **narrative architecture and construction demonstration, not a qualif
 
 Full renderings for each audience are in `AUDIENCE_RENDERINGS/`.
 
-**ML/LLM Researchers** — Testable hypotheses about constitutional conditioning, the proposed ten-function kernel, longitudinal drift, and the value of externalized enforcement. The [revised accountability and ablation experiments](OTTC/10_OTTC_TESTABLE_HYPOTHESIS.txt) distinguish logical prerequisites from empirical implementation performance; irreducible minimality remains unconfirmed. Controlled comparisons can examine where governed and alternative architectures differ and what would refute OTTC's expectations.
+**ML/LLM Researchers** — Testable hypotheses about constitutional conditioning, the proposed ten-function kernel, longitudinal drift, and the value of externalized enforcement. The [revised accountability and ablation experiments](OTTC/10_OTTC_TESTABLE_HYPOTHESIS.txt) distinguish logical prerequisites from empirical implementation performance and operational functions from observational requirements. Controlled comparisons can examine generator behavior, governance performance, and consequential trajectories separately, including where governed and alternative architectures differ and what would refute OTTC's expectations. Irreducible minimality remains unconfirmed.
 
 **Agent Framework Developers** — A protocol, not a framework. OTTC plugs into existing orchestration rather than replacing it. The result is agent state that is inspectable, testable, and auditable — with epistemic typing as a first-class field at the propose→commit seam, not a black box that might be doing something reasonable.
 
@@ -239,6 +310,7 @@ Honest scope is what separates a framework from a promise.
 - **Not model-independent** — Different models couple differently to the same constitution. Qualification is mandatory before architecture decisions. Assuming coupling is the most common mistake.
 - **Not a replacement for software** — For high-stakes decisions, deterministic validators, policy gates, and external enforcement are required, not optional. The in-model layer is the proposal layer; the deterministic layer is where consequential action happens.
 - **Not a substitute for oversight** — Audit artifacts can be performative unless cross-checked. OTTC creates the record. Humans and deterministic validators have to read it.
+- **Not a guarantee of measurability** — Constitutional compliance, complete-looking audits, and deterministic numerical encoding do not establish observational adequacy or metric validity. The retained history, independent reference standards, and measurement procedures must themselves be evaluated.
 - **Not empirically settled or proven minimal** — OTTC prescribes ten candidate kernel functions, and argues why epistemic typing is needed for mixed-epistemic, hypothesis-testing state. [OTTC 10](OTTC/10_OTTC_TESTABLE_HYPOTHESIS.txt) labels minimality **ARGUED, NOT YET CONFIRMED** pending ablation. The framework also lacks the comprehensive running-system comparisons needed to establish its strongest performance claims.
 
 ---
@@ -250,8 +322,8 @@ The Mutation Boundary Problem - A Research Agenda for Stateful Opaque Generative
                               — Abstract plus nine numbered research-agenda chapters,
                                 including the ingress boundary and test proposals
 The Measurement Problem at the Mutation Boundary.md
-                              — Methodological companion: observability, epistemic
-                                attribution, and longitudinal evaluation
+                              — Complementary general research problem: observability,
+                                epistemic attribution, and longitudinal evaluation
 OTTC and the Governance of Opaque Generative Systems.md
                               — Philosophical foundation: authorization vs. mechanism,
                                 vantage-relative opacity, and epistemically typed error
@@ -305,6 +377,6 @@ Free to share and adapt for non-commercial purposes, with attribution. If you bu
 
 ## Status and Contact
 
-This is active work. The proposed kernel, domain demonstration, and research agenda are documented and undergoing cross-document review; full Stage 3 integration and the empirical program remain open. ChaOS's structured architecture is available for study and experimentation, not presented as a clinically validated or production-qualified system.
+This is active work. The two complementary general research problems, the proposed constitutional kernel and measurement instrument, and the domain demonstration are documented and undergoing cross-document review. Full Stage 3 integration, validation of the Semantic Abacus, and the empirical research program remain open. ChaOS's structured architecture is available for study and experimentation, not presented as a clinically validated or production-qualified system.
 
 I am open to licensing discussions, consulting, and collaboration where OTTC — or a custom square — can be applied to long-horizon agent systems. Questions, observations, and inquiries can be directed through GitHub: [@Mastenship](https://github.com/Mastenship).
