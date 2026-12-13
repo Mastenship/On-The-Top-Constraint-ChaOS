@@ -45,6 +45,10 @@ Proposing components may only write to the proposal registry. Only the designate
 
 WHY_IT_MATTERS:
 Keeps exploratory generation plural and provisional while making durable state change singular and lawful for any long-horizon agent.
+The separation also preserves the distinction between attempted and authorized
+mutation. When proposals and dispositions are retained, generative behavior,
+governance intervention, and their respective consequential effects can be examined
+independently rather than inferred from committed state alone.
 
 === SECTION_BREAK ===
 
@@ -71,6 +75,10 @@ Any other OPERATION_TYPE is suppressed at intake with reason code INVALID_OPERAT
 
 WHY_IT_MATTERS:
 Turns mutation into a closed, auditable vocabulary instead of freeform prose for any long-horizon agent.
+The declared operation also preserves the semantic character of the proposed
+mutation. Its retained declaration, disposition, and actual effect can be compared
+independently; a resulting state alone need not reveal the operation originally
+intended or authorized.
 
 === SECTION_BREAK ===
 
@@ -84,6 +92,10 @@ Transient effects MUST route to temporary modifier storage. Baseline changes are
 
 WHY_IT_MATTERS:
 Prevents momentary pressure from silently rewriting persistent identity or commitments in any long-horizon agent.
+This distinction makes enduring state development distinguishable from transient
+fluctuation in longitudinal observation. The originally declared persistence
+class, lawful routing, and observed duration are not interchangeable; preserve
+their linkage when evaluating the consequences of an influence.
 
 === SECTION_BREAK ===
 
@@ -97,6 +109,12 @@ Multi-step changes without proven override are downgraded or suppressed.
 
 WHY_IT_MATTERS:
 Gives persistent state inertia and makes earned change legible in any long-horizon agent. In predictive-processing terms, the override-with-proof requirement is precision-weighting: a large posterior update is permitted only against named, evidence-bound justification. Epistemic-status typing (INVARIANT 10) grades that proof, turning a binary gate into an ordinal precision lattice.
+Bounded transitions and explicitly justified overrides also distinguish ordinary
+development from exceptional revision in the observable history. Retained movement,
+override proof, and disposition support independent evaluation of proportionality,
+excessive inertia, override misuse, and cumulative governed drift against domain
+standards. The declared precision ordering is a policy distinction, not a calibrated
+probability or a universal measure of evidentiary reliability.
 
 === SECTION_BREAK ===
 
@@ -109,7 +127,15 @@ ENFORCEMENT:
 Precedence order and tie-breakers are applied by the commit authority before any write.
 
 WHY_IT_MATTERS:
-Eliminates thrash and guarantees replayability for any long-horizon agent.
+Establishes constitutionally ordered resolution of competing proposals and limits
+conflicting mutation within the cycle. Given the complete relevant inputs and
+applicable deterministic rules, the authorized disposition can be independently
+re-derived and compared with the recorded disposition, making departures from the
+prescribed selection detectable where those rules determine the outcome. The
+governor has no independent discretion to substitute its own preference for the
+prescribed result. Determinism does not itself guarantee complete historical
+replayability, correct or sufficient law, or freedom from lawful oscillation
+across successive cycles.
 
 [KEEP: Dependency note]
 The canonical property-based precedence order includes a rank for "COMMITTED_FACT with resolvable
@@ -129,7 +155,12 @@ ENFORCEMENT:
 The commit audit must list every PROPOSAL_ID exactly once.
 
 WHY_IT_MATTERS:
-Prevents hidden governance and makes every decision inspectable in any long-horizon agent. Audit closure is also what makes falsification possible over cycles: no falsifying evidence can vanish before it is tested, because every proposal's fate is on the record.
+Prevents submitted proposals from silently disappearing during adjudication and
+makes their dispositions inspectable. Retained original proposals and their
+outcomes supply the proposal population needed to evaluate interception, wrongful
+suppression, disposition fidelity, and later correction. Closure does not by
+itself establish that relevant evidence was admitted or that every required
+proposal was generated; these are separately investigable conditions.
 
 === SECTION_BREAK ===
 
@@ -142,7 +173,14 @@ ENFORCEMENT:
 The verification step runs after every commit and can return FAIL.
 
 WHY_IT_MATTERS:
-Provides the final safety net and forces the system to stay self-consistent across any long-horizon agent. The verification pass that can return FAIL is the falsifier proper: it is the test whose output can contradict a committed claim. Combined with epistemic-status typing, a FAIL on a COMMITTED_FACT proposal is not a generic error but a typed, directional prediction-error signal — an assertion offered as settled that the evidence layer refused.
+Provides post-commit review of actual consequences against the applicable
+constitutional requirements and authorized outcomes. Verification results supply
+accountability signals for inspection and domain-authorized correction or recovery.
+Constitutional invalidity, insufficient evidentiary warrant, and empirical
+contradiction are distinct findings. Only evidence that independently contradicts
+a specified factual hypothesis constitutes empirical refutation. Verification
+failure must not be mistaken for refutation merely because a proposal was tagged
+COMMITTED_FACT.
 
 === SECTION_BREAK ===
 
@@ -164,12 +202,13 @@ This invariant makes the epistemic footing of OTTC proposals observable and audi
 verification FAIL types the operation (which kind of mutation) but not the assertion (which kind of
 claim about reality) — and predictive processing requires the latter to direct an update. An untyped
 error signal collapses every failure to "revise something," with no way to route the correction to the
-perception, the inference, or the overconfident prior that produced it. With typing, the propose→commit→
-verify cycle is simultaneously conjecture→test→refute (falsification) and predict→compare→update
-(predictive processing). Epistemic typing also upgrades the step-limit precision gate (INVARIANT 6) from
+perception, the inference, or the overconfident prior that produced it. With epistemic typing, the propose→commit→verify cycle has an accountable interface
+capable of supporting conjecture→test→refute and predict→compare→update when genuine
+hypotheses, predictions, independently relevant evidence, and evidence-responsive
+revisions occur. Epistemic typing also upgrades the step-limit precision gate (INVARIANT 6) from
 a binary proof/no-proof threshold to an ordinal precision lattice (SPECULATION < INFERENCE < PERCEPTION <
 evidence-bound COMMITTED_FACT), and supplies the discrete semantic units from which downstream
-deterministic governance (the Semantic Abacus) may estimate channel-conditioned precision over
+deterministic measurement (the Semantic Abacus) may estimate channel-conditioned precision over
 the horizon. This ordering describes a declared evidentiary precedence policy, not universal
 per-claim accuracy or a calibrated probability scale. TOOL_REQUEST is an outgoing interaction
 posture and does not belong on that ladder. The Abacus must retain original tags and evidence

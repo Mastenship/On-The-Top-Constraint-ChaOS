@@ -150,7 +150,11 @@ OTTC favors semantic governance at the model interface:
 - canonical enums/ordinals/reason-codes/mechanism-tags at LLM write surface
 - explicit propose→commit→audit→verify lifecycle for state change
 
-Numeric encoding, indexing, and cross-cycle comparisons are performed downstream in deterministic governance after audit and verification pass.
+Numeric encoding, indexing, and cross-cycle comparisons are performed downstream
+of governance audit and verification in deterministic measurement infrastructure.
+Successful, warning, failed, incomplete, and unresolved outcomes remain part of the
+observable history, subject to authorized retention under OTTC 09. Completion of a
+verification pass is not a requirement that its result be PASS.
 
 This architecture allows mathematics to emerge from governed semantics rather than requiring numeric authority inside stochastic generation. The explicitly typed epistemic record is a necessary measurement input for independent claim-level longitudinal audit; implicit model reasoning is not a substitute for an inspectable contemporaneous declaration. See OTTC/09_OTTC_SPECIFICATION_DRAFT.txt for the normative measurement contract.
 

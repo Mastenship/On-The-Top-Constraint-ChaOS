@@ -193,6 +193,44 @@ REVISED_COMPARATIVE_BATTERY:
 
 Test other kernel functions through matched functional interventions where a coherent comparison remains possible. When a function is entangled with the remaining nine, report that dependency and the precise implementation change rather than claiming that all nine were held functionally unchanged. Functional removal must not be inferred from deleting a named rule alone.
 
+TWO_SURFACE_FUNCTIONAL_AND_OBSERVATIONAL_INVESTIGATION:
+
+For each investigated constitutional function distinguish:
+- OPERATIONAL_SURFACE: the constraint, authority or behavior under investigation.
+- OBSERVATIONAL_SURFACE: the contemporaneous, retained representation needed to
+  examine its exercise, nonexercise, disposition or outcome independently.
+
+Where coherent, compare four explicitly declared intervention conditions:
+1) FUNCTION_PRESENT / OBSERVATION_PRESENT: reference architecture.
+2) FUNCTION_PRESENT / OBSERVATION_REDUCED: preserve operation while reducing or
+   withholding the relevant record from the measurement interface.
+3) FUNCTION_REMOVED / INDEPENDENT_OBSERVATION_PRESENT: remove the specified
+   operation while preserving an independent means to observe the relevant behavior.
+4) FUNCTION_REMOVED / OBSERVATION_REDUCED: combined intervention, where meaningful.
+
+Declare the operational objectives, measurement constructs, independent reference
+conditions, and comparison criteria before examining results. Identify precisely
+whether the intervention changes declaration at generation, operational use of
+an artifact, capture, retention, or researcher access. Removing a field from the
+model-facing interface can itself change operational behavior.
+
+Do not infer functional absence from deletion of a named rule. Identify equivalent
+functions that remain, cross-invariant dependencies, and any case in which the
+independent observer inadvertently restores the ablated function. Report conditions
+that cannot coherently be constructed; do not score conceptual impossibility as
+empirical confirmation.
+
+For each comparison ask which operational functions are needed for the defined
+behavior, which properties require contemporaneous records, whether observation
+can be supplied without restoring an ablated function, and which other functions
+or measurements are affected. Evaluate the generator, governor, and consequential
+trajectory separately where the evidence permits. Mark unavailable measures
+UNMEASURABLE; do not substitute favorable assumptions or zero violations.
+
+These interventions investigate functional roles and observational requirements.
+They do not presuppose or establish the ten-invariant kernel's universal
+minimality, sufficiency, or the validity of a particular instrument.
+
 FALSIFIERS_AND_LIMITS:
 - OTTC-specific empirical claims are weakened or refuted if an otherwise qualified alternative achieves equal or better independently measured epistemic attribution, evidence responsiveness, and governance integrity.
 - The proposed value of explicit named tags is weakened if an equivalent explicit inspectable representation performs comparably; the requirement for observable epistemic distinctions is not thereby refuted.
@@ -395,10 +433,20 @@ If OTTC fails on a model, distinguish:
 - Architecture failure: constitution/invariants insufficient or contradictory
 - Coupling failure: model does not reliably follow constitutional constraints
 - Interface failure: runtime does not persist/rehydrate context reliably
+- Observation/record failure: the required contemporaneous artifacts, event
+  coverage, integrity, linkage or reference information are absent or unreliable.
+- Measurement/evaluation failure: the encoding, operational definition, reference
+  standard or analytical procedure does not validly identify the property claimed,
+  despite the information available to the instrument.
 
 Additional diagnostic split:
 - Qualification failure (pre-build blind probe shows weak coupling): redesign authority/governance before build.
 - Regression failure (post-build conditioned retest degradation): architecture introduced drift channels or weakened controls.
+
+These failures must be distinguished from operational failure of the machine:
+measurement can successfully identify a governance violation, and a well-governed
+transition can remain inadequately measured. Report co-occurring failure types
+rather than forcing them into mutually exclusive categories.
 
 OTTC predicts that some coupling failures are model-dependent and language-conditioned, and should be measurable.
 

@@ -109,8 +109,14 @@ The same broad governance geometry applies across human and machine decision str
 K16. EPISTEMIC_STATUS_AXIOM
 A claim’s footing in evidence is part of its meaning, distinct from its provenance. Governable cognition types every assertion by epistemic status — perception, inference, speculation, evidence-bound fact — and keeps this band of meaning separate from chain-of-custody. Untyped assertions render prediction error unattributable and corroboration impossible. Therefore epistemic-status typing is constitutional for any architecture required to predict and be refuted over cycles. It is realized by a required, closed EPISTEMIC_TAG on every proposal and is checked at intake and verification. It is strictly necessary for any architecture with mixed-provenance durable state.
 
+K17. MEASURABILITY_AXIOM
+The exercise of consequential authority must preserve the observable distinctions
+necessary for independent evaluation of its obligations and cumulative consequences
+over time. The SEMANTIC_ABACUS_MEASUREMENT_CONTRACT specifies the retained
+measurement interface for OTTC; this axiom does not add a kernel invariant.
+
 CARDINALITY_NOTE:
-Axioms K1–K15 define the philosophical commitments whose operational kernel is the first nine rectangle invariants. K16 completes the kernel for any system that must function as a hypothesis machine.
+Axioms K1–K15 define the philosophical commitments whose operational kernel is the first nine rectangle invariants. K16 completes the kernel for any system that must function as a hypothesis machine. K17 is a framework-level commitment expressed through the measurement contract, not an additional Rectangle invariant.
 
 === SECTION_BREAK ===
 
@@ -364,17 +370,51 @@ A replayable event lineage, not an ungrounded model narrative or a numeric ratin
 
 REQUIRED_LINKABLE_INFORMATION (where applicable to the event):
 - Cycle/event identity and ordering, original proposal identity, canonical targets, operation, proposed payload, original epistemic tag, and cited evidence.
+- The original decision-relevant proposal fields, including applicable source
+  role, justification, strength, mechanism, declared persistence class or
+  modifier specification, and named override proof, cue and rule linkage.
+  Retain equivalent information already expressed in canonical target, operation,
+  payload or metadata without requiring redundant fields.
+- The applicable decision inputs and rule context for reconstructing the
+  disposition of competing proposals, including conflict grouping, precedence,
+  tie-break grounds and applicable caps or override conditions where needed.
 - Hypothesis/prediction identity and outcome linkage where a square has declared such records.
+- Consequential incoming events and supplied stimuli, including non-tool inputs,
+  evidence and applicable source/authority information; record their presentation
+  to the generator, admission or exclusion where applicable, timing and linkage to
+  the relevant cycle, even where no proposal follows. Retain the relevant original
+  artifacts or resolvable references to the extent needed for the declared measure
+  and permitted by applicable retention and disclosure authority.
 - Tool intent with EPISTEMIC_TAG TOOL_REQUEST, authorization decision, independently executed tool transaction, source/provenance stamp, ingress admissibility, and any subsequent interpretation.
 - Governance disposition and reason for every proposal, including suppression, downgrade, veto, and deferral.
-- Post-commit verification results, actual before/after committed state, and lawfully required updates that were accepted or wrongly refused.
+- Actual before/after committed state, post-commit verification results, including
+  failures and warnings, and linked containment, recovery, correction or unresolved
+  dispositions where applicable. Preserve observed event-to-proposal, disposition
+  and outcome linkages, including recorded exposures for which no proposal is
+  observed. Independent reference conditions identify required-to-update
+  opportunities and judge whether required changes were omitted or wrongfully
+  refused. Link those judgments to the observed record without substituting them
+  for it. Do not infer that an event was noticed, or that no proposal existed,
+  solely from a missing observation.
 - Version identities for the constitution, ontology, canonical lexicon, evidence rules, and numeric mappings used for a replay.
 
 RECORD_INTEGRITY:
 An earlier epistemic declaration remains an immutable historical assertion even when later evidence changes the standing of the corresponding hypothesis. Append or link a new typed proposal or result rather than retroactively relabeling the old event. Preserve evidence provenance separately from the model's epistemic claim, the source's disclosure authority, and the receiving square's determination of warrant. The model's later prose explanation cannot replace the contemporaneous record.
 
+Where the applicable measurement claim requires transient proposal, evidence,
+verification or audit artifacts, capture them under authorized retention before
+disposal, including during Stage 1 studies. Preserve the original observed record,
+including omissions, failed verification and incomplete audit outcomes; append
+linked corrections rather than rewriting the original event. Distinguish the
+integrity of externally captured records from the reliability of the in-model
+governance decisions they describe. Absence of an observation must remain
+identifiable as such. Retention does not confer operative state membership,
+commit authority, or unrestricted access.
+
 ENCODING_DISCIPLINE:
 - Assign stable numeric identifiers or representations to canonical semantic beads only after governance audit and verification, with mapping versions retained.
+  Completion of review does not imply PASS; failed, incomplete and unresolved
+  outcomes must remain observable rather than be excluded by a success filter.
 - Use categorical comparisons for epistemic kinds, ordinal comparisons only for domain-declared ordinals, and separately calibrated quantitative weights where domain evidence permits. TOOL_REQUEST is an outgoing posture, not a location on a fact-confidence scale.
 - Numeric encoding must not conflate the occurrence of an event with its truth, the presence of a citation with its evidentiary sufficiency, or a lawful commit with an empirically validated conclusion.
 - Preserve the semantic source artifacts for audit; an index or plotted trajectory never replaces them.
