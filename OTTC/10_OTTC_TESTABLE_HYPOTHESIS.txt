@@ -45,6 +45,9 @@ This is OTTC makes behavior more governable and state evolution more legible.
   - verification pass
   - epistemic-status typing (EPISTEMIC_TAG on every proposal)
   - external deterministic governance layer
+- Observational condition of each investigated function: record present, reduced or
+  withheld, and where it is captured and retained (see
+  TWO_SURFACE_FUNCTIONAL_AND_OBSERVATIONAL_INVESTIGATION)
 
 === SECTION_BREAK ===
 
