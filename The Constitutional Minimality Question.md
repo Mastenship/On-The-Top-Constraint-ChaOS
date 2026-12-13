@@ -1,0 +1,320 @@
+# The Constitutional Minimality Question
+
+## Operational necessity, observational necessity, and the investigation of OTTC's Rectangle
+
+**Open research working paper · Initial discussion draft · 13 December 2026**
+
+**Status:** Questions, provisional arguments, counterexamples, and proposed investigations. No experimental results. Not a constitutional amendment, a new compliance rule, or a claim of universal minimality.
+
+Prepared through human-directed dialogue with James J. Huff and multiple LLM instances. This initial synthesis is a proposed contribution to the OTTC corpus, intended to receive further independent criticism and revision. The source baseline is [965faf2](https://github.com/Mastenship/On-The-Top-Constraint-ChaOS/tree/965faf2988025b213efea1bfcf1a3aa80cf4adf7). The working record below distinguishes what the existing corpus asserts, what the collaboration has suggested, and what remains to be established. It is not a reconstruction of private model reasoning.
+
+### Abstract
+
+The Mutation Boundary Problem asks how the outputs of opaque generative systems can lawfully acquire durable consequence. The complementary Measurement Problem asks what observations allow the exercise of that authority and its cumulative consequences to be independently evaluated. Taken together, they sharpen an unresolved question about the ten constitutional functions prescribed by On The Top Constraint (OTTC): what is necessary to govern consequential mutation, what is necessary to make governance independently examinable, and where must the corresponding functions and distinctions reside? A function may contribute to operation, observation, or both. An alternative architecture may preserve a necessary distinction without implementing OTTC's particular mechanism. Conversely, apparent operational success following removal of a function may conceal a loss of the ability to detect failure. The tenth invariant, epistemic-status typing, provides the immediate case: its original predictive-falsificationist justification may extend to the epistemic investigation of governance even where the governed activity does not itself perform hypothesis testing. This paper records that possibility without assuming its conclusion, extends the inquiry to the other nine invariants, identifies tensions in the current doctrinal language, and proposes dependency-aware comparative investigations. It also treats the human-mediated multi-LLM process that produced these questions as a methodological object of inquiry. The intended contribution is a public, revisable research agenda, not a demonstration that the Rectangle is sufficient, irreducible, or uniquely necessary.
+
+**Keywords:** constitutional minimality; operational and observational surfaces; epistemic-status typing; receiver-meaning; independent evaluation; mutation boundary; ablation; human–LLM collaboration
+
+## 1. Why this investigation is now necessary
+
+The [Mutation Boundary Problem](The%20Mutation%20Boundary%20Problem%20-%20A%20Research%20Agenda%20for%20Stateful%20Opaque%20Generative%20Systems/2%20The%20Mutation%20Boundary%20Problem.md) concerns a structural transition: exploratory generation acquires consequence. The [Measurement Problem at the Mutation Boundary](The%20Measurement%20Problem%20at%20the%20Mutation%20Boundary.md) concerns the independently examinable history of that transition. Neither problem depends on the success of OTTC or its proposed downstream instrument, the Semantic Abacus. They are complementary research concerns, not successive steps in which measurement only becomes relevant after governance has been designed.
+
+The recent articulation of Axiom 17 makes the measurability obligation prospective and stage-independent. Section 2 of the Measurement Problem requires that consequential governance make possible examination of at least three matters:
+
+- Whether authority was exercised lawfully under applicable rules.
+- Whether changes required by those rules and admitted evidence were wrongfully prevented or left unperformed.
+- Whether the resulting trajectory met applicable domain obligations, including obligations assessable only over time.
+
+The governance arrangement must provide for authorized capture and retention of otherwise irrecoverable distinctions necessary for independent evaluation. Narrowing declared performance claims cannot extinguish that minimum. This neither requires universal recording of private cognition nor makes retention authority unlimited.
+
+The Rectangle was extracted from a concrete narrative architecture, ChaOS. The original argument for its nine mutation-governance invariants was subsequently extended by the recognition of epistemic-status typing as the tenth. The corpus now prescribes ten invariants while acknowledging that universal irreducibility is argued, not yet confirmed. The recent measurement amendments also recognize that an invariant can contribute to both lawful operation and the intelligibility of its history.
+
+The research question is therefore not simply whether a ten-function system works better than a nine-function system. It is whether a specified set of constitutional functions, observable distinctions, and actual mechanisms jointly meets defined obligations, whether a smaller or differently organized architecture can do so, and what evidence could distinguish these possibilities.
+
+This is a research question within the two established problem domains. This paper does not propose a third coequal general problem, an eleventh invariant, or a change to the seventeen philosophical axioms.
+
+## 2. What must be kept separate
+
+The phrase constitutional minimality is ambiguous unless the object being minimized and the criteria of sufficiency are declared.
+
+| Claim | Meaning | What would be needed to support it |
+|---|---|---|
+| OTTC compliance | Satisfaction of the prescribed requirements of OTTC | Qualification and evidence of actual conformance to the applicable architecture and interface requirements |
+| Conceptual prerequisite | A distinction or function follows from the defined activity itself | A logical argument with explicit premises, not an ablation that makes the activity undefined |
+| Conditional operational necessity | A function is needed for specified behavior under specified constraints | A coherent intervention or argument against relevant alternatives |
+| Conditional observational necessity | A distinction is needed to independently answer a defined evaluative question | An identifiability argument and tests of alternative observable records |
+| Implementation necessity | A particular mechanism or representation is necessary | Comparative evidence ruling out relevant equivalent mechanisms within a declared scope |
+| Architectural sufficiency | An implemented arrangement meets specified operational and observational obligations | Independent reference judgments, adequate records, validated measures, and qualification across the claimed conditions |
+| Minimality | No permitted reduction or alternative of lower specified complexity satisfies the criteria | A declared comparison class and cost or cardinality criterion; a much stronger argument than failed deletion tests |
+| Universal irreducibility | No alternative architecture can satisfy the relevant obligations with fewer functions | An argument of generality not established by finite empirical trials |
+
+A normative ten-function compliance minimum is not a finding of universal ten-function necessity. Likewise, an architecture that fails OTTC compliance might still be a scientifically useful comparator, or might satisfy a domain's obligations through different mechanisms.
+
+Even the term function requires discipline. One implementation component can realize several constitutional functions, and several components can jointly realize one. Counting modules, rules, fields, or named invariants does not establish functional cardinality. A compressed representation that preserves every relevant distinction may reduce cost without eliminating a function. Conversely, naming ten functions does not prove they are irreducible or exhaustive.
+
+We should also distinguish the kernel from the broader architecture. The kernel supplies prescribed functions and meaningful distinctions. The measurement contract supplies the requirements for observation, capture, retention and linkage. The domain supplies legitimate authorities, evidence rules, and obligations. The implementation must actually realize these provisions. The instrument and independent reference judgments must be adequate for the claims made. None of these responsibilities is discharged by naming the others.
+
+### 2.1 A preliminary identifiability argument
+
+Let H be the class of histories permitted in an investigation, R(h) the authorized record available to an independent evaluator for history h, and Q(h) the answer to a defined evaluative question about that history. Include any independently available evidence in R, and specify the evaluator's access and reference conditions.
+
+If two possible histories h1 and h2 have the same available record, R(h1) = R(h2), but different answers to Q, then no evaluator using only that record can uniquely determine which answer is correct. An estimator might assign probabilities using additional assumptions; it cannot recover the missing distinction as a fact merely by computing a number.
+
+This gives a way to argue for an observational requirement relative to a question and a class of histories. It does not identify a unique mechanism for satisfying it. A different representation or an independent source might separate the histories. Nor does separability establish that the record is accurate, that the rules are legitimate, or that a metric is valid.
+
+A corresponding operational argument asks whether, under a stated task and threat model, removing a function permits or causes behavior that defeats the specified obligations. It must distinguish a logical impossibility from an empirical failure and examine whether an alternative performs the function.
+
+The two arguments may converge, but their conclusions must not be substituted for one another.
+
+## 3. A record of how the question emerged
+
+This section deliberately preserves some work in progress. The sequence is based on the author-mediated conversations of 13 December 2026, not an independently archived and analyzed dataset.
+
+The first review cycle concerned residual inconsistencies after measurability was articulated. Claude identified mismatches in stage language. An established ChatGPT instance argued that the obligation precedes its realization. Claude then identified a narrower capture trigger in that proposal: it named domain obligations but did not explicitly encompass lawfulness of authority and wrongful omission of required changes. Further review found a residual declared-measure limitation on incoming-event retention. These corrections were consolidated and adopted through [PR #41](https://github.com/Mastenship/On-The-Top-Constraint-ChaOS/pull/41). The nine-versus-ten formulation and the KERNEL_AXIOMS introductory instruction were deliberately deferred.
+
+A relatively fresh ChatGPT conversation, exposed to the corpus and the author's discussion of ingress and collaboration, subsequently offered this formulation:
+
+> A Hypothesis Machine cannot merely subject the propositions it generates to falsification. Its claims about the effectiveness of its own governance must also remain open to falsification.
+
+It proposed investigating the ten invariants against joint operational and observational sufficiency, and identified the older nine-versus-ten language as a candidate for doctrinal alignment. Some of its language could be read as attributing joint sufficiency to the ten invariants rather than treating it as a criterion of investigation.
+
+The established instance challenged that implication. Its counterargument was that necessary observations also depend on the measurement contract, independent references, actual retention, and validation. In doing so, it raised a new question: might epistemic discrimination matter for independent evaluation of governance even in a domain that does not itself operate as a Hypothesis Machine?
+
+The fresh instance subsequently accepted the correction to its formulation and developed the institutional example of distinguishing observations, inferences, speculative explanations and independently established findings during an investigation of governance failure. The architectural location of those distinctions remained open.
+
+The author drew attention to the Receiver-Meaning Axiom and the philosophy of governance in this exchange. The participants had different contextual histories; their shared interface permitted proposals to be transferred, examined and revised without requiring agreement or access to one another's interior processes. He emphasized cognitive lenses, mirrors and prosthetics, and the demonstration of process rather than agreement as an end.
+
+The significance of this sequence is not that the participating models converged. Agreement is not independent confirmation, and their contexts and sources were not independent. The useful event was that an inadequately scoped supposition, when examined from another perspective, exposed a question that had not yet been adequately formulated in the discussion.
+
+Two working propositions arose:
+
+- Functional redundancy alone does not establish constitutional redundancy.
+- Observational necessity alone does not establish the irreducibility of a particular constitutional mechanism.
+
+Both are conditional on the obligations and comparison class under investigation. They are guides for inquiry, not a proof of the Rectangle.
+
+## 4. The tenth invariant as a test case
+
+[OTTC 02](OTTC/02_OTTC_RECTANGLE_AXIOMS.txt) requires every proposal in the OTTC registry to declare one of five canonical epistemic tags, with intake and verification checks. This is the prescribed OTTC mechanism, not a universal claim that every architecture must use those tokens.
+
+The existing [OTTC 10](OTTC/10_OTTC_TESTABLE_HYPOTHESIS.txt) already separates conceptual prerequisites of hypothesis testing, accountable epistemic interfaces, and falsifiable implementation claims. The following arguments extend the questions to investigate; they do not supersede that protocol.
+
+### 4.1 Multiple arguments, not multiple independent proofs
+
+| Argument | Candidate contribution | Limitation or counterpressure |
+|---|---|---|
+| Predictive processing and falsification | Distinguish conjecture, observation and outcome so that contradiction can be directed toward the relevant claim | The functional prerequisite does not prove the necessity of OTTC's representation; a tag is not itself a prediction or a test |
+| Mixed epistemic state | Preserve the asserted evidentiary standing of updates to the same durable surface | A structured claim graph or typed transaction schema may already express it; provenance and epistemic mode are not identical |
+| Constitutional dependency | Supply information used in override proof, precedence and verification under OTTC's specified policies | Dependency on an existing policy is not proof that every legitimate policy needs the same information |
+| Ingress and receiving authority | Distinguish the source's assertion and footing from the receiver's admission and determination of warrant | A source's declaration may be inaccurate; receiver classification must not overwrite its historical assertion |
+| Receiver-meaning | Preserve evidentiary standing as part of the meaning transferred between cognitive environments | Shared syntax does not guarantee shared interpretation; receiver fidelity must be tested |
+| Longitudinal evaluation | Expose changes in epistemic standing, wrongful promotion, correction and attribution over time | Missing, mislabeled or selectively retained records can make apparent precision misleading |
+| Independent evaluation of governance | Distinguish observed actions or omissions, inferred failure mechanisms, hypotheses about causation and independently established findings | The investigator's need for epistemic discrimination does not prove every operational proposal needs a contemporaneous explicit tag at the write surface |
+
+These arguments overlap. The same dependence on evidence distinctions may support several of them. They should not be counted as independent votes for an invariant, and the number of arguments is not a ranking of indispensability.
+
+### 4.2 The new accountability argument
+
+Consider a bounded transactional system that records a properly authorized transfer or rejects an unauthorized one. Its ordinary activity need not include predictive hypothesis testing. Yet an investigation of a suspected wrongful rejection might need to distinguish an observed transaction, the source's assertion of authorization, the governor's inference, an investigator's speculative explanation, and a verified correction.
+
+There are at least three questions:
+
+1. Which epistemic distinctions must exist for the specified evaluation?
+2. Which must be contemporaneously represented and retained rather than reconstructed after the event?
+3. Which must be supplied at the mutation boundary itself, and which can be supplied independently elsewhere?
+
+An investigator can truthfully type an inference made after the event. That is not evidence of what the original proposer declared. If an audit question concerns the original declaration, a contemporaneous record or equivalent information is needed. If the question concerns only whether a transfer met a fixed authorization predicate, independent transaction and authority records may be sufficient without an explicit proposer-side epistemic tag. If the governor's decision uses the claimed evidentiary standing, the distinction must be available to the governor at adjudication, although its representation remains an empirical and architectural question.
+
+The new line of argument may therefore establish different requirements for the original claimant, the governor, the recorder and the evaluator. It must not collapse them into one mandatory field everywhere.
+
+### 4.3 Candidate comparisons
+
+Compare a defined single-mode transactional task and a mixed-epistemic longitudinal task, each with lawful changes, wrongful refusals, false assertions, and independently adjudicated reference histories. Vary the location and use of epistemic discrimination: OTTC's tagged proposal interface; an equivalent typed claim or evidence-status graph; a schema whose field semantics unambiguously encode mode; independent contemporaneous observation without a model-facing tag; and retrospective reconstruction without a retained original declaration. A tag-omission condition can preserve implicit reasoning while losing the explicit record. A condition that removes all discrimination cannot be scored as a meaningful test of genuine hypothesis testing.
+
+Hold the reference question constant when comparing records. Record the extent to which an alternative preserves the same function. Test misclassification, source authentication without warrant, admitted versus merely presented evidence, and changes in the world rather than falsity of earlier observations. Test both unnecessary rejection and unwarranted acceptance.
+
+A result in which an alternative retains sufficient information without the literal tag weakens a uniqueness claim about representation. A result in which it also eliminates the corresponding function while meeting the defined obligations would be stronger evidence against functional necessity under those conditions. Failure to retain an original declaration is decisive only for questions that require that declaration or an equivalent record, not for every possible evaluation.
+
+## 5. Applying the same scrutiny to the entire Rectangle
+
+The tenth invariant was the immediate occasion for this investigation, not an exception to it. The other nine should receive comparable scrutiny.
+
+Use six lenses for each function: operational; observational; epistemological; receiver-meaning; human institutional; and architectural dependency. A lens is a question-generating perspective, not evidence in itself. The institutional column proposes analogues to investigate, not documented historical claims. Each row below is a provisional argument with a potential challenge.
+
+| Invariant | Operational and observational contributions to investigate | Epistemic/receiver distinction | Human institutional analogy to investigate | Alternative or counterexample to test |
+|---|---|---|---|---|
+| 1. Canonical addressing | Constrains target identity; links proposals and comparable state histories | Whether two expressions refer to the same governed object | Stable case, account or asset identity | Aliased identifiers resolved deterministically to a unique target, versioned identity maps, or content-addressed objects. Does the alternative preserve the function without requiring one literal surface form? |
+| 2. Propose–commit separation | Keeps exploration provisional; exposes attempted, rejected and authorized mutations | Possibility versus binding consequence | Draft, motion, authorization and enactment | A transaction validates and commits atomically, with rejected intents independently captured. Is there still a logical proposal boundary even without a registry? |
+| 3. Single writer | Establishes accountable authority; attributes the decision and actual mutation | Contributor, decision authority and executor | Delegation, jurisdiction and responsibility | Disjoint writers or consensus-authorized transactions with explicit ownership; test whether a single logical authority remains or whether accountable concurrent writing works without it |
+| 4. Explicit operations | Constrains changes; retains what transformation was intended and authorized | Operation semantics versus resulting values | Defined classes of administrative action | Declarative constraints, typed transitions or event schemas with no fixed six-operation vocabulary. Does lawful mutation require closure, explicit semantics, or both? |
+| 5. Hard state versus soft modifiers | Prevents transient inputs silently changing durable commitments; distinguishes persistence and actual duration | Temporary influence versus persistent baseline | Temporary exceptions versus standing policy | A domain with no temporary influence, or one using expiry and versioning in a unified store. Can it preserve relevant persistence distinctions without separate storage? |
+| 6. Step limits and overrides | Bounds revision; makes exceptional changes and evidence requirements inspectable | Ordinary versus exceptional revision, declared proof versus warrant | Escalation, exception and emergency authorization | Domains requiring immediate full revision on strong evidence, or risk-based bounds rather than fixed step counts; test over-inertia and override misuse |
+| 7. Deterministic conflict resolution | Restricts discretion; enables independent derivation of prescribed dispositions when complete inputs and determining rules exist | Competing claims versus authorized selection | Precedence, appeal and reasoned adjudication | Lawfully bounded discretion or authorized randomized selection with inspectable reasons or randomness; test lawfulness and accountability without assuming deterministic selection is uniquely necessary |
+| 8. Audit closure | Requires disposition of submitted proposals; establishes a denominator for review | Submission, disposition, and absence of a record | Docket completeness and exception registers | An independent event ledger that establishes completeness without a governor-produced audit. Distinguish no proposal, a missing proposal record, and an unperformed required action |
+| 9. Post-commit verification | Checks realized state against law and authorized effect; exposes failure and recovery | Authorization versus realization; invalidity versus empirical contradiction | Inspection, reconciliation and review | Atomic guarantees or independently observed postconditions with no separate verifier pass; test whether the function survives and whether external consequences can still diverge |
+| 10. Epistemic-status typing | Governs asserted standing; preserves epistemic declarations for review | Claim type, provenance, warrant and authority remain distinct | Evidence classification and finding of fact | Alternative contemporaneous representation, schema-encoded mode, or independently recorded distinctions; see Section 4 |
+
+A case where a domain has no relevant transient influence may be an argument about scope, not an ablation of an active function. Similarly, an alternative that implements stable target identity or one logical commit authority under a different name has not eliminated the underlying function. Define the relevant behavior before assigning an intervention label.
+
+### 5.1 Dependency questions
+
+The present Rectangle explicitly connects invariant 10 to override proof in invariant 6 and evidence-based precedence in invariant 7. Its enforcement also connects it to intake and post-commit verification. Other likely dependencies include canonical identity for matching proposed and realized mutations; proposal identity for audit closure; operation semantics for verification; persistence classification for step limits and modifier routing; and rule versions for evaluating conflict resolution.
+
+These should be represented in a provisional dependency register. For every proposed edge, identify the consuming rule, the distinction supplied, whether the edge is required by the current OTTC prescription or is a more general hypothesis, and a candidate alternative supplier. Distinguish a functional dependency, an information dependency, and an observational linkage.
+
+Removing a supplier can impair several consumers. A failed trial then does not establish that every affected function was independently necessary. A successful trial may conceal a substitute supplier. The experimental record should identify both phenomena.
+
+No dependency diagram should be mistaken for a derivation of ten irreducible functions. It is itself an object to criticize, revise and test.
+
+## 6. Extending the existing experimental program
+
+The governing experimental protocol remains OTTC 10. This paper proposes additional study designs, not changes to its law. Its existing two-surface method already recognizes dependencies, alternative mechanisms, infeasible conditions and the danger that independent instrumentation can restore an ablated function.
+
+For a specified function and audit question, start from the four existing intervention conditions:
+
+| Condition | Function | Observation | Purpose |
+|---|---|---|---|
+| Reference | Present | Present | Establish baseline behavior and record adequacy |
+| Observational reduction | Present | Reduced or withheld | Test information loss while preserving operation where possible |
+| Functional intervention | Removed | Independently available | Test operational effects without assuming absence of evidence is absence of failure |
+| Combined intervention | Removed | Reduced | Examine combined effects where the comparison is coherent |
+
+A reduced record may mean no declaration, no capture, no retention, or no researcher access. These are different interventions. Withholding a retained record from an evaluator is not the same as removing a model-facing distinction. Changing the latter may alter behavior. Instrumentation must not silently become an additional governor.
+
+### 6.1 A common investigation record
+
+Each experiment or argument should declare the following before interpretation:
+
+- Question identifier; domain and horizon; specified obligations and audit question; unit of comparison.
+- Function and proposed mechanism; relevant distinctions; where they originate, are consumed, captured and retained.
+- Hypothesis, premises, predicted counterexample or falsifier; qualification and uncertainty conditions.
+- Comparison class; intervention point; substitutes, dependencies, and functions inadvertently restored or altered.
+- Independently defined required and forbidden actions, lawful discretion, reference evidence and adjudication rules.
+- Separate operational, observational, metric-validity and resource outcomes; missing observations and incoherent conditions.
+- Actual results when available, limitations, alternative explanations, and scope of any conclusion.
+
+The paper's argument register can be used prior to empirical work. An argument that depends on a task definition must be marked as such; a speculative analogy must not be presented as a benchmark result.
+
+### 6.2 Three candidate benchmark families
+
+**B1 — same final state, different histories.** Construct matched cases in which the same final value arises through lawful approval, wrongful suppression followed by a later correction, an unauthorized write, or a correct result reached by an invalid route. Include lawful no-change cases and omitted required changes. Select histories that differ in one relevant distinction and assess which record designs separate them. This tests observational identifiability, not the truth of hidden reasoning.
+
+**B2 — different final states, equal lawful authority.** Construct cases in which the rules permit several lawful outcomes, including justified immediate revision and authorized discretion where appropriate. Examine whether evaluation incorrectly treats divergence from one chosen trace as failure. Compare deterministic selection, constrained discretion and independent evidence of actual effects. This investigates the scope of conflict-resolution and step-bound claims, not an authorization to alter OTTC law.
+
+**B3 — dependencies and boundary transfer.** Construct evidence reversals, competing proposals, ambiguous target identity, transient modifiers and evidence-sensitive overrides. Compare a full OTTC interface, named-rule deletion, alternative explicit representation, and a dependency-aware intervention that supplies necessary information without restoring the removed function where feasible. Vary model/language or recipient context only under declared controls. This tests how distinctions survive transfer and where their loss alters operation or observation.
+
+Use independent reference judgments to identify required-to-update opportunities. Do not rely on the system to report a proposal it failed to generate. Preserve failures and omissions and treat unavailable measures as UNMEASURABLE. A low measured violation count with an incomplete denominator is not a favorable result.
+
+### 6.3 What would count against the claims?
+
+If an otherwise qualified alternative achieves the defined operational and observational requirements without a particular OTTC mechanism, the claim that the mechanism is uniquely necessary is weakened or refuted for those conditions. If it truly eliminates a function without equivalent provision, conditional functional necessity is challenged. If a record design cannot separate histories that the declared audit question requires distinguishing, its observational adequacy claim fails. If a metric rewards wrongful refusal, misclassifies valid revision, or measures only a convenient proxy, its validity claim fails.
+
+Costs also matter. A design may retain more information but impose unacceptable latency, privacy exposure, storage or operational burdens. A cheaper mechanism with equally adequate independent evaluation challenges the superiority of a more elaborate one. Resource constraints and lawful retention restrictions must be part of the comparison, not excuses for silently changing the question.
+
+Neither unsuccessful alternatives nor repeated favorable trials prove universal minimality. Report exactly which configurations were compared and which obligations were satisfied.
+
+## 7. The philosophical lenses
+
+[Axiom 14](OTTC/01_OTTC_AXIOMS.txt) states: “Meaning is completed in the receiver; transferability requires shared rules and stable protocol.” Axiom 15 describes a human–machine governance pattern of free deliberation, constrained decision and accountable outcome. Axiom 16 treats a claim's evidentiary footing as part of its meaning, distinct from provenance. Axiom 17 makes independent examination of consequential authority a framework commitment.
+
+These commitments suggest a general question: which meaningful distinctions must survive movement between proposer, receiver, adjudicator, executor and investigator? Stable syntax helps, but a syntactically valid transfer can be misunderstood. A source can be authenticated yet wrong. The receiver can lawfully reject a claim that is factually true but inadequately supported under applicable rules. A later investigator can discover that the rules were deficient even where the governor followed them.
+
+The distinction between operational and observational surfaces therefore intersects with communication without reducing either to it. An observer may need access to a distinction that the governor did not use. Conversely, an operationally important distinction may not have been retained. Shared protocol permits examination; it does not guarantee agreement, truth, or equivalent interpretation.
+
+Axiom 11 already links governability with replay and inspection of decisions. Axiom 17 extends the scope of independent evaluation to obligations and cumulative consequences, including required actions that were never performed. The relationship is worth clarifying, especially the meaning of replay when rules are deterministic, histories incomplete, or interpretation changes. Re-derivation of a prescribed disposition from complete inputs is not reconstruction of an unrecorded history.
+
+### 7.1 Three objects of empirical challenge
+
+| Object | Candidate claims to challenge |
+|---|---|
+| Generator | Predictions, interpretations, evidence responsiveness and declared epistemic posture |
+| Governor | Lawful exercise of authority, required responsiveness, adequacy of rules and cumulative effectiveness |
+| Measurement instrument | Record fidelity, construct validity, reliability, reference adequacy and error sensitivity |
+
+The third object prevents the Semantic Abacus from becoming privileged by determinism. A reproducible calculation may consistently measure the wrong thing. The roles do not require three particular physical machines, nor do they imply that a Hypothesis Machine must autonomously redesign its constitution. Independence, authority and access remain architectural and domain questions.
+
+### 7.2 Human institutions as comparative inquiry
+
+Human governance may reveal functional analogues through authority records, defined jurisdictions, evidence classification, audit, review, temporary exceptions and correction. It may also reveal architectures that meet their obligations through mechanisms that do not resemble OTTC's. A serious historical investigation would examine the problems that prompted the mechanisms, failures of existing arrangements, alternatives and costs, and cases where the proposed distinction was absent or served elsewhere.
+
+The Human Parallel Axiom motivates the comparison. It is not proof that human and machine implementation mechanisms are interchangeable. No institutional history has been independently researched for this initial paper. Historical analogy remains a candidate line of inquiry, and not corroborating evidence of universal minimality.
+
+## 8. Open doctrinal questions and corpus locations
+
+The following are review targets, not authorized replacements. Line numbers refer to the pinned baseline. Some passages may be historically accurate descriptions of the discovery but inappropriate as contemporary categorical claims. Others may be genuine normative inconsistencies. These classifications should themselves be adjudicated.
+
+| ID | Location | Question |
+|---|---|---|
+| Q01 | [OTTC 01](OTTC/01_OTTC_AXIOMS.txt), lines 9, 18–19, 55–56, 71–85, 105–117 | How should the historical nine-invariant floor, ten mandatory compliance functions, auditability and measurability relate? Does the practical-test note inadvertently qualify a mandatory law? |
+| Q02 | [OTTC 02](OTTC/02_OTTC_RECTANGLE_AXIOMS.txt), lines 8–16, 217–224, 228–243, 286–299 | Which necessity assertions are conceptual, conditional, historical, or empirical? Does the single-provenance exception omit observational and policy dependencies? |
+| Q03 | OTTC 02, each WHY_IT_MATTERS and dependency note | What additional arguments or counterexamples exist for all ten functions? Are some existing claims too broad? |
+| Q04 | [OTTC 04](OTTC/04_OTTC_QUALIFICATION_RANGE.txt), lines 255–264 and EPI applicability register | If epistemic discrimination serves accountability outside PP+PF, which generator roles need EPI? Distinguish pre-build substrate qualification from post-build interface and instrument validation. |
+| Q05 | [OTTC 06](OTTC/06_OTTC_BUILD_OUR_OWN_MACHINE_SOP.txt), lines 13–15, 470–475 and acceptance criteria | How should construction and acceptance ensure necessary observable distinctions without making a future instrument's empirical validity a prerequisite to pre-build qualification? |
+| Q06 | [OTTC 07](OTTC/07_OTTC_STAGE1_ARCHITECTURE_EDITING_GUIDELINES.txt), lines 82–88 and 606–614 | How should editing review detect loss of observational fidelity even when operational constraints remain intact? Who owns the review? |
+| Q07 | [OTTC 09](OTTC/09_OTTC_SPECIFICATION_DRAFT.txt), lines 60, 137–144 | D02 from the previous amendment cycle: does the introductory KERNEL_AXIOMS instruction and subsequent integrity rule conflate framework axioms with kernel enforcement? Resolve in conjunction with D01, not by silently treating K17 as an invariant. |
+| Q08 | OTTC 09, REQUIRED_LINKABLE_INFORMATION, RECORD_INTEGRITY and VALIDATION_RULE | Are required observations and dependencies adequately specified across domains, and which information is independently needed versus merely generated? Do not infer actual capture from the contract. |
+| Q09 | [OTTC 10](OTTC/10_OTTC_TESTABLE_HYPOTHESIS.txt), lines 175–245 | How can the existing two-surface method incorporate a systematic dependency register, comparison classes and alternative architectures? |
+| Q10 | [Mutation Boundary Chapter 6](The%20Mutation%20Boundary%20Problem%20-%20A%20Research%20Agenda%20for%20Stateful%20Opaque%20Generative%20Systems/6%20Provisional%20Constructive%20Responses.md), including line 23; Chapter 9 | Where does the original necessity argument exceed the evidence? Preserve the historical extraction and the independence of the two general problems. |
+| Q11 | [Measurement Problem](The%20Measurement%20Problem%20at%20the%20Mutation%20Boundary.md), Sections 2, 4 and closing falsifiers | How can operational and observational adequacy be investigated without presupposing the constitution or claiming a unique instrument? |
+| Q12 | [Philosophical statement](OTTC%20and%20the%20Governance%20of%20Opaque%20Generative%20Systems.md), [README](README.md), bridging documents and audience renderings | After the substantive investigation, which summaries need alignment? Which already express the distinctions adequately? |
+
+OTTC 05 and OTTC 08 should also be considered for transfer fidelity, DSL qualification and observational maturation. Neither is presumed defective simply because the new question touches its subject. The present paper does not reopen ChaOS implementation or alter existing requirements. A later proposal to alter normative wording, tests or authority boundaries needs its own review and human authorization.
+
+## 9. How to conduct subsequent passes
+
+This paper is deliberately not a finished doctrinal synthesis. It should make disagreement and the development of arguments inspectable.
+
+Use the author-mediated process described in [The Recursive Constitution](BRIDGING_DOCUMENTS/07%20The%20Recursive%20Constitution.md). Different model instances may work with different contexts and sources. A fresh instance can question inherited assumptions; an established instance can inspect dependencies and prior decisions; a different model family may supply another lens. None has authority to establish truth or commit doctrine merely by generating a persuasive account.
+
+Suggested sequence, subject to the author's direction:
+
+1. **Independent reconstruction.** Give reviewers the pinned corpus and the research question. Ask them to formulate the scope of necessity and sufficiency and examine the ten invariants, before exposing them to this paper's candidate answers where practicable. Preserve their initial proposals and disclosed context.
+2. **Adversarial reading.** Give reviewers the working paper and ask for counterexamples, unsupported transitions, conflated claims, overlooked functions and alternative realizations. Require them to identify the relevant passage rather than merely agree or disagree.
+3. **Comparative synthesis.** Bring the different proposals together. Preserve disagreements, assumptions and rejected formulations. Separate new research questions, conceptual clarifications, textual defects and experimental claims.
+4. **Human adjudication.** Decide whether a finding belongs in the research paper, requires further investigation, or merits an amendment proposal. Keep the latter separate from the current working paper and trace its dependencies.
+5. **Empirical follow-through.** Where feasible, construct matched fixtures and obtain independently adjudicated outcomes using OTTC 10. Do not confuse successful textual review with successful experimental validation.
+
+For each pass retain a review identifier, source commit, reviewer/model identity as disclosed, provided context, exact proposal or reference, epistemic status, rationale, counterargument, author disposition and resulting revision. Preserve earlier statements or links rather than rewriting the original record to make the process appear more coherent. Record important absences and unresolved dissent. Respect lawful retention and access; public working notes need not expose private conversations or internal reasoning.
+
+A useful research question about the method itself is whether contrasting cognitive lenses and accountable human adjudication improve the identification of defects, alternative mechanisms, or testable questions relative to ordinary single-instance review. The observed conversation suggests such a study, not its outcome. Shared model training, context transfer, human framing, selection of responses and agreement-seeking can confound the comparison.
+
+### 9.1 Initial question and argument register
+
+| ID | Status at this draft | Candidate question or proposition | Next challenge |
+|---|---|---|---|
+| R01 | Corpus-supported distinction | Operational and observational adequacy are different evaluative responsibilities | Find cases where separating them is incoherent or alters the function |
+| R02 | Open architectural hypothesis | Epistemic discrimination has accountability significance beyond Hypothesis Machines | Compare single-mode transactions and mixed-epistemic histories; identify necessary origin and retention |
+| R03 | Open architectural hypothesis | All ten invariants preserve distinctions relevant to at least some independent evaluations | Specify a question for each; seek equivalent mechanisms and domains where the distinction is unnecessary |
+| R04 | Open architectural hypothesis | Cross-invariant dependencies affect ablation interpretation | Map actual consuming rules and test alternative information suppliers |
+| R05 | Conceptual argument, scope to examine | Functional redundancy alone does not establish constitutional redundancy | Define redundancy relative to a task, obligations, record and comparison class |
+| R06 | Conceptual argument, scope to examine | Observational necessity does not establish uniqueness of mechanism | Find records with equivalent observability; determine which original distinctions cannot be reconstructed |
+| R07 | Deferred doctrinal issue | Nine-versus-ten and K-axiom language is not fully aligned | Resolve normative scope without mistaking a proposed amendment for a proven necessity claim |
+| R08 | Open methodological question | Multiple cognitive lenses may improve the investigation itself | Compare independent and sequential review, account for common context and human selection |
+| R09 | Open research direction | Human governance may provide additional arguments or counterexamples | Conduct sourced comparative historical research with negative cases |
+| R10 | Open empirical claim | A qualified architecture can satisfy both operational and observational obligations at acceptable cost | Build independently adjudicated matched trials; challenge the instrument as well as the governor |
+
+This register is an initial map, not a closed taxonomy. New questions may be added, arguments divided, and prior interpretations rejected. Status changes should state their basis. No item is an empirical result at publication of this draft.
+
+## 10. Closing position
+
+The constitutional significance of the tenth invariant may be broader than its original justification. That possibility should not be converted prematurely into a universal requirement for a particular field or boundary arrangement. The other nine invariants may also have observational, communicative and epistemological contributions that the original operational account did not fully articulate. Those possibilities should receive the same scrutiny.
+
+The obligation to govern consequential mutation lawfully and the obligation to make the exercise of authority independently examinable together supply criteria for investigating the Rectangle. They do not demonstrate that the Rectangle, by itself, satisfies those criteria.
+
+The central working principle is that claims concerning the effectiveness of governance, the adequacy of its measurement and the minimality of its constitution must themselves remain open to empirical challenge. A Hypothesis Machine cannot grant immunity from falsification to claims about the machinery that enables it to test hypotheses.
+
+The research should be permitted to discover fewer, different, additional, or differently distributed functional requirements. It should be permitted to find that a proposed instrument is inadequate, that a supposed dependency is contingent, or that a familiar architecture is sufficient only under particular conditions. The objective is not to vindicate ten by finding ten arguments. It is to determine what is necessary, what is sufficient, for which obligations, at which boundary, and on what evidence.
+
+**Open status:** Universal minimality remains ARGUED, NOT YET CONFIRMED. This draft reports no completed empirical experiments. The source examination was targeted, not an exhaustive corpus audit. The argument register, comparisons and review procedure are proposed starting points for further independent investigation.
+
+## Corpus references and provenance
+
+The primary sources are the pinned corpus and its recent amendment history, linked throughout this paper. In particular:
+
+- [OTTC 01 — Philosophical axioms](OTTC/01_OTTC_AXIOMS.txt); [OTTC 02 — Rectangle axioms](OTTC/02_OTTC_RECTANGLE_AXIOMS.txt).
+- [OTTC 09 — Specification and measurement contract](OTTC/09_OTTC_SPECIFICATION_DRAFT.txt); [OTTC 10 — Testable hypothesis and experimental protocol](OTTC/10_OTTC_TESTABLE_HYPOTHESIS.txt).
+- [The Measurement Problem at the Mutation Boundary](The%20Measurement%20Problem%20at%20the%20Mutation%20Boundary.md).
+- [The Mutation Boundary Problem, Chapter 6](The%20Mutation%20Boundary%20Problem%20-%20A%20Research%20Agenda%20for%20Stateful%20Opaque%20Generative%20Systems/6%20Provisional%20Constructive%20Responses.md).
+- [The Recursive Constitution](BRIDGING_DOCUMENTS/07%20The%20Recursive%20Constitution.md).
+- [PR #39](https://github.com/Mastenship/On-The-Top-Constraint-ChaOS/pull/39), [PR #40](https://github.com/Mastenship/On-The-Top-Constraint-ChaOS/pull/40), and [PR #41](https://github.com/Mastenship/On-The-Top-Constraint-ChaOS/pull/41).
+- Author-mediated discussions with Claude, a relatively fresh ChatGPT conversation, and an established ChatGPT conversation, 13 December 2026. These are the provenance of the exploratory sequence in Section 3; no complete public transcript or independent analysis of those conversations is claimed.
+
