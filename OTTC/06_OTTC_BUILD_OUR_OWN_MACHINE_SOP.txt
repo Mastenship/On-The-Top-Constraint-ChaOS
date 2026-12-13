@@ -355,7 +355,10 @@ PROCEDURE:
 4) Semantic Abacus alignment:
 - keep proposal semantics human/audit legible, with original EPISTEMIC_TAG declarations and evidence links preserved at the write surface
 - retain stable identifiers for proposals, evidence, governed tool interactions (where active), audit dispositions, and actual commits, so Stage 2/3 can reconstruct cross-cycle event lineage
-- defer numeric encoding/indexing/comparison to external deterministic governance after commit + verification; OTTC/09_OTTC_SPECIFICATION_DRAFT.txt owns the measurement contract
+- defer numeric encoding/indexing/comparison to external deterministic measurement
+  infrastructure downstream of commit, audit and verification; retain successful,
+  failed, incomplete and unresolved outcomes under the authorized measurement
+  contract in OTTC/09_OTTC_SPECIFICATION_DRAFT.txt
 
 OUTPUT_ARTIFACTS:
 - COT_* modules for:
