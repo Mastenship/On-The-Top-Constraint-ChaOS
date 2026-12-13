@@ -14,7 +14,7 @@ The two problems are functionally distinct but architecturally coupled. Governan
 
 **ChaOS** (Character Operating System) is the included working example: a psychologically informed narrative character state machine with 70 structured files governing personality, physiology, memory, relationships, beliefs, goals, and cognition. Its constructs are narrative control surfaces, not a clinical or empirical model of human psychology.
 
-The Mutation Boundary Problem and the Measurement Problem together constitute the general research concerns of this corpus. Both would remain even if OTTC and the Semantic Abacus were superseded by alternative architectures. Neither problem is claimed to have been solved. The proposed architecture, its measurement interface, and the universal minimality of its ten-function constitutional kernel remain independently investigable.
+The Mutation Boundary Problem and the Measurement Problem together constitute the general research concerns of this corpus. Both would remain even if OTTC and the Semantic Abacus were superseded by alternative architectures. Neither problem is claimed to have been solved. The proposed architecture, its measurement interface, and the universal minimality of its ten-function constitutional kernel remain independently investigable. OTTC's research hypothesis is that accountable, canonical propose→commit boundaries, bounded transitions, epistemic-status typing, audit closure, and verification can improve governability; its strongest comparative performance claims still require qualification, regression testing, and ablation.
 
 ---
 
@@ -117,7 +117,7 @@ At a minimum, consequential governance must make it possible to examine:
 
 Short-horizon task success, individually lawful transactions, and structurally complete audits do not independently establish these properties. An apparently stable system may be suppressing warranted development; a sequence of lawful commits may accumulate into biased governed drift.
 
-The paper distinguishes observation, measurement, evaluation, and causal explanation. It establishes that measurement depends on the adequacy of retained records and independently justified reference standards. Numerical reproducibility does not establish measurement validity, and constitutional compliance does not establish governance efficacy.
+The paper distinguishes observation, measurement, evaluation, and causal explanation. It establishes that measurement depends on the adequacy of retained records and independently justified reference standards. Numerical reproducibility does not establish measurement validity, and constitutional compliance does not establish governance efficacy. The paper proposes tests; it does not report results.
 
 OTTC's Semantic Abacus is one proposed instrument within this broader research space. Its usefulness, reliability, and comparative advantages remain empirical questions. The general Measurement Problem does not depend upon OTTC's particular constitutional vocabulary or architecture.
 
@@ -186,7 +186,7 @@ These ten requirements define the proposed **rectangle**; a domain-specific impl
 - **Substrate physics** — An engineering vocabulary of **mass**, **fields**, and **perceived slopes** for substrate-relative conditioning. **Anti-mass** names the *intended* suppression of competing forms by local prohibition, not a guaranteed effect: naming a forbidden alias might suppress, prime, or leave it unchanged. These are design hypotheses to measure per model, language, and context, not claims that the physics metaphor directly measures neural mechanisms.
 - **Semantic Abacus** — Canonical semantic tokens are the model-facing beads: the generator interprets and proposes, governance adjudicates consequential movement, and an independent downstream instrument encodes and compares the retained event history.
 
-  The measurement contract preserves original proposals and epistemic declarations, consequential incoming events and evidence exposure, governance dispositions, actual state transitions, and successful, failed, or unresolved verification outcomes. Incoming events remain observable even when they produce no proposal.
+  The measurement contract requires authorized capture and retention of original proposals and epistemic declarations, consequential incoming events and evidence exposure, governance dispositions, actual state transitions, and successful, failed, incomplete, or unresolved verification outcomes, to the extent independent evaluation requires them. Consequential incoming events must be captured even when they produce no proposal. These are specified measurement-interface requirements; their successful implementation and measurement adequacy remain to be established.
 
   Independent reference standards establish whether a change was warranted or required; the instrument must not depend upon the generator recognizing and reporting its own omissions.
 

@@ -557,6 +557,14 @@ Preserve remediation reachability across stage maturation.
 [KEEP: Clarification]
 The maturation doctrine and Semantic Abacus are mutually reinforcing.
 
+The maturation of measurement mechanisms does not change the underlying
+measurability obligation (Axiom 17). In parallel with migration of governance
+authority, mature the capture, retention, and independent control of the records
+needed to evaluate its exercise and cumulative consequences. In
+OTTC/09_OTTC_SPECIFICATION_DRAFT.txt, K17 specifies how the obligation is to be
+realized at each stage, and the SEMANTIC_ABACUS_MEASUREMENT_CONTRACT specifies
+which records are to be captured and retained.
+
 Stage 1:
 - discover the semantic beads the model can lawfully manipulate
 

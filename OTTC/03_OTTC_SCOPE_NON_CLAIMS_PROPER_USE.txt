@@ -291,7 +291,7 @@ Stage 3 — Deterministic Governance OTTC (target for best results)
 - Single writer/commit authority is deterministic and auditable.
 - LLM cannot directly mutate persistent state.
 - Verification and policy gates are enforced out-of-model.
-- Quantitative governance and replay analytics operate on post-audit canonical artifacts.
+- Quantitative measurement and replay analytics operate on retained post-audit canonical artifacts, including failed, incomplete and unresolved outcomes.
 
 HUMAN_CHECK:
 - If a system remains indefinitely in Stage 1 while risk/horizon grows, governance debt is accumulating.
