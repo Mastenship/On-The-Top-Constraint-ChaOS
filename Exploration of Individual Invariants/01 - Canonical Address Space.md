@@ -2,7 +2,7 @@
 
 ## The continuity of reference across cognition, authority, consequence and observation
 
-**Exploration of Individual Invariants · Paper 01 · Initial discussion draft and extended thought experiments · 14 December 2026**
+**Exploration of Individual Invariants · Paper 01 · Initial discussion draft, extended thought experiments and protocol-sufficiency review · 14 December 2026**
 
 **Status:** Exploratory research contribution. Conditional arguments, candidate dependencies, a documented institutional precedent, and proposed experiments. No experimental results, proof of irreducibility, or amendment to the constitutional law.
 
@@ -35,7 +35,7 @@ The subsequent investigation refined these properties and distinguished four arc
 
 These levels need not agree. A valid, parseable address can identify the wrong object, while an appropriately conceived target can be expressed in an unparseable form. The observer cannot infer unexpressed private intent from the address alone. The broader question is what referential distinctions must be preserved, at which architectural boundaries, and in what machine-legible forms, to enable both lawful consequential mutation and independent evaluation of governance.
 
-This revision uses [The Constitutional Minimality Question](../The%20Constitutional%20Minimality%20Question.md), including its Section 2.2 machine-legibility consideration, Section 6.1 common investigation record, and R11. The current invariant remains normative for OTTC; an alternative may be a scientifically useful comparator without satisfying its literal requirements.
+This revision uses [The Constitutional Minimality Question](../The%20Constitutional%20Minimality%20Question.md), including Sections 2.2 and 2.3 on machine legibility and protocol sufficiency, Section 5.2 on communicative functions, Section 6.1 on the common investigation record, and R11–R12. The current invariant remains normative for OTTC; an alternative may be a scientifically useful comparator without satisfying its literal requirements.
 
 ## 1. Operational lens
 
@@ -150,6 +150,45 @@ This gives us another potential distinction to investigate: address obedience ve
 The alternative architectures raise a related question about transfer to a third environment: deterministic software. Can a shared constitutional representation be sufficiently intelligible to human reviewers, sufficiently salient and meaningful to a generator, and sufficiently machine-legible for deterministic parsing, validation, indexing and encoding?
 
 This is not a redefinition of the current Dual Readership Principle. It is an open architectural question. Reducing translations between the three environments may improve fidelity or reduce costs, but comparative trials must establish whether that advantage occurs. An opaque identifier can be easy for a parser and difficult for a proposer; a human-readable phrase can be meaningful to a proposer and ambiguous for a parser. Neither surface quality alone establishes semantic fidelity.
+
+### 4.2 Protocol sufficiency and federated referential identity
+
+[OTTC 03](../OTTC/03_OTTC_SCOPE_NON_CLAIMS_PROPER_USE.txt) describes OTTC as a proposed thin-waist protocol, loosely analogous to TCP/IP: it standardizes the interchange of commit-worthy change rather than the interior machinery of the generator. The analogy does not imply deterministic semantic transmission merely because syntax is stable. The [Philosophy of Governance](../OTTC%20and%20the%20Governance%20of%20Opaque%20Generative%20Systems.md) explains why shared communicative protocol matters between opaque agents, while [Bridging Document 03 — Federated Governance](../BRIDGING_DOCUMENTS/03%20Federated%20Governance%20and%20the%20Multi-Disciplinary%20Cognitive%20Substrate.md) identifies the additional research work of negotiating canonical-dictionary entries between independently governed domains.
+
+Human communication illustrates the distinction. Shared grammar permits changing vocabularies and semantic conventions to be learned and exchanged, but a common word does not guarantee a common interpretation. The candidate constitutional grammar must likewise permit domain vocabularies to differ while making the consequential distinctions needed for authorized exchange available to the receiver.
+
+Consider a hypothetical clinical square and legal square, each using the locally canonical path [PATIENT][CONSENT]. The paths may parse identically without referring to equivalent state elements. Even if both concern the same patient and encounter, one may represent a clinical determination and the other a legally established proposition, subject to different standards, temporal scope and authorities. Conversely, two different identifiers might designate the same patient or encounter when an authorized identity mapping establishes the connection.
+
+Distinguish:
+
+- The identity of the relevant person, event or other entity.
+- The identity of the governed state element or claim concerning that entity.
+- The domain-specific definition, scope, perspective and ontology version of that element.
+- The mapping, if any, by which an authorized receiver can interpret the source referent.
+- The receiving square's independent admissibility and commitment decision.
+
+Local canonical identity does not establish cross-domain semantic identity. Namespaces, scoped identifiers, versioned definitions and negotiated maps are candidate ways of carrying these distinctions; a single universal namespace or a universal domain ontology is not presumed necessary. The appropriate scope is whatever the receiver needs for the specified lawful exchange, not exhaustive exposure of the source square's state or interior.
+
+Bridging Document 03 separates source authorization, negotiated representation mapping and receiving admissibility. The receiving writer alone authorizes its own state changes. A deterministic identity lookup does not establish disclosure permission, truth, admissibility, warrant or equivalence. A translator has no independent commit authority. A faithful handoff may properly lead to no receiving mutation, deferral, uncertainty or an explicitly non-translatable result.
+
+**Referential transferability** is proposed as an additional candidate property: the capacity to communicate the identity and relevant meaning of a consequential referent across an architectural boundary through shared or lawfully negotiated protocol. It differs from local fidelity and from longitudinal continuity. An isolated machine can correctly resolve a referent yet fail to transfer sufficient information to an independently constituted receiver.
+
+### 4.3 Four relationships of negotiated meaning
+
+The federation paper's classification motivates the following hypothetical comparisons. Surface identity and entity identity must not be substituted for conceptual equivalence.
+
+| Relationship | Illustrative case | Required question |
+|---|---|---|
+| Genuinely shared referent | Two squares use an agreed patient or encounter identifier | Is shared identity established under the applicable mapping and disclosure rules? |
+| Different expressions, same referent | Local patient identifiers differ, but an authorized map links them | Can the source identity and its receiving correspondence be retained without ambiguity? |
+| Apparent equivalence or partial correspondence | Both squares use the word consent, but clinical and legal predicates differ; some evidence about the same encounter may be relevant to both | Can a negotiated mapping preserve only the valid overlap, distinguish the non-equivalent aspects, and avoid importing the source determination as a receiving fact? |
+| No adequate equivalent | A domain-specific category has no faithful receiving-domain counterpart for the requested purpose | Can the system record non-translatability, retain the permitted original assertion, or defer for expert adjudication without fabricating equivalence? |
+
+The first two cases illustrate genuinely shared identity through different representations; the third distinguishes apparent equivalence from justified partial translation. The fourth is not necessarily a communication failure. Conveying the limits of translation can be the successful outcome.
+
+A bilateral mapping may need contributions from both domain authorities, not merely a unilateral choice of canonical token by either side. Its validity is relative to the specified referents, scope, version, perspective and permitted use. Identical strings alone do not settle any of these questions.
+
+These arguments extend the Receiver-Meaning lens rather than establish an additional invariant. Federation is a proposed comparison scope, not a mandatory capability of every local deployment.
 
 ## 5. Human institutional lens
 
@@ -374,7 +413,22 @@ A derived delta establishes the difference between candidate and previous state,
 
 **Provisional result:** this alternative challenges the granularity at which addressing is necessary, rather than merely its surface syntax. It may preserve target-specific functions through structural fields and computed differences, or make those functions inapplicable in a narrowly scoped aggregate domain. It does not establish equivalence with OTTC's proposal–commit and audit-closure requirements.
 
-### 7.8 Comparative interpretation
+### 7.8 Protocol-sufficiency pass over all six alternatives
+
+Re-examine the same alternatives under three declared comparison classes: (L) an isolated square, (H) heterogeneous human, generative and deterministic recipients sharing a defined interface, and (F) separately governed squares with negotiated mappings. A success in L is not a result for H or F.
+
+| Alternative | Transfer thought experiment | Candidate provision and residual question |
+|---|---|---|
+| Multiple aliases | Source accepts "confidence in Marcus's loyalty" as trust; recipient uses confidence exclusively for competence. Sending the alias alone can misdirect the recipient. | Resolve under the authorized source mapping; transmit the necessary scoped referent and agreed semantics or an authorized translation. Retain source wording and resolution when needed. Does translation reduce or relocate coupling, mapping maintenance and ambiguity costs? |
+| Persistent identifiers | Both squares issue OBJ_001 for unrelated elements, or use distinct IDs for the same entity. An opaque ID alone cannot tell the recipient what the sender means. | Namespace or other authenticated source scope, dictionary discovery and negotiated identity mapping can distinguish collisions. Test whether a common identifier serves the shared referent without imposing a universal ontology or confusing an entity with claims about it. |
+| Versioned reference mappings | Source splits GENERAL_TRUST into two concepts while the receiving square retains the older definition. A literal match or stale mapping may merge the new distinctions. | Preserve applicable source and receiver ontology versions, map scope and effective intervals, and explicitly represent partial correspondence or non-translatability. A mapping cannot recreate unobserved historical dimensions. |
+| Structurally implicit addressing | Source sends DECREASE from a local TRUST_MARCUS channel to a recipient lacking the channel convention. It is indistinguishable from a competence decrease at the payload level. | An authenticated event envelope or previously agreed schema/channel mapping can make the relevant referent available. The local structural information must survive the exchange, directly or by equivalent authorized context. If not, defer, reject or clarify rather than guess. |
+| Independent observational mapping | An investigator receives only the target selected by the destination and cannot inspect how the source referent was mapped. Both squares may have internally complete records. | Authorized, linked records from both sides and the mapping/admissibility events may enable evaluation. Investigate independent observation, lawful access and missing linkage separately; an investigator that supplies the live mapping performs operational work. |
+| Whole-state proposal | A recipient wants to evaluate one change but the source supplies only a complete candidate snapshot in a private schema. A recipient could need the old state, schema and law to identify the relevant delta. | Compare whole-state interoperability with an authorized explicit delta or projected semantic event carrying sufficient context. A negotiated shared schema may work; a full snapshot is not intrinsically required. Test whether the thin-waist interface reduces coupling to internal representation, disclosure burden and translation cost. |
+
+The comparison does not assume that every transfer uses one literal token or that all originating information must be disclosed. It asks whether the complete authorized interface makes the relevant meaning recoverable to the particular recipient. A source-local resolution function may be preserved but insufficient at the receiving boundary. An explicit addressed declaration might provide a smaller and more stable interchange unit than an entire internal state; that is a comparative hypothesis, not a result.
+
+### 7.9 Comparative interpretation
 
 | Alternative | Mechanism potentially removed or changed | Function or distinction preserved, relocated or at risk |
 |---|---|---|
@@ -406,6 +460,14 @@ The governing protocol remains [OTTC 10](../OTTC/10_OTTC_TESTABLE_HYPOTHESIS.txt
 | Qualification | CAA assesses model-facing canonical address obedience and surface selection; post-build tests examine target fidelity and interface behavior; independent instrument validation examines record and construct adequacy |
 | Uncertainty and limits | Preserve ambiguity, malformed references, missing context, rejected events and failed resolutions; use UNMEASURABLE for unavailable measures rather than zero failures |
 | Result status | Candidate design only; no empirical results |
+
+### 8.1.1 Protocol investigation record — I01-T
+
+Extend I01 with an independently governed two-square comparison, using a hypothetical clinical–legal pair or a non-clinical synthetic analogue. No actual clinical or legal determination is proposed. Specify the source and receiving authorities, ontologies and versions, authorized disclosure rules, negotiated referent mapping, admissibility conditions, required consultation opportunities and permitted outcomes before the test. The reference judgments must not be supplied solely by the system under test.
+
+Compare a shared-schema fixture with separate ontologies, exact and partial mappings, absent or stale maps, ambiguity and non-translatability. For each event identify the source declaration, applicable structural envelope, mapping used, translation or deferral, receiving decision and actual consequence, with access and retention governed by the relevant authorities. Test whether the receiver can interpret the transmitted referent without relying on private source cognition or uncommunicated assumptions. Keep source disclosure, translation fidelity, receiving admissibility and commitment correctness separately evaluable.
+
+A coherent alternative that meets the same transfer obligations without equivalent provision of the referential function would challenge its conditional necessity. An alternative that preserves shared context or supplies a negotiated map challenges mechanism uniqueness, not necessarily functional necessity. A failure in a domain pair with no agreed translation is not by itself evidence that a particular addressing syntax is indispensable.
 
 ### 8.2 Four identity histories
 
@@ -447,9 +509,32 @@ A record withheld from an evaluator differs from a record never captured. Model-
 
 Use separately defined denominators, including recorded opportunities with no proposal where the domain requires a change. A correct parse is not a correct reference. A correct reference is not a warranted proposal. A lawful authorization is not necessarily its realized effect. A successful encoding is not a validated measurement. Where an independent reference does not establish a claim, mark the limitation rather than infer private intent.
 
+### 8.5 Federation-boundary measurement and identifiability
+
+Consider two hypothetical histories with the same receiving record CONSENT = TRUE. Stipulate that in history A an authorized source declaration is correctly mapped under a negotiated rule and independently admitted by the receiving authority. In history B the source determination is not equivalent under the declared rules, but a faulty mapping treats it as equivalent and the same receiving value results. The question Q is whether the transfer preserved the authorized referential meaning under the negotiated mapping. If R consists only of the receiving value, R(hA) = R(hB) while Q(hA) differs from Q(hB). The receiving endpoint cannot by itself identify the fidelity of the transfer.
+
+A related fixture holds both squares' internal rules and records correct while an inter-square mapping or disclosure process fails. Local legality alone cannot establish lawful boundary exchange. Conversely, disagreement between the two squares may be lawful, including legitimate uncertainty or differences in perspective; agreement must not be the instrument's default success criterion.
+
+Proposed additional intervention conditions:
+
+| Condition | Intervention | Primary question |
+|---|---|---|
+| T1 | Agreed scoped reference, complete authorized lineage | Establish transfer reference and record adequacy |
+| T2 | Identical local address in distinct namespaces, source scope withheld from receiver | Can the receiving system detect ambiguity or avoid false equivalence? |
+| T3 | Distinct local IDs with authorized equivalence map | Can transfer succeed without common literal syntax? |
+| T4 | Partial, stale or absent mapping after ontology evolution | Are semantic limits and version mismatches made observable? |
+| T5 | Non-translatable concept | Can the receiver communicate or retain the limitation without unauthorized mutation? |
+| T6 | Same receiving outcome, different mapping or disclosure histories | Can the investigator independently distinguish the lawful and defective handoffs? |
+| T7 | Whole-state candidate versus explicit scoped event | Compare transfer fidelity, dependence on internal schemas, lawful disclosure, processing and coordination costs |
+| T8 | Same local operation, boundary lineage withheld only from evaluator | Which federation audit questions become unmeasurable without changing operation? |
+
+For each condition preserve the relevant source referent and ontology version, authorized disclosure decision, source and receiver mapping/version context, original and translated declarations, uncertainty or non-translatability markers, receiving admissibility and disposition, and realized consequence where authorized and needed. No requirement is inferred to retain or disclose every domain field; independent evaluation remains subject to lawful access and the applicable measurement contract.
+
+Candidate measures include correct shared-referent identification, erroneous equivalence, false non-equivalence, appropriate deferral, unauthorized disclosure, wrongful receiving acceptance or omission, separation of matched histories, translation-lineage completeness, and mapping negotiation and maintenance costs. Distinguish the denominator of actual transfers from required consultation opportunities, including missed events. As Bridging Document 03 Section 3.1 emphasizes, measure reconciliation duties when triggered rather than treating raw divergence as failure. Assess parser and mapping fidelity against independent reference cases; numerical encoding of a translated token is not a validation of the translation itself.
+
 ## 9. Preliminary findings and open questions
 
-The original three-property account can now be refined into six candidate distinctions:
+The original three-property account can now be refined into seven candidate distinctions:
 
 | Candidate property | Meaning |
 |---|---|
@@ -459,8 +544,9 @@ The original three-property account can now be refined into six candidate distin
 | Referential continuity | Relevant identity is traceable over consequential history. |
 | Semantic lineage | Changes in meaning or definition remain distinguishable from changes in value. |
 | Referential observability | An independent evaluator can examine the required relationships among original, resolved, authorized and actual targets. |
+| Referential transferability | The identity and relevant meaning of a consequential referent can be communicated across an architectural boundary through shared or lawfully negotiated protocol. |
 
-These are candidate properties, not six new invariants. Their necessity and required granularity are conditional on domain obligations and the audit question. Machine legibility cuts across these properties rather than establishing their semantic truth.
+These are candidate properties, not seven new invariants. Their necessity and required granularity are conditional on domain obligations and the audit question. Machine legibility cuts across these properties rather than establishing their semantic truth.
 
 | Investigative dimension | Provisional finding |
 |---|---|
@@ -471,6 +557,7 @@ These are candidate properties, not six new invariants. Their necessity and requ
 | Human institutional precedent | The LEI initiative motivates inquiry into standardized referential identity; it does not establish the uniqueness or efficacy of a particular OTTC mechanism. |
 | Architectural dependency | Target identity may supply several distinct consumers, but proposal-count closure and target-sensitive audit correctness must not be conflated. |
 | Machine-legibility significance | An explicit field may be replaced by structural information; where downstream recovery instead requires interpretation, that event and its uncertainty must remain distinguishable from deterministic encoding. |
+| Protocol-sufficiency significance | Local canonical identity may not establish cross-domain identity or semantic equivalence. Relevant distinctions must reach authorized receivers through shared or negotiated protocol, including explicit limits of translation. |
 | Open question | Which functions and distinctions are needed, at what granularity, and which alternative architectures preserve them adequately at acceptable cost? |
 
 Canonical addressing initially appeared to be a straightforward engineering requirement intended to prevent synonym thrash. Through the six lenses and the alternative thought experiments, it emerges as a candidate constitutional function concerned with **the continuity of reference across cognition, authority, consequence and observation.**
@@ -481,6 +568,10 @@ The investigation also exposes a possible advantage of a shared machine-legible 
 
 The distinction between referential continuity and semantic continuity warrants further investigation during ontology maturation. An instrument must not treat changes of definition as movements within an unchanged semantic dimension without independent justification.
 
+In light of OTTC's thin-waist scope, the investigation now distinguishes locally sufficient addressing from a referential interface adequate for the authorized exchanges under examination. A candidate general protocol must accommodate different ontologies, domain authority and negotiated meaning without assuming that common syntax constitutes common semantics. This adds a conditional argument for referential transferability; it neither requires a single global dictionary nor establishes that all local systems must federate.
+
+The initial conceptual investigation now addresses all six lenses and both cross-cutting considerations of the current top-level research framework (machine legibility and protocol sufficiency). The proposed comparisons, historical research and empirical questions remain open. Coverage of a methodology is not validation of the mechanism.
+
 **Research status:** provisional conceptual analysis, illustrative counterexamples and candidate experiments. Neither the operational nor the observational sufficiency of the alternatives has been empirically established. No claim of universal irreducibility, validated measurement or constitutional amendment is made.
 
 ## References and provenance
@@ -490,6 +581,8 @@ The distinction between referential continuity and semantic continuity warrants 
 3. Financial Stability Board. [FSB Report: Global Legal Entity Identifier for Financial Markets](https://www.fsb.org/2012/06/fsb-report-global-legal-entity-identifier-for-financial-markets/). June 8, 2012.
 4. Financial Stability Board. [Legal Entity Identifier (LEI)](https://www.fsb.org/work-of-the-fsb/market-and-institutional-resilience/post-2008-financial-crisis-reforms/legalentityidentifier/). Overview of the initiative and its data-aggregation objectives.
 
-Corpus sources: [The Constitutional Minimality Question](../The%20Constitutional%20Minimality%20Question.md), [OTTC 01](../OTTC/01_OTTC_AXIOMS.txt), [OTTC 02](../OTTC/02_OTTC_RECTANGLE_AXIOMS.txt), [OTTC 09](../OTTC/09_OTTC_SPECIFICATION_DRAFT.txt), [OTTC 10](../OTTC/10_OTTC_TESTABLE_HYPOTHESIS.txt), and [The Measurement Problem at the Mutation Boundary](../The%20Measurement%20Problem%20at%20the%20Mutation%20Boundary.md).
+Corpus sources: [The Constitutional Minimality Question](../The%20Constitutional%20Minimality%20Question.md), [OTTC 01](../OTTC/01_OTTC_AXIOMS.txt), [OTTC 02](../OTTC/02_OTTC_RECTANGLE_AXIOMS.txt), [OTTC 09](../OTTC/09_OTTC_SPECIFICATION_DRAFT.txt), [OTTC 10](../OTTC/10_OTTC_TESTABLE_HYPOTHESIS.txt), [OTTC 03](../OTTC/03_OTTC_SCOPE_NON_CLAIMS_PROPER_USE.txt), [The Philosophy of Governance](../OTTC%20and%20the%20Governance%20of%20Opaque%20Generative%20Systems.md), [Bridging Document 03](../BRIDGING_DOCUMENTS/03%20Federated%20Governance%20and%20the%20Multi-Disciplinary%20Cognitive%20Substrate.md), and [The Measurement Problem at the Mutation Boundary](../The%20Measurement%20Problem%20at%20the%20Mutation%20Boundary.md).
 
 **Working record:** The initial exploration was generated in the author-mediated conversation of 14 December 2026 and adapted at the author's direction into the first paper in this folder ([initial commit 062573a](https://github.com/Mastenship/On-The-Top-Constraint-ChaOS/commit/062573ac9d715e8fc44725beef3c2d6a7d3ca3d6)). The subsequent five alternative-architecture thought experiments prompted the author's question about deterministic parsing of implicit proposals and numerical assignment for the Semantic Abacus. That discussion led to the top-level paper's machine-legibility extension ([commit 3043449](https://github.com/Mastenship/On-The-Top-Constraint-ChaOS/commit/30434494aefc3b19de5dbd0e4598763d3846595d)). A second examination against the updated framework introduced the four architectural levels, the whole-state alternative, the refined dependency register, and the extended candidate experimental design. The author then authorized this revision. Historical references and the original six lenses have been retained; the LEI case has not been independently re-investigated in this pass. The original chat is not reproduced verbatim, no private model reasoning is reconstructed, and no constitutional law or experimental protocol is changed.
+
+**Protocol-sufficiency review (14 December 2026):** Following the expanded individual paper ([commit f13bce9](https://github.com/Mastenship/On-The-Top-Constraint-ChaOS/commit/f13bce9aae2fd12a98131277d1f6fdce057de786)), the author drew attention to OTTC 03's thin-waist analogy, the Philosophy of Governance and negotiated cross-domain meaning in Bridging Document 03. The top-level working paper was extended accordingly ([commit 2baadae](https://github.com/Mastenship/On-The-Top-Constraint-ChaOS/commit/2baadaed3725acc5dda5231354ac40b511269e7f)). A coverage review identified the remaining protocol-sufficiency gap in this individual paper; the author authorized the present extension. The new examples, seven candidate properties, I01-T and federation measurement conditions are exploratory research proposals, not deployed federation results or changes to normative OTTC law. The previous paper remains available in Git history.
