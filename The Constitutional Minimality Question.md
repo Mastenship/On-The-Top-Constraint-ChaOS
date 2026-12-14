@@ -2,7 +2,7 @@
 
 ## Operational necessity, observational necessity, and the investigation of OTTC's Rectangle
 
-**Open research working paper · Initial discussion draft · 13 December 2026 · Research-method extension 14 December 2026**
+**Open research working paper · Initial discussion draft · 13 December 2026 · Research-method extensions 14 December 2026**
 
 **Status:** Questions, provisional arguments, counterexamples, and proposed investigations. No experimental results. Not a constitutional amendment, a new compliance rule, or a claim of universal minimality.
 
@@ -87,6 +87,53 @@ An alternative that removes a prescribed constitutional mechanism may relocate i
 
 This consideration intersects with all six investigative lenses in Section 5. It also raises a question about the [Dual Readership Principle](OTTC/05_OTTC_DSL_DUAL_READERSHIP_PRINCIPLE.txt): beyond its role in model-facing semantic coupling, might the preservation of meaningful distinctions between generative and deterministic substrates contribute to operational and observational adequacy? This is a candidate line of inquiry, not a new invariant, mandatory seventh lens, or established claim of necessity.
 
+### 2.3 Protocol sufficiency, transferability and negotiated meaning
+
+The investigation of constitutional minimality must account for the intended scope of OTTC as a shared transmission interface between heterogeneous cognitive and computational environments.
+
+[OTTC 03](OTTC/03_OTTC_SCOPE_NON_CLAIMS_PROPER_USE.txt) presents the architecture through a qualified analogy with the thin-waist structure of TCP/IP. The intended contribution is not the standardization of the interior machinery of generative systems, but the establishment of a stable interchange protocol through which commit-worthy semantic content can participate in lawful consequential change.
+
+The philosophical basis for this position is developed in [OTTC and the Governance of Opaque Generative Systems](OTTC%20and%20the%20Governance%20of%20Opaque%20Generative%20Systems.md). Human beings have long communicated and governed consequential activity across mutually opaque cognitive interiors through shared language, grammar, institutional procedures and negotiated conventions of meaning.
+
+Human language illustrates both the stability and evolution of communicative protocols. Vocabulary and semantic conventions can change across generations, communities and disciplines while more persistent grammatical structures provide a medium through which those differences can be expressed, communicated and negotiated. The author illustrates this with changing generational vocabulary: expressions such as "shucks," "swell" and "golly," or "tubular," "radical" and "cool," acquire their significance through shared conventions. Teaching communication from childhood helps participants with different minds acquire common structures of expression and interpretation. These examples motivate the analogy; they do not imply that grammatical structures themselves are immutable or that human linguistic practice is identical to a formal machine protocol.
+
+A shared language does not guarantee shared interpretation. Equally, differences in interior representation do not necessarily prevent successful communication where sufficiently shared conventions of reference, structure and interpretation exist.
+
+This distinction becomes constitutionally significant when communication acquires durable consequence.
+
+The investigation must therefore distinguish local architectural sufficiency from protocol sufficiency. An alternative may successfully govern mutation within an isolated machine while failing to preserve the information necessary for another authorized system to interpret, evaluate or act upon its consequential declarations.
+
+Information that can remain implicit within a local architecture may require explicit representation at a transmission boundary. Such representation need not reside entirely within the transmitted payload. It may be established through an authenticated event envelope, shared schema, negotiated dictionary, versioned mapping or other sufficiently accessible protocol context.
+
+However, the receiver cannot be presumed to possess distinctions that have neither been communicated nor established through shared structure.
+
+[Bridging Document 03 — Federated Governance and the Multi-Disciplinary Cognitive Substrate](BRIDGING_DOCUMENTS/03%20Federated%20Governance%20and%20the%20Multi-Disciplinary%20Cognitive%20Substrate.md) identifies a further complication: independently governed domains may possess different ontologies, evidentiary standards, authorities and definitions of lawful change.
+
+Identical expressions may designate different domain concepts. Conversely, different expressions may designate sufficiently equivalent concepts for a particular authorized exchange.
+
+Federated meaning therefore requires distinguishing:
+
+- Genuinely shared referents.
+- Apparent semantic equivalence that conceals substantive differences.
+- Partial equivalence requiring negotiated translation.
+- Non-translatable concepts whose differences must remain explicit.
+
+The negotiation of these relationships constitutes a research problem in its own right. A general constitutional protocol need not supply every domain's substantive ontology, but it must be investigated for its ability to accommodate governed translation between such ontologies.
+
+Source authorization, representation mapping, receiving-domain admissibility and receiving-domain commitment remain distinct responsibilities. Successful transmission does not establish truth, disclosure authority, evidentiary warrant or permission to mutate the receiving square.
+
+The ten prescribed constitutional invariants may consequently perform communicative functions in addition to their operational and observational contributions. Each potentially preserves a distinction necessary for consequential knowledge transfer between proposers, authorities, executors, investigators and independently governed domains.
+
+This possibility must be investigated rather than assumed.
+
+For each proposed reduction or alternative mechanism, the investigation should examine whether the relevant distinctions remain sufficiently transferable across the architectural boundaries included in the claimed scope.
+
+A mechanism that is sufficient for isolated operation may be insufficient for general constitutional interchange. Conversely, an alternative representation or shared protocol may preserve transferable meaning without reproducing OTTC's particular mechanism.
+
+The necessity of explicit representation, the appropriate location of that representation, the fidelity of negotiated translation and the costs of preserving shared meaning remain open architectural questions.
+
+Protocol sufficiency is introduced here as a cross-cutting consideration of the operational and observational obligations of consequential governance, not as a third general research problem, an additional invariant or a demonstration of the universal minimality of the Rectangle.
+
 ## 3. A record of how the question emerged
 
 This section deliberately preserves some work in progress. The sequence is based on the author-mediated conversations of 13 December 2026, not an independently archived and analyzed dataset.
@@ -108,6 +155,8 @@ The author drew attention to the Receiver-Meaning Axiom and the philosophy of go
 The significance of this sequence is not that the participating models converged. Agreement is not independent confirmation, and their contexts and sources were not independent. The useful event was that an inadequately scoped supposition, when examined from another perspective, exposed a question that had not yet been adequately formulated in the discussion.
 
 A subsequent individual-invariant exploration on 14 December 2026 examined [Canonical Address Space](Exploration%20of%20Individual%20Invariants/01%20-%20Canonical%20Address%20Space.md) through the six lenses. In considering a single-state machine with no explicit target field, the author asked how implicit proposals could be parsed deterministically and how numerical assignment for the Semantic Abacus or another instrument would work if parsing were unreliable. The discussion distinguished structural implication (recoverable from a known event envelope) from semantic implication (requiring interpretation), and distinguished deterministic encoding from semantic fidelity. This prompted Section 2.2, the additional common investigation questions in Section 6.1, and R11. No experiment was performed; the question arose through a thought experiment and remains open.
+
+After the individual Invariant 1 paper was expanded, the author returned to the thin-waist protocol analogy in OTTC 03 and emphasized that OTTC is intended to enable knowledge transfer, not only govern isolated machines. He directed the investigation toward the philosophical account of shared communicative protocol and the inter-domain negotiation of meaning in Bridging Document 03, drawing on the evolution of generational language and the teaching of shared syntax. This prompted the protocol-sufficiency consideration in Section 2.3, the candidate communicative functions in Section 5.2, the further common investigation questions in Section 6.1, and R12. The author approved these additions on 14 December 2026. They extend the research method without establishing new constitutional law.
 
 Two working propositions arose:
 
@@ -189,6 +238,25 @@ Removing a supplier can impair several consumers. A failed trial then does not e
 
 No dependency diagram should be mistaken for a derivation of ten irreducible functions. It is itself an object to criticize, revise and test.
 
+### 5.2 Candidate communicative functions of the Rectangle
+
+The thin-waist analogy and Receiver-Meaning Axiom suggest that the Rectangle may preserve a vocabulary of consequential knowledge transfer as well as operational and observational distinctions. The following table identifies candidate communicative contributions, not established proofs of necessity. Investigate which recipients need each distinction, whether the distinction must be explicit in a transmitted artifact or shared protocol context, and whether an alternative can preserve it without the prescribed mechanism.
+
+| Invariant | Candidate communicative function |
+|---|---|
+| 1. Canonical addressing | Identification of the consequential referent. |
+| 2. Propose–commit separation | Distinction between possibility and authorized consequence. |
+| 3. Single writer | Identification of consequential authority. |
+| 4. Explicit operations | Meaning of the proposed or performed transformation. |
+| 5. Hard state and soft modifiers | Persistence and temporary influence. |
+| 6. Step limits and overrides | Permitted extent of change and exceptional authority. |
+| 7. Conflict resolution | Adjudication of competing consequential claims. |
+| 8. Audit closure | Accountable disposition of submitted proposals. |
+| 9. Verification | Relationship between authorized and realized consequences. |
+| 10. Epistemic typing | Asserted evidentiary standing of transferred knowledge. |
+
+Communication connects the operational and observational surfaces: governing authorities require meaningful distinctions to adjudicate, independent evaluators require them to examine consequential history, and federated recipients require them to interpret authorized information under their own domain law. This does not imply that every field must be disclosed to every recipient, that every domain must use the same ontology, or that federation is required of every local deployment. Assess only the transfers included in the declared comparison scope and the lawful access of the recipients.
+
 ## 6. Extending the existing experimental program
 
 The governing experimental protocol remains OTTC 10. This paper proposes additional study designs, not changes to its law. Its existing two-surface method already recognizes dependencies, alternative mechanisms, infeasible conditions and the danger that independent instrumentation can restore an ablated function.
@@ -223,6 +291,19 @@ For each alternative also examine machine legibility:
 - If interpretation is required, what uncertainty, loss, provenance, authority requirements, or computational cost does it introduce, and where does that work reside?
 - Can the measurement instrument distinguish the original declaration and context from the subsequent resolution, numerical encoding and derived measurement?
 - Specify the required fidelity, the handling of ambiguous or unparseable events, and conditions under which a measure is unavailable. Compare explicit declarations, structural implication, deterministic translation and probabilistic reconstruction where relevant.
+
+For each constitutional function and alternative mechanism, also examine protocol sufficiency and transferability:
+
+- Can the relevant distinction be transferred outside the originating architecture without requiring access to its interior cognition?
+- Which information is explicit in the transmitted representation, and which depends upon previously established protocol context?
+- Does the receiver possess the necessary ontology, schema, version and interpretive conventions?
+- Can the receiving system distinguish genuinely shared, apparently shared, partially equivalent and non-translatable concepts?
+- Does translation preserve relevant provenance, epistemic standing, authority and uncertainty?
+- Does the mechanism remain adequate when the sender and receiver possess independent commit authorities?
+- Can the exercise of authority and the fidelity of the transfer be independently evaluated?
+- Does removing a mechanism eliminate complexity or transfer it into bilateral negotiation, translation infrastructure or receiving-domain interpretation?
+
+Where relevant, compare local operation, heterogeneous computational environments and independently governed federated domains. Do not generalize sufficiency established in one comparison class to another without supporting argument or evidence.
 
 The paper's argument register can be used prior to empirical work. An argument that depends on a task definition must be marked as such; a speculative analogy must not be presented as a benchmark result.
 
@@ -324,6 +405,7 @@ A useful research question about the method itself is whether contrasting cognit
 | R09 | Open research direction | Human governance may provide additional arguments or counterexamples | Conduct sourced comparative historical research with negative cases |
 | R10 | Open empirical claim | A qualified architecture can satisfy both operational and observational obligations at acceptable cost | Build independently adjudicated matched trials; challenge the instrument as well as the governor |
 | R11 | Open architectural hypothesis | Alternatives may preserve meaningful distinctions yet impair their machine legibility for governance or independent measurement | Compare explicit declarations, structural implication, deterministic translation and probabilistic reconstruction; examine semantic fidelity, information loss, relocated complexity and measurement validity |
+| R12 | Open architectural hypothesis | Whether the constitutional functions preserve distinctions necessary for consequential knowledge transfer across heterogeneous and independently governed systems | Compare isolated architectures, shared-schema communication, negotiated cross-domain mappings, partial semantic equivalence and non-translatable concepts; examine fidelity, authority, interoperability, measurement and transferred complexity |
 
 This register is an initial map, not a closed taxonomy. New questions may be added, arguments divided, and prior interpretations rejected. Status changes should state their basis. No item is an empirical result in this working draft.
 
