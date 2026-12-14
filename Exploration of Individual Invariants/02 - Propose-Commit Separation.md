@@ -2,13 +2,13 @@
 
 ## The constitutional distinction between generative possibility and durable consequence
 
-**Exploration of Individual Invariants · Paper 02 · Initial discussion draft · 14 December 2026**
+**Exploration of Individual Invariants · Paper 02 · Initial discussion draft and maturation review · 14 December 2026**
 
 **Status:** Exploratory research contribution. Conditional conceptual arguments, alternative-architecture thought experiments, institutional precedents, candidate dependencies and proposed experimental investigations. No experimental results, proof of universal irreducibility or amendment to constitutional law.
 
 Prepared through human-directed dialogue with James J. Huff and ChatGPT, following the investigative framework established in [The Constitutional Minimality Question](../The%20Constitutional%20Minimality%20Question.md) and the methodological precedent developed in [Invariant 1 — Canonical Address Space](01%20-%20Canonical%20Address%20Space.md).
 
-The investigation employs six lenses: operational, observational, epistemological, receiver-meaning, human institutional and architectural dependency. Machine legibility and protocol sufficiency are cross-cutting considerations.
+The investigation employs six lenses: operational, observational, epistemological, receiver-meaning, human institutional and architectural dependency. Machine legibility, protocol sufficiency, and resource-bounded realizability and maturation are cross-cutting considerations, as developed in Sections 2.2–2.4.1, 6.1 and R11–R13 of the top-level research framework.
 
 Particular attention is given to the measurement contract established in OTTC 09, because the investigation of constitutional minimality requires examining not only whether an alternative architecture can govern consequential mutation, but whether the functional effectiveness of that governance can be independently evaluated.
 
@@ -1111,6 +1111,32 @@ Federation-boundary observability therefore requires examination of the transfer
 
 This extends the measurement reasoning developed during the investigation of Invariant 1.
 
+### 10.2 Cognitive economy and stage maturation
+
+The resource-bounded realizability consideration in the top-level working paper requires distinguishing the constitutional separation of proposal and commitment from the allocation of its responsibilities within a particular stage. [OTTC 08 — Stage Maturation Doctrine](../OTTC/08_OTTC_STAGE_MATURATION_DOCTRINE.txt) describes the progression from language-native discovery through hybrid migration to externalized enforcement. A Stage One implementation should be runnable but liftable.
+
+Propose–Commit Separation may supply a boundary of externalization: a sufficiently stable proposal interface can permit adjudication, commitment, verification and related record ownership to migrate without requiring the stochastic generator to relinquish meaningful domain cognition or relearn the entire constitutional language. This complements the candidate contribution of canonical addressing as a language of externalization. Neither contribution establishes the comparative superiority of the particular OTTC mechanism.
+
+A burden observed in Stage One may arise from requiring the same substrate to perform both sides of the separation, rather than from the separation itself. In a mature architecture the generator remains a constitutionally competent proposer, potentially assisted by deterministic tools. It need not itself execute every applicable enforcement procedure. The objective is to preserve free deliberation and disciplined expression of consequential intent, not to eliminate speculative reasoning or rely upon external rejection as a substitute for proposer competence.
+
+| Alternative | Stage-specific allocation and economy question |
+|---|---|
+| Atomic validation | Can an external validator consolidate processing while preserving the original candidates, competing declarations where applicable, decision conditions and individual dispositions? Compare the cost of explicit proposal formation with transaction preparation and capture. |
+| Retrospective verification | Does removing prospective adjudication reduce work at the expense of exposure, correction, compensation or recovery? Identify the actual consequential boundary, not merely the point at which a write is recorded. |
+| Pre-authorized capabilities | Can conditional delegation reduce repeated adjudication while preserving scope, activation conditions, attempted exercise, revocation and lawful authority lineage? Compare in-model and external capability checks without equating permission with actual execution. |
+| Whole-state replacement | Can deterministic comparison and validation reduce the burden of in-model adjudication while preserving decision-relevant distinctions? Include the cost of generating unnecessary state, detecting unintended differences and remedying omitted required changes. |
+| Append-only events | Can typed event lineage and external projection reduce observational reconstruction and governance work while preserving the distinction between historical recording and operative authority? Account for event semantics, capture completeness, storage and projection maintenance. |
+| Independent observation | Can independent capture replace governor-owned recordkeeping without inadvertently supplying the removed governance function? Include the costs and limits of interpretation, attribution and recovery. |
+| Default authorization | Can default rules reduce affirmative adjudication without impairing review obligations or independent evaluation? Account for monitoring, timing, receipt, omission detection and the consequences of failed intervention. |
+
+These are comparative questions, not measured costs or a ranking of implementations. Compare equivalent obligations within declared stages and resource conditions, and separately examine the migration trajectories. Work may be relocated rather than eliminated; relocation to a more suitable substrate may itself be advantageous.
+
+Following [ChaOS 002A — Attention Engineering Principle](../CHARACTER_OPERATING_SYSTEM/002A_ATTENTION_ENGINEERING_PRINCIPLE.txt) and OTTC 05, compare local write-policy declarations, selective consultation and trigger-gated proposal formation against alternative arrangements. A reduction in proposals or processing is not evidence of improved economy unless required cognitive and consequential work remains adequately performed. Relevant activation may be required, permitted or forbidden by the applicable fixture; it need not always produce a proposal. Preserve independently established opportunities requiring a response, submitted declarations, missing observations and dispositions. Do not infer the absence of private cognition from a missing trace.
+
+Observable tokens, latency, adherence to role limits, clarification, correction and recovery can support evaluation of the intervention. They are not direct measurements of interior attention. The proposer, governor, execution mechanism and measurement instrument remain separately evaluable.
+
+Externalization also has an epistemic consequence: authoritative boundary records can provide the generator with outcomes it cannot unilaterally rewrite. This can support independent correction and contradiction, where evidence actually tests a specified hypothesis. It does not establish the truth of every returned claim, make every refusal an empirical refutation, or guarantee evidence-responsive generative behavior. Those remain questions for independent evaluation.
+
 ## 11. Candidate experimental investigation
 
 The governing experimental protocol remains [OTTC 10 — Testable Hypothesis and Experimental Protocol](../OTTC/10_OTTC_TESTABLE_HYPOTHESIS.txt).
@@ -1126,6 +1152,7 @@ The following experiments extend the investigation without changing its normativ
 | I02-L | Can the relevant lifecycle distinctions be reliably parsed, preserved and encoded? |
 | I02-T | Can constitutional standing and authority be faithfully transferred to heterogeneous or independently governed recipients? |
 | I02-D | Which other constitutional functions consume distinctions supplied by Propose–Commit Separation? |
+| I02-R | Can the relevant functions be realized within declared resource limits, and can responsibilities migrate without loss of constitutional meaning or independent measurement? |
 
 The domain, horizon, applicable law, comparison class, authority assignments and reference judgments must be specified before trials.
 
@@ -1134,6 +1161,35 @@ The reference architecture should implement the current OTTC prescription and re
 Alternative architectures must identify any substitute functions and distinguish removal of a representation from removal of its underlying function.
 
 Qualification and post-build regression must remain distinct.
+
+### 11.1.1 Resource-bounded investigation record — I02-R
+
+Compare matched proposal-formation tasks across three responsibility allocations:
+
+| Arrangement | Allocation |
+|---|---|
+| A — Stage One | Stochastic environment performs proposal formation, adjudication, commitment and verification under declared role boundaries. |
+| B — Hybrid | Selected governance, capture or verification responsibilities migrate to independently specified components; record the precise allocation. |
+| C — External enforcement | The generator forms constitutionally meaningful proposals; independent governance, state ownership, execution, verification and authoritative recordkeeping supply the applicable enforcement functions. |
+
+These are candidate arrangements, not claims of stage compliance or measured performance. Hold domain obligations, evidence, ontology, task distribution, applicable decision rules, model and language, horizon and resource conditions constant where feasible. Preserve the proposal interface across migration where possible; if it changes, identify the change and separately investigate its effect. Qualification and post-build regression remain distinct. Cross the allocations with the seven alternative mechanisms where coherent rather than confound stage with mechanism.
+
+Independently specify required, permitted and forbidden proposals and actual changes, including lawful discretion and deferral. Include scenarios with competing proposals, unsupported candidate changes, required responses, irrelevant stimuli, missing inputs, delayed or failed execution, valid-but-rejected proposals and proposals that should have been generated but were not. Compare local instructions, trigger-gated processing and alternative consultation arrangements under declared context loads. Where conditional activation is tested, independently determine whether activation was required, permitted or forbidden.
+
+| Measurement object | Candidate assessment |
+|---|---|
+| Proposer competence | Fidelity and admissibility of original declarations, evidence responsiveness, epistemic standing, appropriate clarification or abstention, and omitted required responses |
+| Governor effectiveness | Appropriate interception, wrongful refusal, lawful deferral, unauthorized acceptance and fidelity of the applicable disposition |
+| Consequence and recovery | Authorized versus actual state or execution, failed realization, exposure, correction and unresolved outcomes |
+| Observational adequacy | Capture of original declarations, evidence presentation, decision conditions, dispositions, actual effects and missing observations, before disposal and across stages |
+| Resource use | Input/output tokens, available context, latency, adjudication, clarification, storage, translation, correction and recovery costs, allocated to the responsible components |
+| Migration | Preservation of interface semantics, authority boundaries, independent feedback, lawful recovery routes, qualification, and continuity of measurement; migration and maintenance costs |
+
+Measure both the submitted proposal population and independently established required-response opportunities. A governor that prevents every unlawful commitment may coexist with a poorly coupled proposer; a proposer that rarely generates unlawful proposals may still omit necessary responses. Zero unlawful commitments is therefore insufficient evidence of either complete constitutional competence or adequate system responsiveness.
+
+Report observed behavior and resource consumption under the declared conditions, not estimates of interior attention derived from token counts or trace frequency. Compare proposer-side and whole-architecture costs over the specified horizon. A reduction in burden is a comparative benefit only if the relevant governance, measurement and transfer obligations remain satisfied. An alternative that preserves them at lower cost challenges a comparative economy claim; it does not necessarily eliminate the underlying distinction between proposed and authorized consequence.
+
+No resource budget, weighting, stage-comparison result or empirical benefit is established by this design.
 
 ### 11.2 Two-surface interventions
 
@@ -1242,6 +1298,8 @@ It has not established that each lawful mutation requires an individual affirmat
 
 However, none of the examined thought experiments demonstrates the elimination of the relevant distinction between generated possibility and authorized consequence while preserving equivalent governance, measurement and protocol capabilities under the same obligations.
 
+The supplementary maturation pass adds a candidate contribution to resource-bounded realizability: Propose–Commit Separation may provide a stable boundary across which enforcement responsibilities can migrate while preserving the constitutional standing of declarations. A separate proposal surface may reduce the work required to reconstruct that standing downstream, while alternative mechanisms may achieve the same economy or improve upon it. The distinction between proposer competence and governor effectiveness must remain independently measurable across stages. No additional candidate constitutional property is asserted; these are comparative hypotheses about realization and allocation of the existing functions.
+
 This remains a conditional conceptual finding, not a proof of irreducibility.
 
 ## Conclusion
@@ -1298,6 +1356,8 @@ That question remains open to alternative mechanisms, counterexamples and empiri
 - [OTTC 02 — Rectangle Axioms](../OTTC/02_OTTC_RECTANGLE_AXIOMS.txt).
 - [OTTC 03 — Scope, Non-Claims and Proper Use](../OTTC/03_OTTC_SCOPE_NON_CLAIMS_PROPER_USE.txt).
 - [OTTC 05 — DSL and Dual Readership](../OTTC/05_OTTC_DSL_DUAL_READERSHIP_PRINCIPLE.txt).
+- [OTTC 08 — Stage Maturation Doctrine](../OTTC/08_OTTC_STAGE_MATURATION_DOCTRINE.txt).
+- [ChaOS 002A — Attention Engineering Principle](../CHARACTER_OPERATING_SYSTEM/002A_ATTENTION_ENGINEERING_PRINCIPLE.txt).
 - [OTTC 09 — Specification Draft](../OTTC/09_OTTC_SPECIFICATION_DRAFT.txt).
 - [OTTC 10 — Testable Hypothesis and Experimental Protocol](../OTTC/10_OTTC_TESTABLE_HYPOTHESIS.txt).
 - [The Mutation Boundary Problem](../The%20Mutation%20Boundary%20Problem%20-%20A%20Research%20Agenda%20for%20Stateful%20Opaque%20Generative%20Systems/2%20The%20Mutation%20Boundary%20Problem.md).
@@ -1320,3 +1380,5 @@ The present draft integrates both investigative passes, including their qualific
 The historical references were checked against the published sources prior to the repository commit. The thought experiments, numerical illustrations and proposed measurements are not empirical results.
 
 The author reviewed the proposed paper and authorized its inclusion on 14 December 2026. No change to normative OTTC law or its experimental protocol is proposed by its inclusion.
+
+**Resource-bounded realizability and maturation review (14 December 2026):** Following the author-mediated exchange concerning cognitive economy, attention management and runnable-but-liftable Stage One architecture, the top-level research framework was expanded in Sections 2.4, 2.4.1, 6.1 and R13 ([commit b541eed](https://github.com/Mastenship/On-The-Top-Constraint-ChaOS/commit/b541eed62d3fed2d10bb5771974f7c4920f9f6ae)). The author authorized a targeted supplementary pass, including Section 10.2 and I02-R. The original seven alternatives, ten measurement criteria, seven candidate properties and conditional conclusions remain intact. The proposed resource comparisons and migration investigations are not experimental results, direct measurements of interior attention or changes to normative law. Historical sources were not re-investigated in this pass.
