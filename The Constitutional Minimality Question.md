@@ -2,7 +2,7 @@
 
 ## Operational necessity, observational necessity, and the investigation of OTTC's Rectangle
 
-**Open research working paper · Initial discussion draft · 13 December 2026**
+**Open research working paper · Initial discussion draft · 13 December 2026 · Research-method extension 14 December 2026**
 
 **Status:** Questions, provisional arguments, counterexamples, and proposed investigations. No experimental results. Not a constitutional amendment, a new compliance rule, or a claim of universal minimality.
 
@@ -65,6 +65,28 @@ A corresponding operational argument asks whether, under a stated task and threa
 
 The two arguments may converge, but their conclusions must not be substituted for one another.
 
+### 2.2 Machine legibility and the transfer of constitutional distinctions
+
+An alternative constitutional mechanism may preserve a meaningful distinction within a generative process without preserving that distinction in a form directly accessible to deterministic governance or measurement infrastructure. The investigation of constitutional minimality must therefore consider not only whether a distinction exists, but how it becomes operationally and observationally available across architectural boundaries.
+
+A distinction may be represented explicitly in a generated payload, encoded in a schema, supplied through a dedicated structural channel, or established by an independently retained mapping. The absence of an explicit field does not necessarily establish the absence of its function. A structurally implicit distinction may be deterministically recoverable from the complete event envelope, including the channel identity, schema, and applicable versioned mappings. It is different from a distinction that must be inferred from unrestricted generated language.
+
+Where recovering a distinction requires additional semantic interpretation, that interpretation constitutes another event whose fidelity, uncertainty, provenance and authority may themselves require investigation. A resolver that supplies information used by a governing decision must not be mistaken for a merely observational instrument; an independent retrospective classification must not be mistaken for the original declaration.
+
+Deterministic numerical encoding does not establish the semantic correctness of the information being encoded. A reproducible measurement may represent an incorrectly resolved referent or an inadequately reconstructed historical event.
+
+For the Semantic Abacus and comparable measurement instruments, distinguish:
+
+- The original semantic declaration and its complete relevant structural context.
+- Its structural or interpretive resolution, including ambiguity, failure or deferral.
+- The resulting machine-legible representation.
+- Its numerical encoding, distinguishing identifiers from ordinal or calibrated quantitative values.
+- The validity of measurements derived from that encoding.
+
+An alternative that removes a prescribed constitutional mechanism may relocate its function, computational cost or interpretive uncertainty rather than eliminate it. Whether deterministic machine legibility is necessary for a particular obligation, and where that legibility must be established, remains an architectural research question. Probabilistic interpretation and measurement are not excluded, but their uncertainty must not be concealed by subsequent deterministic computation. Where a distinction cannot be recovered with the required fidelity, identify the limitation rather than silently substituting a reconstructed assertion.
+
+This consideration intersects with all six investigative lenses in Section 5. It also raises a question about the [Dual Readership Principle](OTTC/05_OTTC_DSL_DUAL_READERSHIP_PRINCIPLE.txt): beyond its role in model-facing semantic coupling, might the preservation of meaningful distinctions between generative and deterministic substrates contribute to operational and observational adequacy? This is a candidate line of inquiry, not a new invariant, mandatory seventh lens, or established claim of necessity.
+
 ## 3. A record of how the question emerged
 
 This section deliberately preserves some work in progress. The sequence is based on the author-mediated conversations of 13 December 2026, not an independently archived and analyzed dataset.
@@ -84,6 +106,8 @@ The fresh instance subsequently accepted the correction to its formulation and d
 The author drew attention to the Receiver-Meaning Axiom and the philosophy of governance in this exchange. The participants had different contextual histories; their shared interface permitted proposals to be transferred, examined and revised without requiring agreement or access to one another's interior processes. He emphasized cognitive lenses, mirrors and prosthetics, and the demonstration of process rather than agreement as an end.
 
 The significance of this sequence is not that the participating models converged. Agreement is not independent confirmation, and their contexts and sources were not independent. The useful event was that an inadequately scoped supposition, when examined from another perspective, exposed a question that had not yet been adequately formulated in the discussion.
+
+A subsequent individual-invariant exploration on 14 December 2026 examined [Canonical Address Space](Exploration%20of%20Individual%20Invariants/01%20-%20Canonical%20Address%20Space.md) through the six lenses. In considering a single-state machine with no explicit target field, the author asked how implicit proposals could be parsed deterministically and how numerical assignment for the Semantic Abacus or another instrument would work if parsing were unreliable. The discussion distinguished structural implication (recoverable from a known event envelope) from semantic implication (requiring interpretation), and distinguished deterministic encoding from semantic fidelity. This prompted Section 2.2, the additional common investigation questions in Section 6.1, and R11. No experiment was performed; the question arose through a thought experiment and remains open.
 
 Two working propositions arose:
 
@@ -192,6 +216,14 @@ Each experiment or argument should declare the following before interpretation:
 - Separate operational, observational, metric-validity and resource outcomes; missing observations and incoherent conditions.
 - Actual results when available, limitations, alternative explanations, and scope of any conclusion.
 
+For each alternative also examine machine legibility:
+
+- Where does the constitutional distinction originate, and where does it become machine-legible? Identify the complete event envelope, including any structural channel or mapping needed for resolution.
+- Can the distinction be deterministically recovered from the complete authorized record, or is an additional semantic interpretation required?
+- If interpretation is required, what uncertainty, loss, provenance, authority requirements, or computational cost does it introduce, and where does that work reside?
+- Can the measurement instrument distinguish the original declaration and context from the subsequent resolution, numerical encoding and derived measurement?
+- Specify the required fidelity, the handling of ambiguous or unparseable events, and conditions under which a measure is unavailable. Compare explicit declarations, structural implication, deterministic translation and probabilistic reconstruction where relevant.
+
 The paper's argument register can be used prior to empirical work. An argument that depends on a task definition must be marked as such; a speculative analogy must not be presented as a benchmark result.
 
 ### 6.2 Three candidate benchmark families
@@ -291,8 +323,9 @@ A useful research question about the method itself is whether contrasting cognit
 | R08 | Open methodological question | Multiple cognitive lenses may improve the investigation itself | Compare independent and sequential review, account for common context and human selection |
 | R09 | Open research direction | Human governance may provide additional arguments or counterexamples | Conduct sourced comparative historical research with negative cases |
 | R10 | Open empirical claim | A qualified architecture can satisfy both operational and observational obligations at acceptable cost | Build independently adjudicated matched trials; challenge the instrument as well as the governor |
+| R11 | Open architectural hypothesis | Alternatives may preserve meaningful distinctions yet impair their machine legibility for governance or independent measurement | Compare explicit declarations, structural implication, deterministic translation and probabilistic reconstruction; examine semantic fidelity, information loss, relocated complexity and measurement validity |
 
-This register is an initial map, not a closed taxonomy. New questions may be added, arguments divided, and prior interpretations rejected. Status changes should state their basis. No item is an empirical result at publication of this draft.
+This register is an initial map, not a closed taxonomy. New questions may be added, arguments divided, and prior interpretations rejected. Status changes should state their basis. No item is an empirical result in this working draft.
 
 ## 10. Closing position
 
