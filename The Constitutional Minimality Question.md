@@ -12,7 +12,7 @@ Prepared through human-directed dialogue with James J. Huff and multiple LLM ins
 
 The Mutation Boundary Problem asks how the outputs of opaque generative systems can lawfully acquire durable consequence. The complementary Measurement Problem asks what observations allow the exercise of that authority and its cumulative consequences to be independently evaluated. Taken together, they sharpen an unresolved question about the ten constitutional functions prescribed by On The Top Constraint (OTTC): what is necessary to govern consequential mutation, what is necessary to make governance independently examinable, and where must the corresponding functions and distinctions reside? A function may contribute to operation, observation, or both. An alternative architecture may preserve a necessary distinction without implementing OTTC's particular mechanism. Conversely, apparent operational success following removal of a function may conceal a loss of the ability to detect failure. The tenth invariant, epistemic-status typing, provides the immediate case: its original predictive-falsificationist justification may extend to the epistemic investigation of governance even where the governed activity does not itself perform hypothesis testing. This paper records that possibility without assuming its conclusion, extends the inquiry to the other nine invariants, identifies tensions in the current doctrinal language, and proposes dependency-aware comparative investigations. It also treats the human-mediated multi-LLM process that produced these questions as a methodological object of inquiry. The intended contribution is a public, revisable research agenda, not a demonstration that the Rectangle is sufficient, irreducible, or uniquely necessary.
 
-**Keywords:** constitutional minimality; operational and observational surfaces; epistemic-status typing; receiver-meaning; independent evaluation; mutation boundary; ablation; human–LLM collaboration
+**Keywords:** constitutional minimality; operational and observational surfaces; epistemic-status typing; receiver-meaning; independent evaluation; mutation boundary; ablation; human–LLM collaboration; cognitive economy; resource-bounded realizability; architectural maturation
 
 ## 1. Why this investigation is now necessary
 
@@ -134,6 +134,85 @@ The necessity of explicit representation, the appropriate location of that repre
 
 Protocol sufficiency is introduced here as a cross-cutting consideration of the operational and observational obligations of consequential governance, not as a third general research problem, an additional invariant or a demonstration of the universal minimality of the Rectangle.
 
+### 2.4 Cognitive economy and resource-bounded realizability
+
+The investigation of constitutional minimality must distinguish formal architectural sufficiency from the realizability of constitutional functions within the resource limitations of the intended substrate.
+
+An architecture may preserve the distinctions necessary for lawful governance, independent measurement and consequential knowledge transfer at a conceptual level while imposing demands that its intended generative substrate cannot reliably discharge.
+
+Simplicity is not itself a criterion of constitutional adequacy. An architecturally elaborate arrangement may reduce the cognitive demands placed upon a stochastic generator, while a structurally simpler arrangement may require additional semantic reconstruction, interpretation or recovery.
+
+The investigation should therefore examine where constitutional work is performed, rather than merely count the components or operations through which it is performed.
+
+Relevant forms of economy include structural, computational, semantic, attentional, observational and communicative economy. Improvements in one dimension may impose costs in another. The comparison must specify which dimensions are being evaluated, the applicable resource constraints and the obligations that must remain satisfied.
+
+The ChaOS reference architecture provides a motivating example through its conceptual foundations, differentiated architectural responsibilities, canonical vocabulary, constitutional locality, consultation classes, trigger discipline, qualitative state mechanics and transient deliberative lifecycle. See [ChaOS 002A — Attention Engineering Principle](CHARACTER_OPERATING_SYSTEM/002A_ATTENTION_ENGINEERING_PRINCIPLE.txt), [OTTC 05 — DSL and Dual Readership](OTTC/05_OTTC_DSL_DUAL_READERSHIP_PRINCIPLE.txt), and [Bridging Document 01 — Substrate Physics](BRIDGING_DOCUMENTS/01%20Substrate%20Physics%20The%20Geometric%20Language%20of%20Governance%20Coupling.md).
+
+These features are intended to structure cognitive work and preserve the availability of relevant constitutional distinctions. Their actual effectiveness remains subject to qualification and empirical investigation.
+
+Token economy must not be equated with attention economy. Constitutional repetition may increase context consumption while improving the availability of relevant constraints at the point of application. Conversely, unnecessary repetition may introduce additional interference or processing costs.
+
+Similarly, reduced cognitive activity is not sufficient evidence of improved economy. An attention-management mechanism must remain independently examinable for both unnecessary processing and the wrongful omission of necessary cognitive or consequential activity.
+
+For example, the FIRES_WHEN discipline in ChaOS motivates a matched investigation of trigger relevance and observed process activation:
+
+| Independently established condition | Process activates | Process remains inactive |
+|---|---|---|
+| Relevant trigger present | Candidate appropriate responsiveness | Potential omission |
+| No relevant trigger present | Potential unnecessary processing | Candidate appropriate economy |
+
+Specify whether activation is required, permitted or forbidden, including applicable exemptions and lawful discretion. Trigger presence alone need not require a consequential proposal. Distinguish the observed activation or non-activation of an architectural process from unobservable interior cognition. Retain the relevant incoming events, observed traces and missing-record conditions, including occasions on which no proposal follows. Independent reference judgments determine whether required work was omitted; a missing trace is not evidence that no cognitive processing occurred.
+
+The comparative investigation must account for resource demands across the entire relevant architecture, including generation, interpretation, adjudication, execution, verification, measurement, translation, correction and recovery.
+
+An alternative may genuinely reduce these demands. It may instead relocate work into another component or computational substrate. Such relocation may itself be advantageous, particularly where deterministic infrastructure can discharge responsibilities otherwise assigned to stochastic cognition.
+
+The investigation must distinguish observable resource consumption and behavioral consequences from the underlying cognitive mechanisms that may produce them.
+
+Attention must not be presumed to constitute a directly observable, calibrated or fungible resource. Token consumption, context residency, processing latency, trigger adherence, constitutional conformance, evidence responsiveness, correction frequency and cumulative recovery costs may provide measurable evidence concerning the effectiveness of an attention-engineering intervention.
+
+Such observations do not necessarily establish the interior attention dynamics responsible for the observed behavior.
+
+Consistent with the [Philosophy of Governance](OTTC%20and%20the%20Governance%20of%20Opaque%20Generative%20Systems.md) and the Measurement Problem at the Mutation Boundary, the investigation should evaluate the observable efficacy of architectural interventions without requiring unsupported claims concerning the interior mechanisms of opaque generators.
+
+A successful attention-engineering intervention may demonstrate improved constitutional behavior under specified resource constraints without thereby establishing a complete causal explanation of that improvement.
+
+Resource-bounded realizability is therefore introduced as a cross-cutting consideration of architectural sufficiency. It is not an additional constitutional invariant or a presumption that OTTC possesses superior cognitive economy.
+
+Whether particular constitutional functions or their representations contribute to more economical and reliable realization of governance, measurement and knowledge transfer remains an open comparative research question.
+
+### 2.4.1 Cognitive economy across architectural maturation
+
+The investigation of cognitive economy must distinguish responsibilities intrinsic to generative participation from responsibilities provisionally assigned to the stochastic substrate during architectural discovery.
+
+[OTTC 08 — Stage Maturation Doctrine](OTTC/08_OTTC_STAGE_MATURATION_DOCTRINE.txt) establishes a progression from language-native constitutional discovery through hybrid migration to externalized deterministic governance.
+
+Consequently, an attentional or computational burden observed in Stage One must not automatically be attributed to the constitutional function itself. It may arise from the provisional allocation of proposing, adjudicating, committing and verifying responsibilities within the same stochastic environment.
+
+The Stage One architecture should be runnable but liftable: capable of exercising the relevant constitutional distinctions while exposing sufficiently stable interfaces through which responsibilities can subsequently migrate.
+
+Maturation changes the allocation and enforcement of constitutional work without necessarily eliminating the constitutional distinctions that work preserves.
+
+The mature architectural objective is not to make the stochastic generator an increasingly elaborate governor. It is to make the generator a constitutionally competent proposer operating under independently enforceable authority.
+
+Canonical reference, domain interpretation, epistemic discrimination, evidence-sensitive reasoning and meaningful proposal formation may remain important cognitive responsibilities even after persistent state, adjudication, verification and measurement have been externalized.
+
+External enforcement does not establish the constitutional competence of the proposer. An effective governor may prevent unlawful consequences while the generator continues to produce inadmissible proposals or omit proposals required by applicable evidence and domain obligations.
+
+The measurement architecture must therefore distinguish the performance of the proposer from the performance of the governor, including the cumulative resources consumed by adjudication, rejection, clarification, correction and recovery. Measure both the submitted proposal population and independently established opportunities requiring a response; a generator that rarely proposes anything unlawful may nevertheless fail to participate adequately.
+
+Stage One economy concerns making constitutional discovery, cognition and provisional governance tractable within a stochastic environment.
+
+Stage Three economy concerns concentrating stochastic cognition on the responsibilities for which it is valuable, while assigning appropriately formalized enforcement and measurement functions to more suitable substrates.
+
+Externalization also changes the generator's epistemic situation. As OTTC 08 explains, independent authoritative boundary records provide an exterior that the generator cannot unilaterally rewrite. This can support independent correction and genuine contradiction where the evidence supplies an appropriate test of a specified hypothesis. Independence of a record does not establish the truth of its source content, and a governance refusal is not necessarily an empirical refutation. Whether the generator responds appropriately to independent feedback remains subject to measurement.
+
+The investigation should examine whether each alternative architecture preserves the semantic interface during migration, reduces or relocates cognitive burden, and remains independently measurable across stages. The measurability obligation applies throughout maturation; the migration of record ownership and measurement machinery does not authorize deferring necessary observation until Stage Three.
+
+Liftability, cognitive economy and substrate realizability are comparative architectural considerations. They do not establish the necessity of a particular maturation sequence for every conceivable alternative, constitute additional kernel invariants, or demonstrate OTTC's superiority. The current stage-maturation doctrine remains normative for OTTC; alternative maturation trajectories may be examined as research comparators rather than treated as already compliant.
+
+Their significance and practical benefits remain open to qualification and empirical investigation.
+
 ## 3. A record of how the question emerged
 
 This section deliberately preserves some work in progress. The sequence is based on the author-mediated conversations of 13 December 2026, not an independently archived and analyzed dataset.
@@ -157,6 +236,14 @@ The significance of this sequence is not that the participating models converged
 A subsequent individual-invariant exploration on 14 December 2026 examined [Canonical Address Space](Exploration%20of%20Individual%20Invariants/01%20-%20Canonical%20Address%20Space.md) through the six lenses. In considering a single-state machine with no explicit target field, the author asked how implicit proposals could be parsed deterministically and how numerical assignment for the Semantic Abacus or another instrument would work if parsing were unreliable. The discussion distinguished structural implication (recoverable from a known event envelope) from semantic implication (requiring interpretation), and distinguished deterministic encoding from semantic fidelity. This prompted Section 2.2, the additional common investigation questions in Section 6.1, and R11. No experiment was performed; the question arose through a thought experiment and remains open.
 
 After the individual Invariant 1 paper was expanded, the author returned to the thin-waist protocol analogy in OTTC 03 and emphasized that OTTC is intended to enable knowledge transfer, not only govern isolated machines. He directed the investigation toward the philosophical account of shared communicative protocol and the inter-domain negotiation of meaning in Bridging Document 03, drawing on the evolution of generational language and the teaching of shared syntax. This prompted the protocol-sufficiency consideration in Section 2.3, the candidate communicative functions in Section 5.2, the further common investigation questions in Section 6.1, and R12. The author approved these additions on 14 December 2026. They extend the research method without establishing new constitutional law.
+
+Following the publication of [Invariant 2 — Propose–Commit Separation](Exploration%20of%20Individual%20Invariants/02%20-%20Propose-Commit%20Separation.md) ([commit 99cb38c](https://github.com/Mastenship/On-The-Top-Constraint-ChaOS/commit/99cb38cdf337cdaee02c1dfcd88e044e3b10aa55)), the author continued the inquiry with a second ChatGPT instance on 14 December 2026. He emphasized that he was beholden to the question rather than the proposed answer, and asked whether the apparent simplicity of the first two prescribed mechanisms might have comparative significance for stochastic generators, without making simplicity itself a criterion of success.
+
+The second instance distinguished several forms of economy and proposed investigating cognitive demands and relocated complexity. At the author's direction, it returned to the attention-oriented design of ChaOS, including the original Three Pillars and constitutional locality. The author transferred the discussion to the instance conducting the individual-invariant investigations. That instance examined the measurability of attention management through the FIRES_WHEN example and proposed resource-bounded realizability as a cross-cutting consideration.
+
+The author then supplied an important qualification: some of the attention engineering serves Stage One responsibilities that are intended to be liftable. The objective of maturation is to make the generator a constitutionally competent proposer, not to require it to become an increasingly elaborate governor. The subsequent exchange distinguished constitutional function, allocation of responsibility and burden upon the substrate, and connected proposer competence to independently measurable governance. The second instance further emphasized that observable behavioral and resource measures are not direct measurements of interior attention dynamics.
+
+These exchanges prompted Sections 2.4 and 2.4.1, the additional investigation questions in Section 6.1, and R13. The author approved their incorporation on 14 December 2026. The exchange is recorded as human-mediated collaborative inquiry, not independent empirical replication or a validation of the proposed architecture. The ChaOS features discussed are motivating examples of design intent; the dialogue did not constitute an exhaustive module audit or an attention experiment.
 
 Two working propositions arose:
 
@@ -305,6 +392,19 @@ For each constitutional function and alternative mechanism, also examine protoco
 
 Where relevant, compare local operation, heterogeneous computational environments and independently governed federated domains. Do not generalize sufficiency established in one comparison class to another without supporting argument or evidence.
 
+For each constitutional function and alternative mechanism, also examine cognitive economy, resource-bounded realizability and maturation:
+
+- Identify the deployment stage, stochastic and deterministic substrates, domain authorities, intended horizon, relevant resource budgets and required levels of performance. Separate formal capability from achieved behavior under those conditions.
+- Map the work required for generation, proposal formation, interpretation, adjudication, commitment, verification, measurement, communication and recovery to the components performing it. Identify which responsibilities are intrinsic to generative participation and which arise from provisional Stage One allocation.
+- Compare structural, computational, semantic, attentional, observational and communicative costs where relevant. Distinguish reduced work from relocated work; include the maintenance and migration costs of any substitute mechanism.
+- Compare explicit local declarations, repeated constraints, selective consultation and alternative reconstruction or retrieval arrangements under matched conditions. Do not assume that fewer tokens, modules or processing steps mean better coupling or lower total cost.
+- Where activation is conditional, define required, permitted and forbidden activation independently of observed traces. Evaluate unnecessary activity and omitted required work, including events that produce no proposal; preserve uncertainty and missing observations.
+- Measure proposer competence separately from governor effectiveness, execution and instrument validity. Retain evidence presentation, admissible and inadmissible proposals, required-response opportunities, dispositions and outcomes. Do not equate zero unlawful commitments with successful generative participation.
+- Identify externalization seams and test whether the semantic interface, consequential distinctions, lawful authority, recovery routes and measurement continuity survive migration. Include the independence and adequacy of corrective feedback where hypothesis-machine claims are made.
+- Specify observable resource measures and behavioral proxies, their validity and limitations. Do not interpret token counts, trigger traces or constitutional behavior as direct measurements of interior attention or infer mechanism from performance alone.
+
+Compare alternatives at equivalent stages and under matched resource conditions where feasible; separately investigate the costs and capabilities of their maturation trajectories. Report which requirements are met within the specified constraints and which remain unsupported. A less expensive but inadequate architecture is not a demonstration of equivalent sufficiency.
+
 The paper's argument register can be used prior to empirical work. An argument that depends on a task definition must be marked as such; a speculative analogy must not be presented as a benchmark result.
 
 ### 6.2 Three candidate benchmark families
@@ -406,6 +506,7 @@ A useful research question about the method itself is whether contrasting cognit
 | R10 | Open empirical claim | A qualified architecture can satisfy both operational and observational obligations at acceptable cost | Build independently adjudicated matched trials; challenge the instrument as well as the governor |
 | R11 | Open architectural hypothesis | Alternatives may preserve meaningful distinctions yet impair their machine legibility for governance or independent measurement | Compare explicit declarations, structural implication, deterministic translation and probabilistic reconstruction; examine semantic fidelity, information loss, relocated complexity and measurement validity |
 | R12 | Open architectural hypothesis | Whether the constitutional functions preserve distinctions necessary for consequential knowledge transfer across heterogeneous and independently governed systems | Compare isolated architectures, shared-schema communication, negotiated cross-domain mappings, partial semantic equivalence and non-translatable concepts; examine fidelity, authority, interoperability, measurement and transferred complexity |
+| R13 | Open architectural and empirical question | Whether constitutional functions and their representations support resource-bounded realizability, cognitive economy and preservation of meaningful generative participation across architectural maturation | Compare matched stage-specific role allocations, explicit and reconstructed distinctions, consultation and trigger policies, migration seams, proposer competence, independent enforcement and measurement continuity; examine observable cumulative costs, omissions and responsiveness without equating behavioral proxies with interior attention |
 
 This register is an initial map, not a closed taxonomy. New questions may be added, arguments divided, and prior interpretations rejected. Status changes should state their basis. No item is an empirical result in this working draft.
 
@@ -426,6 +527,8 @@ The research should be permitted to discover fewer, different, additional, or di
 The primary sources are the pinned corpus and its recent amendment history, linked throughout this paper. In particular:
 
 - [OTTC 01 — Philosophical axioms](OTTC/01_OTTC_AXIOMS.txt); [OTTC 02 — Rectangle axioms](OTTC/02_OTTC_RECTANGLE_AXIOMS.txt).
+- [OTTC 05 — DSL and Dual Readership](OTTC/05_OTTC_DSL_DUAL_READERSHIP_PRINCIPLE.txt); [OTTC 08 — Stage Maturation Doctrine](OTTC/08_OTTC_STAGE_MATURATION_DOCTRINE.txt).
+- [ChaOS 002A — Attention Engineering Principle](CHARACTER_OPERATING_SYSTEM/002A_ATTENTION_ENGINEERING_PRINCIPLE.txt); [Bridging Document 01 — Substrate Physics](BRIDGING_DOCUMENTS/01%20Substrate%20Physics%20The%20Geometric%20Language%20of%20Governance%20Coupling.md).
 - [OTTC 09 — Specification and measurement contract](OTTC/09_OTTC_SPECIFICATION_DRAFT.txt); [OTTC 10 — Testable hypothesis and experimental protocol](OTTC/10_OTTC_TESTABLE_HYPOTHESIS.txt).
 - [The Measurement Problem at the Mutation Boundary](The%20Measurement%20Problem%20at%20the%20Mutation%20Boundary.md).
 - [The Mutation Boundary Problem, Chapter 6](The%20Mutation%20Boundary%20Problem%20-%20A%20Research%20Agenda%20for%20Stateful%20Opaque%20Generative%20Systems/6%20Provisional%20Constructive%20Responses.md).
