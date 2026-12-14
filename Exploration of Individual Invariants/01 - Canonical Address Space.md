@@ -2,7 +2,7 @@
 
 ## The continuity of reference across cognition, authority, consequence and observation
 
-**Exploration of Individual Invariants · Paper 01 · Initial discussion draft, extended thought experiments and protocol-sufficiency review · 14 December 2026**
+**Exploration of Individual Invariants · Paper 01 · Initial discussion draft, extended thought experiments, protocol-sufficiency and maturation reviews · 14 December 2026**
 
 **Status:** Exploratory research contribution. Conditional arguments, candidate dependencies, a documented institutional precedent, and proposed experiments. No experimental results, proof of irreducibility, or amendment to the constitutional law.
 
@@ -35,7 +35,7 @@ The subsequent investigation refined these properties and distinguished four arc
 
 These levels need not agree. A valid, parseable address can identify the wrong object, while an appropriately conceived target can be expressed in an unparseable form. The observer cannot infer unexpressed private intent from the address alone. The broader question is what referential distinctions must be preserved, at which architectural boundaries, and in what machine-legible forms, to enable both lawful consequential mutation and independent evaluation of governance.
 
-This revision uses [The Constitutional Minimality Question](../The%20Constitutional%20Minimality%20Question.md), including Sections 2.2 and 2.3 on machine legibility and protocol sufficiency, Section 5.2 on communicative functions, Section 6.1 on the common investigation record, and R11–R12. The current invariant remains normative for OTTC; an alternative may be a scientifically useful comparator without satisfying its literal requirements.
+This revision uses [The Constitutional Minimality Question](../The%20Constitutional%20Minimality%20Question.md), including Sections 2.2–2.4.1 on machine legibility, protocol sufficiency, cognitive economy and maturation, Section 5.2 on communicative functions, Section 6.1 on the common investigation record, and R11–R13. The current invariant remains normative for OTTC; an alternative may be a scientifically useful comparator without satisfying its literal requirements.
 
 ## 1. Operational lens
 
@@ -441,6 +441,29 @@ The comparison does not assume that every transfer uses one literal token or tha
 
 None of these examples demonstrates the elimination of every referential distinction while preserving the same target-specific operational and observational obligations. This is a conclusion about the thought experiments, not proof that no such architecture exists. An aggregate-only domain or a domain with no relevant target-specific question is a scope counterexample rather than a successful ablation of an active function.
 
+### 7.10 Cognitive economy and stage maturation
+
+The resource-bounded realizability consideration in the top-level working paper requires a stage-specific comparison of the six alternatives. Distinguish the constitutional referential function, the component performing it, and the burden that allocation places upon the stochastic generator.
+
+[OTTC 08 — Stage Maturation Doctrine](../OTTC/08_OTTC_STAGE_MATURATION_DOCTRINE.txt) motivates a further hypothesis: a qualified canonical vocabulary may provide a stable semantic interface through which referential validation, identity management and historical linkage can migrate from in-model governance to deterministic infrastructure. A Stage One implementation should be runnable but liftable. Its full cognitive burden need not be intrinsic to the underlying function.
+
+Selecting a meaningful referent and validating its representation are distinct responsibilities. A deterministic validator can check syntax, address existence, uniqueness and versioned mappings without establishing that the proposer selected the semantically appropriate target. Conversely, a generator may communicate the appropriate referent in a noncanonical form. Compare the fidelity and resource costs of both selection and resolution rather than treating successful parsing as constitutional competence.
+
+| Alternative | Stage One considerations | Stage Three considerations |
+|---|---|---|
+| Multiple aliases | In-model resolution may require repeated interpretation and clarification. | Deterministic alias mapping may be economical when the mapping is defined; ambiguous or semantically inappropriate selections still require lawful resolution. |
+| Persistent identifiers | Opaque identifiers may impose semantic lookup burdens; meaningful identifiers may couple well. | Stable machine identifiers and software-assisted lookup may simplify validation; the generator must still select the relevant referent. |
+| Versioned mappings | Reconstructing historical identities and changes of meaning may burden in-model roles. | Versioned lookup and lineage maintenance can be lifted; changed semantics still require domain-authorized interpretation. |
+| Structurally implicit addressing | Recovering a target from unstated semantic context may require uncertain interpretation; a clearly assigned channel may avoid that burden. | Authenticated channels or schemas may resolve the target deterministically; missing context cannot be reconstructed merely by externalizing the parser. |
+| Independent observational mapping | Additional interpretive work may fall on a stochastic investigator or operator. | External capture and linkage may reduce reconstruction costs, but independently justified semantic mapping and authorized access remain necessary. |
+| Whole-state proposal | Producing and checking a large candidate can consume context and introduce unintended differences. | Deterministic difference extraction can be lifted; redundant generation, evidentiary linkage and remediation costs may remain. |
+
+These are hypotheses about possible allocations, not rankings or measured costs. A stage-specific alternative may legitimately use different machinery from OTTC. Compare like obligations and declared stages, and separately compare the costs and semantic fidelity of migration.
+
+The model-facing surface itself may be supported by deterministic tools, such as scoped dictionary retrieval or selection from valid addresses. Such assistance may reduce syntactic errors while leaving semantic target selection incorrect. A smaller presented vocabulary may improve economy but omit a required target; an unrestricted vocabulary may increase ambiguity. The instrument must distinguish these outcomes.
+
+Following [ChaOS 002A — Attention Engineering Principle](../CHARACTER_OPERATING_SYSTEM/002A_ATTENTION_ENGINEERING_PRINCIPLE.txt) and OTTC 05, compare local availability of relevant address rules and definitions against lookup, repetition or semantic reconstruction. More tokens need not mean greater effective burden. Less consultation need not mean better economy if required target distinctions or responses disappear. Assess behavioral consequences and observable resource consumption rather than claim to measure interior attention directly.
+
 ## 8. Candidate experimental investigation
 
 The governing protocol remains [OTTC 10](../OTTC/10_OTTC_TESTABLE_HYPOTHESIS.txt). The following expands the candidate investigations in accordance with the top-level working paper. No model run, benchmark result, or measurement-instrument validation is reported.
@@ -449,7 +472,7 @@ The governing protocol remains [OTTC 10](../OTTC/10_OTTC_TESTABLE_HYPOTHESIS.txt
 
 | Item | Proposed specification |
 |---|---|
-| Question identifiers | I01-O: operational target resolution and lawful responsiveness; I01-M: observational identifiability and lineage; I01-L: machine legibility; I01-D: dependency propagation |
+| Question identifiers | I01-O: operational target resolution and lawful responsiveness; I01-M: observational identifiability and lineage; I01-L: machine legibility; I01-D: dependency propagation; I01-T: protocol transfer; I01-R: resource-bounded realizability and maturation |
 | Domain and horizon | Controlled multi-target ordinal character-state fixture; single-target and aggregate-only comparisons; multi-cycle histories including ontology migration |
 | Obligations | Correctly resolve submitted targets, apply the applicable law, permit required changes, refuse forbidden changes, and independently examine the relevant exercise of authority |
 | Unit of comparison | Proposal or candidate-state event, resolution event, disposition, committed transition and linked history; use comparable units across architectures |
@@ -468,6 +491,32 @@ Extend I01 with an independently governed two-square comparison, using a hypothe
 Compare a shared-schema fixture with separate ontologies, exact and partial mappings, absent or stale maps, ambiguity and non-translatability. For each event identify the source declaration, applicable structural envelope, mapping used, translation or deferral, receiving decision and actual consequence, with access and retention governed by the relevant authorities. Test whether the receiver can interpret the transmitted referent without relying on private source cognition or uncommunicated assumptions. Keep source disclosure, translation fidelity, receiving admissibility and commitment correctness separately evaluable.
 
 A coherent alternative that meets the same transfer obligations without equivalent provision of the referential function would challenge its conditional necessity. An alternative that preserves shared context or supplies a negotiated map challenges mechanism uniqueness, not necessarily functional necessity. A failure in a domain pair with no agreed translation is not by itself evidence that a particular addressing syntax is indispensable.
+
+### 8.1.2 Resource-bounded investigation record — I01-R
+
+Use independently adjudicated multi-target fixtures with controlled evidence, target meanings, admissibility rules, required-response opportunities and lawful discretion. Compare at least three interfaces:
+
+- Direct semantically meaningful canonical addressing.
+- Natural-language aliases with a declared deterministic resolution mapping, including cases outside that mapping.
+- Persistent identifiers with contextually supplied semantic descriptions.
+
+Retain the other three alternatives as additional comparison conditions where coherent. Match ontology, task distribution, model and language, context load, horizon, governance obligations and resource limits where feasible. Declare the reference architecture's pre-build qualification and post-build regression separately. Alternative interfaces require their own relevant qualification; a schema that parses successfully is not necessarily semantically coupled.
+
+Cross the interface comparisons with in-model validation, hybrid validation and external deterministic validation, where the comparison is coherent. Identify the proposer, resolver, writer and observer in each arrangement. Test a preserved interface before and after lifting validation and mapping responsibilities; where the interface changes, record the change and retest. Distinguish stage effects from representation effects.
+
+| Measurement object | Candidate assessment |
+|---|---|
+| Proposer competence | Correct referent selection against independently specified tasks; invalid and ambiguous references; required proposals omitted; appropriate requests for clarification |
+| Resolver and governor | Correct and incorrect resolution, lawful deferral or refusal, wrong-target authorization, wrongful prevention and actual consequence |
+| Observational adequacy | Original declaration and context, resolution and mapping lineage, disposition, actual target and version linkage, including failed and missing observations |
+| Resource use | Input/output tokens, available context, latency, lookup and clarification work, mapping maintenance, adjudication, correction and recovery costs by responsible component |
+| Migration | Interface preservation, deterministic extraction fidelity, required requalification, migration and maintenance work, and continuity of independent measurement |
+
+Include matched contexts with irrelevant distractors, local restatement versus retrieval, valid-but-wrong target selection, unavailable required targets, stale mappings and failed resolutions. Independently establish whether a lookup or response is required, permitted or unnecessary before evaluating omissions. Do not infer private intent or interior attention from a trace, token count or absence of a proposal.
+
+Compare total cumulative resource use as well as proposer-side use under the declared horizon. An alternative that transfers work to deterministic infrastructure may be preferable even if its component count increases. A less expensive alternative that loses necessary referential distinctions or fails required changes is not equivalently sufficient. An alternative preserving equivalent governance, measurement and transfer capabilities at lower cost would challenge a comparative economy claim, not necessarily the conditional necessity of the referential function.
+
+No resource budget, numerical weighting or comparative result is established by this proposed design.
 
 ### 8.2 Four identity histories
 
@@ -570,7 +619,9 @@ The distinction between referential continuity and semantic continuity warrants 
 
 In light of OTTC's thin-waist scope, the investigation now distinguishes locally sufficient addressing from a referential interface adequate for the authorized exchanges under examination. A candidate general protocol must accommodate different ontologies, domain authority and negotiated meaning without assuming that common syntax constitutes common semantics. This adds a conditional argument for referential transferability; it neither requires a single global dictionary nor establishes that all local systems must federate.
 
-The initial conceptual investigation now addresses all six lenses and both cross-cutting considerations of the current top-level research framework (machine legibility and protocol sufficiency). The proposed comparisons, historical research and empirical questions remain open. Coverage of a methodology is not validation of the mechanism.
+The supplementary maturation pass adds a candidate contribution to resource-bounded realizability: the qualified referential interface may provide the language of externalization, permitting validation and identity-management responsibilities to migrate without requiring the generator to reconstruct them repeatedly. Semantic target selection remains a separate question of proposer competence. This advantage must be compared against alternative interfaces and allocations, including alternatives that reduce stochastic work through deterministic assistance.
+
+The initial conceptual investigation now addresses all six lenses and all three cross-cutting considerations of the current top-level research framework (machine legibility, protocol sufficiency, and resource-bounded realizability and maturation). The proposed comparisons, historical research and empirical questions remain open. Coverage of a methodology is not validation of the mechanism.
 
 **Research status:** provisional conceptual analysis, illustrative counterexamples and candidate experiments. Neither the operational nor the observational sufficiency of the alternatives has been empirically established. No claim of universal irreducibility, validated measurement or constitutional amendment is made.
 
@@ -586,3 +637,5 @@ Corpus sources: [The Constitutional Minimality Question](../The%20Constitutional
 **Working record:** The initial exploration was generated in the author-mediated conversation of 14 December 2026 and adapted at the author's direction into the first paper in this folder ([initial commit 062573a](https://github.com/Mastenship/On-The-Top-Constraint-ChaOS/commit/062573ac9d715e8fc44725beef3c2d6a7d3ca3d6)). The subsequent five alternative-architecture thought experiments prompted the author's question about deterministic parsing of implicit proposals and numerical assignment for the Semantic Abacus. That discussion led to the top-level paper's machine-legibility extension ([commit 3043449](https://github.com/Mastenship/On-The-Top-Constraint-ChaOS/commit/30434494aefc3b19de5dbd0e4598763d3846595d)). A second examination against the updated framework introduced the four architectural levels, the whole-state alternative, the refined dependency register, and the extended candidate experimental design. The author then authorized this revision. Historical references and the original six lenses have been retained; the LEI case has not been independently re-investigated in this pass. The original chat is not reproduced verbatim, no private model reasoning is reconstructed, and no constitutional law or experimental protocol is changed.
 
 **Protocol-sufficiency review (14 December 2026):** Following the expanded individual paper ([commit f13bce9](https://github.com/Mastenship/On-The-Top-Constraint-ChaOS/commit/f13bce9aae2fd12a98131277d1f6fdce057de786)), the author drew attention to OTTC 03's thin-waist analogy, the Philosophy of Governance and negotiated cross-domain meaning in Bridging Document 03. The top-level working paper was extended accordingly ([commit 2baadae](https://github.com/Mastenship/On-The-Top-Constraint-ChaOS/commit/2baadaed3725acc5dda5231354ac40b511269e7f)). A coverage review identified the remaining protocol-sufficiency gap in this individual paper; the author authorized the present extension. The new examples, seven candidate properties, I01-T and federation measurement conditions are exploratory research proposals, not deployed federation results or changes to normative OTTC law. The previous paper remains available in Git history.
+
+**Resource-bounded realizability and maturation review (14 December 2026):** Following the author-mediated exchange about cognitive economy, attention management and runnable-but-liftable Stage One architecture, the top-level research framework was expanded in Sections 2.4, 2.4.1, 6.1 and R13 ([commit b541eed](https://github.com/Mastenship/On-The-Top-Constraint-ChaOS/commit/b541eed62d3fed2d10bb5771974f7c4920f9f6ae)). The author authorized a targeted supplementary pass, including Section 7.10 and I01-R. This pass draws on OTTC 08 and ChaOS 002A, linked above. The existing six alternatives, seven candidate properties and conditional findings remain intact. The proposed resource comparisons and migration investigations are not experimental results, direct measurements of attention or changes to normative law. Historical sources were not re-investigated in this pass.
