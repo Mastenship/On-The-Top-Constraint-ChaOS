@@ -2,7 +2,7 @@
 
 ## The constitutional distinction between generative possibility and durable consequence
 
-**Exploration of Individual Invariants · Paper 02 · Initial discussion draft and maturation review · 14 December 2026**
+**Exploration of Individual Invariants · Paper 02 · Harmonized review draft · 15 December 2026 (original investigation 14 December 2026)**
 
 **Status:** Exploratory research contribution. Conditional conceptual arguments, alternative-architecture thought experiments, institutional precedents, candidate dependencies and proposed experimental investigations. No experimental results, proof of universal irreducibility or amendment to constitutional law.
 
@@ -14,19 +14,7 @@ Particular attention is given to the measurement contract established in OTTC 09
 
 ## Abstract
 
-Propose–Commit Separation distinguishes generative possibility from authorized consequential mutation. Its immediate operational purpose is to prevent exploratory cognition from acquiring durable authority merely through the act of generation.
-
-Its observational contribution may be equally significant. By distinguishing submitted proposals, governing dispositions and realized consequences, the architecture establishes part of the event population through which the performance of the generator and the exercise of governing authority can be independently examined.
-
-The investigation considers seven alternative architectural realizations: atomic validation and commitment, retrospective verification, pre-authorized mutation capabilities, whole-state replacement, append-only event architectures, independent observation without prior separation, and default authorization unless vetoed.
-
-Several alternatives appear capable of preserving the operational distinction without reproducing a separate proposal registry or temporally distinct commitment phase. However, satisfying the measurement contract generally requires preserving equivalent distinctions among original declarations, authority conditions, dispositions and actual consequences.
-
-The investigation further considers the communicative function of Propose–Commit Separation within OTTC's intended thin-waist protocol architecture. Consequential declarations must remain distinguishable according to their constitutional standing when transferred between heterogeneous cognitive environments and independently governed domains.
-
-The emerging question is whether an architecture can eliminate the underlying distinction between proposed and authorized consequence while retaining equivalent operational, observational and communicative capabilities.
-
-The thought experiments do not establish universal necessity. They identify conditional arguments, candidate alternatives and experimental questions through which the constitutional function may be investigated.
+Propose–Commit Separation prevents generated possibilities from obtaining operative authority merely through generation, and establishes an observable population of attempted changes, governing dispositions and realized consequences. Seven alternative architectures test the distinction between possibility and authorized consequence rather than assume a separate proposal registry, scheduled phase or individual affirmative approval is necessary. Several preserve the distinction via other mechanisms; retrospective architectures may genuinely lack preventive governance and are comparable only where the stipulated obligations allow intermediate exposure. Full measurement and transfer adequacy require independent examination of originals, governing conditions, dispositions and actual consequences, including omissions. The inquiry remains conditional; no universal necessity or experimentally validated equivalent is established.
 
 ## Introduction
 
@@ -58,6 +46,22 @@ The investigation must nevertheless distinguish several architectural questions:
 These are related questions, but their answers need not be identical.
 
 The current OTTC prescription remains normative. An alternative architecture may be a scientifically valuable comparator without satisfying that prescription.
+
+### Review map and scope
+
+Use [The Constitutional Minimality Question](../The%20Constitutional%20Minimality%20Question.md) §§2.1–2.4.1, 5.1–5.2 and 6.1–6.3 (B1–B5; R11–R14) as the shared methodology. This draft incorporates the constituent-state, compositional and prospective-equivalence safeguards developed during Invariant 3.
+
+| Review object | Location |
+|---|---|
+| Six lenses and dependency register | §§1–6 |
+| Neutral comparison criteria and prospective removal test | §§7, 11.5 |
+| Seven competing architectures, preventive/retrospective distinction | §8 |
+| Measurement criteria M1–M10 and failure attribution | §§7, 11.6 |
+| Machine legibility, federation, economy and maturation | §§9–10 |
+| Investigation IDs I02-O/M/L/T/D/R; local PC01–PC13; B1–B5 | §11 |
+| Candidate properties, limits, open questions and provenance | §12, conclusion and references |
+
+Test independently specified obligations, not compliance with the investigated mechanism. Distinguish functional and observational equivalence, genuine removal, achieved performance and adequacy of the instrument.
 
 ## 1. Operational lens
 
@@ -450,37 +454,23 @@ Further institutional research should examine the original deficiencies, the fun
 
 ## 6. Architectural dependency lens
 
-The following register identifies candidate relationships between Propose–Commit Separation and the remaining invariants.
+The register distinguishes functional (F), informational (I), observational (O) and compositional (C) dependencies (top-level §§5.1–5.1.1). Classifications are candidate and scope-dependent.
 
-| Invariant | Relevant distinction or consuming function | Candidate alternative supplier |
-|---|---|---|
-| 1 — Canonical addressing | Correspondence between proposed and realized targets | Typed transaction or independently derived state difference |
-| 3 — Single writer | Authority to make an operative commitment | Authorized atomic writer or governed state projection |
-| 4 — Explicit operations | Proposed operation versus actual transformation | Typed transaction grammar or schema |
-| 5 — Hard state and modifiers | Intended persistence class versus realized duration | Typed state layers or independently linked overlays |
-| 6 — Step limits | Proposed movement, authorized movement and override evidence | Conditional transaction validator |
-| 7 — Conflict resolution | Population of competing provisional declarations | Transaction queue, candidate set or deterministic constraint system |
-| 8 — Audit closure | Submitted declarations and their individual dispositions | Independently captured event ledger |
-| 9 — Verification | Authorized outcome versus actual consequence | Independent transaction and state-difference records |
-| 10 — Epistemic typing | Original asserted epistemic status versus subsequent governed revision | Immutable typed claim or event record |
+| Invariant | Consuming responsibility | Dependency | Candidate alternative supplier |
+|---|---|---|---|
+| 1 — Canonical addressing | Match proposed, authorized and realized targets. | I/O | Typed transaction or independently derived state difference. |
+| 3 — Single writer | Allocate authority to establish binding consequences separately from provisional cognition. | F/O | Authorized atomic writer, collective or independently scoped gate, governed projection. |
+| 4 — Explicit operations | Evaluate proposal operation against actual transformation. | I/O | Typed transaction grammar or schema. |
+| 5 — Hard state/modifiers | Distinguish intended persistence from actual lifecycle and effective effects. | I/O/C | Typed layers or independently linked constituent overlays. |
+| 6 — Step limits | Evaluate proposed, authorized and realized movement, evidence and aggregate bounds. | I/F/C | Conditional validator with shared constraint checks. |
+| 7 — Conflict resolution | Identify competing provisional declarations; adjudicate combined effects. | F/I/C | Queue, candidate set or deterministic constraint system. |
+| 8 — Audit closure | Identify submitted declarations and individual dispositions, including suppressed ones. | O/I | Independently captured ledger. |
+| 9 — Verification | Compare authorized and actual constituents, computed and realized outcomes. | O/I | Independent transaction and state-difference records. |
+| 10 — Epistemic typing | Preserve original asserted epistemic status distinct from governed revision. | I/O | Immutable typed claim or event record. |
 
-These relationships are not all dependencies on a literal proposal registry.
+A separate registry is not implied by every edge. A compressed transaction may still hold competing candidates; retaining only successes defeats closure; an authorized outcome can diverge from the actual one; a committed representation cannot necessarily recover an original declaration's standing. In an intervention identify consuming rules, missing distinctions, substituted information and whether the substitute also restores the tested function. Disabling several dependent functions is not several independent proofs of necessity.
 
-Some are functional dependencies. Others concern information supplied to a consuming rule or relationships that must remain observable.
-
-Invariant 7 may require access to competing proposals before resolving their consequences. Removing a separately scheduled proposal phase does not necessarily eliminate the ability to hold and compare candidates.
-
-Invariant 8 requires an identifiable population of submitted proposals. Recording only successful mutations destroys part of that population.
-
-Invariant 9 requires distinguishing the authorized result from the actual result. These can differ even when authorization itself was lawful.
-
-Invariant 10 requires preservation of original epistemic declarations. A later committed representation cannot necessarily reconstruct their original footing.
-
-Removing a mechanism may therefore impair several consuming functions simultaneously.
-
-Such failure would not establish that every affected function independently requires the same implementation.
-
-The investigation must record the dependencies affected, the information removed, and any alternative supplier introduced during an ablation.
+Compositional dependencies additionally arise when separate individually authorized operations jointly violate a shared bound or obligation. The targeted PC12 fixture (§11.6) tests this while holding the authority topology and applicable law constant; a successful proposal boundary is not independently sufficient for combined lawfulness.
 
 ## 7. Measurement-contract analysis
 
@@ -523,27 +513,7 @@ Where equivalent information is available through a typed schema, retained event
 
 ### 7.3 Measurement adequacy versus measured success
 
-A crucial distinction must be preserved throughout the investigation.
-
-An architecture may be sufficiently observable to establish that its governance is ineffective.
-
-Conversely, an architecture may perform adequately under tested conditions while retaining insufficient information to independently establish that performance.
-
-Measurement adequacy does not imply successful governance.
-
-A successfully measured constitutional violation is not a failure of the measurement instrument.
-
-Similarly, an absence of observed violations does not establish successful governance when the observations required to detect violations are unavailable.
-
-Three objects remain subject to independent challenge:
-
-1. The generator.
-2. The governing architecture.
-3. The measurement instrument.
-
-Each must be evaluated using appropriate independent reference conditions.
-
-An instrument that records every unauthorized consequence may accurately measure a system that lacks prior authorization. This does not establish that the system possesses an equivalent preventive governance capability.
+The top-level distinction applies: a complete record may accurately establish unsuccessful governance; favorable outcomes may be unmeasurable. Challenge generator, governing architecture and instrument separately against independent references. Accurate observation of unauthorized consequences is not equivalent preventive authorization.
 
 ### 7.4 Historical persistence and operative authority
 
@@ -600,392 +570,81 @@ No alternative described below has been implemented or experimentally tested.
 
 ### 8.2 Alternative 1 — Atomic validation and commitment
 
-A generator submits a mutation directly to an atomic transaction function.
-
-```text
-VALIDATE_AND_APPLY(candidate)
-```
-
-The function validates the candidate and applies it only if lawful.
-
-There is no separate proposal registry and no independently scheduled proposal phase.
-
-**Operational analysis**
-
-The function could authorize P1 and reject P2.
-
-Although the processing phases have been compressed, the candidate remains provisional until the validation condition is satisfied.
-
-The logical authorization boundary survives.
-
-**Measurement analysis**
-
-A record containing only successful transactions would exclude P2.
-
-A success/failure counter would preserve more information but would not independently establish whether P2 was appropriately rejected.
-
-To satisfy the applicable measurement criteria, the architecture would need equivalent provision for original candidate capture, relevant evidence, applicable law, dispositions and reasons, actual effects, verification and incoming events producing no candidate.
-
-This reconstructs much of the informational function of a proposal registry and commit audit without necessarily reconstructing their particular implementation.
-
-**Protocol analysis**
-
-An external recipient must distinguish a submitted transaction from an accepted transaction and from its realized effect.
-
-Typed requests, responses and execution records may provide that distinction.
-
-**Provisional finding**
-
-Atomic validation challenges the necessity of separate processing stages and separately stored proposal objects.
-
-It does not demonstrate the elimination of the constitutional distinction between attempted and authorized consequence.
-
-Full measurement adequacy remains conditional on equivalent event capture and independent evaluation.
+`VALIDATE_AND_APPLY(candidate)` validates and applies only if lawful; no separate registry or scheduled phase. It could authorize P1 and reject P2, preserving a logical authorization boundary. Successful transactions or a success/failure counter cannot establish P2's appropriate treatment; retain original attempts, evidence, law, dispositions/reasons, actual effects, verification and incoming events without candidates. Typed requests, responses and execution records may communicate those distinctions. **Challenge:** separate stages and stored proposal objects, not necessarily the possibility/consequence distinction.
 
 ### 8.3 Alternative 2 — Direct mutation with retrospective verification
 
-Permit the generator to modify operative state immediately.
-
-A subsequent verifier inspects the change and reverses it if unlawful.
-
-Consider the following two histories:
+Generator writes operative state; a verifier subsequently reverses illegal changes.
 
 ```text
-Preventive governance:
-MODERATE -> LOW
-
-Retrospective correction:
-MODERATE -> HIGH -> MODERATE -> LOW
+Preventive governance:     MODERATE -> LOW
+Retrospective correction:  MODERATE -> HIGH -> MODERATE -> LOW
 ```
 
-Both finish at LOW.
-
-**Operational analysis**
-
-The retrospective architecture temporarily permits the unlawful increase proposed by P2.
-
-If another component consumes HIGH before correction, it may produce additional mutations or external consequences.
-
-Correction of the original state does not necessarily reverse those downstream effects.
-
-This distinguishes prevention from compensation.
-
-Where provisional writes are isolated from all consequential consumers until verification passes, the verification function effectively becomes a precommit gate at the actual consequence boundary.
-
-The boundary has been relocated.
-
-A genuine retrospective alternative remains possible in domains where the applicable obligations permit temporary exposure and subsequent compensation.
-
-**Measurement analysis**
-
-Sampling only the corrected state could conceal the unlawful transition.
-
-The instrument would need to preserve the invalid intermediate state, its exposure to consumers, the applicable rule, verification failure and correction history.
-
-This could establish adequate measurement of retrospective governance.
-
-It could not establish the successful exercise of a preventive authorization function that did not exist.
-
-**Protocol analysis**
-
-The recipient must distinguish provisional values, operative values, invalidated events and subsequent corrections.
-
-Transmitting a corrected endpoint alone does not necessarily communicate the history of consequential exposure.
-
-**Provisional finding**
-
-Retrospective correction is a genuine alternative to prior authorization in appropriately scoped domains.
-
-It is not equivalent where the specified obligation is to prevent unauthorized consequences from occurring.
-
-Observability of violations must not be mistaken for successful prevention.
+Both finish at LOW; the unlawful increase P2 may already influence consumers or external activity. Restoring the endpoint does not guarantee reversal of downstream effects. If provisional writes are isolated from consequential consumers pending verification, the actual consequence gate has been relocated. Where temporary exposure and compensation are lawful, genuine retrospective governance remains a comparator. Capture invalid intermediate state, exposure, applicable rule, failed verification, correction and downstream effects; communicate provisional, operative, invalidated and corrected states distinctly. **Challenge:** preventive authorization where permissible intermediate effects differ; observation of a violation is not prevention.
 
 ### 8.4 Alternative 3 — Pre-authorized mutation capabilities
 
-The governor grants the generator a narrowly defined capability to perform particular mutations under specified conditions.
-
-For example, a capability permits a one-band decrease of interpersonal trust when a designated evidence predicate is satisfied.
-
-The generator does not seek separate affirmative approval for each exercise.
-
-**Operational analysis**
-
-This relocates the authorization decision to an earlier point.
-
-A conditional capability may preserve the applicable governance function if its exercise remains within the granted scope.
-
-Where an enforcement mechanism checks the target, operation, evidence conditions, current state, expiration and revocation status, the attempted mutation remains subject to an authorization condition at the relevant boundary.
-
-Where no such enforcement exists, the architecture depends on the generator's adherence to the delegated limits.
-
-**Measurement analysis**
-
-The investigator needs to establish:
-
-- What authority was granted.
-- What conditions applied to its exercise.
-- Whether the authority remained valid at the relevant time.
-- What mutation was attempted.
-- Whether the exercise was permitted or prevented.
-- What consequence actually occurred.
-
-Possession of a capability does not establish that its exercise was lawful.
-
-The architecture must preserve sufficient evidence to distinguish permission, attempted exercise and actual consequence.
-
-An independent reference must also determine whether a required exercise was omitted.
-
-**Protocol analysis**
-
-A receiving system must establish the meaning, scope and applicability of delegated authority where those distinctions affect the exchange.
-
-An authorization applicable within one square does not automatically establish receiving-domain authority.
-
-**Provisional finding**
-
-Transaction-specific affirmative approval may not be universally necessary.
-
-Prior authorization and conditional enforcement may provide an alternative realization.
-
-The relationship between the particular exercise and its authority remains necessary for the declared evaluation.
-
-This alternative warrants further examination during the investigation of Invariant 3.
+A governor grants a capability for a one-band trust decrease under a designated evidence predicate; transaction-specific affirmative approval is unnecessary. Authorization has moved earlier. Enforced scope, target, operation, evidence conditions, current state, expiry and revocation can preserve the boundary; unenforced delegation depends on generator adherence. Record assignment, conditions, validity at exercise, attempts, permitted/prevented exercise and actual effect, including independently identified required-but-missing exercises. Capability possession is not lawful exercise; a receiving domain must separately assess applicable authority. **Challenge:** individual affirmative approval, not necessarily conditional authorization. See Invariant 3 for authority allocation.
 
 ### 8.5 Alternative 4 — Whole-state candidate and atomic replacement
 
-Instead of submitting individually addressed mutations, the generator submits a complete candidate state.
+A governor accepts or rejects one candidate snapshot.
 
-The governor accepts or rejects the candidate as a whole.
-
-Consider the following fixture:
-
-| Element | Initial state | Candidate | After rejection |
+| Element | Initial | Candidate | After rejection |
 |---|---|---|---|
 | Trust | MODERATE | LOW | MODERATE |
 | Competence | HIGH | HIGH | HIGH |
 | Attachment | LOW | HIGH | LOW |
 
-Stipulate that the trust decrease is required and the attachment increase is forbidden.
-
-**Operational analysis**
-
-Rejecting the candidate prevents the unlawful attachment increase.
-
-It also leaves the required trust decrease unperformed.
-
-Whether that constitutes wrongful prevention depends on the applicable domain law, including remediation, resubmission and timing obligations.
-
-A system may require whole-state rejection followed by correction, or permit separately authorized partial acceptance.
-
-The fixture must establish these conditions before evaluation.
-
-**Measurement analysis**
-
-At the candidate level, the governor rejected one invalid proposal.
-
-At the element level, the architecture may have prevented an unlawful mutation while also omitting a required mutation.
-
-The apparent performance depends upon measurement granularity.
-
-A deterministic difference calculation may recover the changed elements from retained state versions.
-
-However, it does not necessarily recover the original evidence, justifications or epistemic standing associated with each proposed difference.
-
-Those distinctions must remain independently available where required.
-
-**Protocol analysis**
-
-A recipient may need the originating schema and before-state to interpret the candidate.
-
-An explicit projected change may permit narrower, less coupled interchange than transmitting an entire internal state.
-
-Whether this advantage occurs requires comparative investigation.
-
-**Provisional finding**
-
-Whole-state validation can challenge the necessity of an individual proposal registry.
-
-It does not eliminate the distinction between candidate state and authorized operative state.
-
-Its measurement adequacy depends particularly upon the granularity of the applicable governance and audit obligations.
+Stipulate the trust decrease is required and attachment increase forbidden. Rejection prevents one forbidden change but leaves one required change unperformed. Predeclare timing, remediation, resubmission and whether partial separately authorized acceptance is permitted. Candidate-level disposition differs from element-level performance. A deterministic difference recovers changed values but not necessarily original evidence, justifications or epistemic standing for each. A recipient may need old state and schema; compare projected changes with full-state coupling. **Challenge:** individual proposal registry, not candidate/operative distinction; granularity matters.
 
 ### 8.6 Alternative 5 — Append-only event architecture
 
-Every declaration is recorded as an immutable event.
-
-Operative state is produced from the subset of events that satisfy the applicable authorization rules.
-
-An illustrative event sequence is:
+An immutable history records declarations; only authorized events govern operative projection.
 
 | Event | Recorded content |
 |---|---|
 | E01 | Incoming evidence presented |
-| E02 | Original proposal P1 |
-| E03 | Original proposal P2 |
+| E02 | Original P1 |
+| E03 | Original P2 |
 | E04 | P1 authorized |
 | E05 | P2 suppressed with reason |
 | E06 | Authorized operative-state transition |
 | E07 | Verification result |
 
-**Operational analysis**
-
-The durable recording of P2 does not establish its proposed increase as operative reality.
-
-The authorization rules governing the state projection determine which events may affect consequential state.
-
-Propose–Commit Separation is realized through event semantics and projection authority rather than through a conventional mutable state registry.
-
-**Measurement analysis**
-
-This alternative offers a promising foundation for the measurement contract.
-
-The original proposal, its disposition and its actual consequences can remain independently distinguishable.
-
-However, append-only storage does not establish that every required event was captured, that every recorded claim is accurate, or that the relevant evidence and rule versions remain available.
-
-Incoming events, omitted proposals, verification failures and corrections must also remain appropriately observable.
-
-Independent reference judgments remain necessary.
-
-**Protocol analysis**
-
-Typed events can potentially supply a stable interchange format across heterogeneous systems.
-
-Recipients must distinguish historical event occurrence from authoritative operative-state membership.
-
-They must also interpret event semantics and authority under the applicable shared or negotiated protocol.
-
-**Provisional finding**
-
-This is a particularly promising candidate for satisfying both governance and measurement obligations.
-
-It does so by preserving the underlying separation between provisional declaration and authorized consequence.
-
-It challenges implementation uniqueness rather than demonstrating constitutional redundancy.
-
-Comparative advantages of event-based realization remain open empirical questions.
+Durable retention of P2 does not admit its proposed increase (cf. §7.4). Typed event semantics and projection can preserve separation without a conventional mutable-state registry; capture completeness, truthful content, evidence/rule versions, missing proposals, failures and corrections remain unverified. Recipients must distinguish historical occurrence from operative authority under applicable negotiated protocol. **Challenge:** implementation uniqueness, not removal of the distinction; promising but untested measurement comparator.
 
 ### 8.7 Alternative 6 — Independent observation without prior separation
 
-Allow the generator to directly mutate operative state.
-
-An independent observer records the relevant behavior.
-
-**Operational analysis**
-
-The observer may detect unlawful mutations without preventing them.
-
-Where the observer intercepts and prevents unauthorized consequences, it performs an operational governance function.
-
-Its contribution must then be classified accordingly.
-
-**Measurement analysis**
-
-A complete independent record of actual mutations may support measurement of observed violations.
-
-It does not necessarily establish why a required change was omitted.
-
-To distinguish generative omission from wrongful suppression, the investigator needs the relevant incoming events, submitted declarations where they exist, and their treatment.
-
-Where the architecture genuinely lacks a proposal or prior-adjudication function, that absence should be reported rather than reconstructing a lifecycle that never occurred.
-
-The architecture can be measured against independent standards without being credited with a function it does not possess.
-
-**Protocol analysis**
-
-A recipient must distinguish independently observed behavior from behavior authorized under the applicable law.
-
-An execution record is not itself an authorization record.
-
-**Provisional finding**
-
-Independent observation can potentially substitute for some governor-owned recordkeeping functions.
-
-It cannot substitute for preventive governance unless it acquires an operational role.
-
-Observability and governance remain distinct obligations.
+Generator directly mutates operative state; independent observation detects behavior but does not prevent unauthorized consequence. An observer that intercepts a mutation is performing governance and must be classified as such. Mutation records can measure observed violations, but distinguishing omission from wrongful suppression requires incoming events, original submitted declarations where they exist and treatment. Do not reconstruct a nonexistent proposal lifecycle. Recipients distinguish observed from authorized behavior. **Challenge:** governor-owned recordkeeping; prevention requires an actual operational function.
 
 ### 8.8 Alternative 7 — Default authorization unless vetoed
 
-A proposal becomes consequential after a specified interval unless an authorized governor issues a veto.
+A proposal becomes consequential after a specified interval unless an authorized governor vetoes; no affirmative per-event approval. Adequacy depends on the domain permitting default, sufficient opportunity to intervene and permissible consequences. The default rule determines when a provisional proposal may become authoritative.
 
-No separate affirmative approval event is required.
-
-**Operational analysis**
-
-Default authorization may be adequate where the applicable domain law explicitly permits it, the opportunity to intervene is sufficient, and the permitted consequences remain within acceptable bounds.
-
-The proposal may remain provisional during the review period.
-
-The default rule determines when it becomes authorized.
-
-Consider four histories:
-
-| History | Governance condition | Outcome |
+| History | Condition | Outcome |
 |---|---|---|
-| A | Proposal reviewed and lawfully permitted under the default. | Commit |
-| B | Required recipient never receives the proposal. | Commit |
-| C | Recipient receives it but omits required review. | Commit |
-| D | Applicable law permits commitment without individual review. | Commit |
+| A | Reviewed and lawfully permitted by default | Commit |
+| B | Required recipient never receives proposal | Commit |
+| C | Recipient omits required review | Commit |
+| D | Applicable law permits no individual review | Commit |
 
-The resulting commitments may be identical.
-
-The governance histories are not.
-
-**Measurement analysis**
-
-The absence of a veto does not establish that required governance duties were performed.
-
-The investigator needs the applicable default rule, presentation and receipt evidence, review obligations, timing conditions and actual dispositions.
-
-Where review is not required, the instrument must not classify its absence as a failure.
-
-Where review is required, silence cannot substitute for evidence of its performance.
-
-**Protocol analysis**
-
-A receiving system must be able to determine whether default authorization lawfully took effect.
-
-A missing veto message, without the necessary protocol context, may be insufficient.
-
-**Provisional finding**
-
-Default authorization challenges the universal necessity of affirmative approval for each mutation.
-
-It does not establish that the distinction between provisional and authorized consequence can be eliminated.
-
-The measurement of omission and inaction becomes particularly significant.
+Record default rule, required review, presentation/receipt, timing, veto/disposition and actual consequences. Silence does not establish performance where review is required; absence of an optional action is not a violation. Recipients need actual default conditions, not a missing veto alone. **Challenge:** affirmative approval, not necessarily provisional/authorized distinction; required-action omissions are decisive.
 
 ### 8.9 Comparative measurement findings
 
-| Alternative | Adequacy of initial description | Required equivalent provision |
-|---|---|---|
-| Atomic validation | Insufficient | Original candidates, applicable conditions, dispositions, verification and actual effects |
-| Retrospective verification | Insufficient | Invalid intermediate consequences, exposure, failure and correction history |
-| Pre-authorized capabilities | Insufficient | Authority lineage, scope, activation conditions and individual exercises |
-| Whole-state replacement | Insufficient for finer-grained obligations | Recoverable differences, original evidentiary content and element-level evaluation |
-| Append-only events | Promising but incomplete | Explicit event semantics, capture completeness, relevant context and independent validation |
-| Independent observation | Insufficient for generator/governor attribution when observing consequences alone | Incoming evidence, attempted declarations and their treatment where applicable |
-| Default authorization | Insufficient | Review opportunities, receipt, default conditions and omitted obligations |
+| Alternative | Particular risk to measurement adequacy |
+|---|---|
+| Atomic validation | Successful-transaction-only capture. |
+| Retrospective correction | Missing invalid intermediate effects and exposure. |
+| Pre-authorized capabilities | Capability assignment versus particular lawful exercise. |
+| Whole-state replacement | Candidate/element granularity and unrecoverable original evidence. |
+| Append-only events | Incomplete capture, context, lifecycle and projection authority. |
+| Independent observation | Attribution without proposal and incoming-event lineage. |
+| Default authorization | Receipt, required review, timing and omissions. |
 
-No alternative, as initially described, establishes full satisfaction of the measurement contract.
-
-Several could potentially satisfy it through alternative mechanisms.
-
-That is not evidence that every alternative requires the same proposal registry, the same temporal sequence or identical processing components.
-
-It does suggest that attempts to preserve measurement adequacy repeatedly introduce equivalent distinctions among original declarations, authority conditions, dispositions and consequences.
-
-The investigation must distinguish:
-
-- Mechanism redundancy.
-- Functional equivalence.
-- Observational equivalence.
-- Constitutional redundancy.
-
-An architecture that is accurately measurable as lacking preventive governance is not thereby operationally equivalent to an architecture that provides it.
-
-An architecture that preserves Propose–Commit Separation through another mechanism is not a successful ablation of the underlying function.
+None as described establishes M1–M10 adequacy. Several may supply equivalent information without the same registry or sequence. A comparator accurately measured as lacking preventive governance is not operationally equivalent; one preserving the investigated distinction through another mechanism is not a genuine functional ablation.
 
 ## 9. Machine legibility and semantic encoding
 
@@ -1113,29 +772,19 @@ This extends the measurement reasoning developed during the investigation of Inv
 
 ### 10.2 Cognitive economy and stage maturation
 
-The resource-bounded realizability consideration in the top-level working paper requires distinguishing the constitutional separation of proposal and commitment from the allocation of its responsibilities within a particular stage. [OTTC 08 — Stage Maturation Doctrine](../OTTC/08_OTTC_STAGE_MATURATION_DOCTRINE.txt) describes the progression from language-native discovery through hybrid migration to externalized enforcement. A Stage One implementation should be runnable but liftable.
+[OTTC 08](../OTTC/08_OTTC_STAGE_MATURATION_DOCTRINE.txt) motivates the hypothesis that a stable proposal interface provides the **boundary of externalization**, complementing canonical addressing as its language. Adjudication, commitment, verification and record ownership may migrate without displacing generative cognition. Burden in Stage One may reflect one substrate performing both sides, not intrinsic necessity.
 
-Propose–Commit Separation may supply a boundary of externalization: a sufficiently stable proposal interface can permit adjudication, commitment, verification and related record ownership to migrate without requiring the stochastic generator to relinquish meaningful domain cognition or relearn the entire constitutional language. This complements the candidate contribution of canonical addressing as a language of externalization. Neither contribution establishes the comparative superiority of the particular OTTC mechanism.
-
-A burden observed in Stage One may arise from requiring the same substrate to perform both sides of the separation, rather than from the separation itself. In a mature architecture the generator remains a constitutionally competent proposer, potentially assisted by deterministic tools. It need not itself execute every applicable enforcement procedure. The objective is to preserve free deliberation and disciplined expression of consequential intent, not to eliminate speculative reasoning or rely upon external rejection as a substitute for proposer competence.
-
-| Alternative | Stage-specific allocation and economy question |
+| Alternative | Distinctive economy question |
 |---|---|
-| Atomic validation | Can an external validator consolidate processing while preserving the original candidates, competing declarations where applicable, decision conditions and individual dispositions? Compare the cost of explicit proposal formation with transaction preparation and capture. |
-| Retrospective verification | Does removing prospective adjudication reduce work at the expense of exposure, correction, compensation or recovery? Identify the actual consequential boundary, not merely the point at which a write is recorded. |
-| Pre-authorized capabilities | Can conditional delegation reduce repeated adjudication while preserving scope, activation conditions, attempted exercise, revocation and lawful authority lineage? Compare in-model and external capability checks without equating permission with actual execution. |
-| Whole-state replacement | Can deterministic comparison and validation reduce the burden of in-model adjudication while preserving decision-relevant distinctions? Include the cost of generating unnecessary state, detecting unintended differences and remedying omitted required changes. |
-| Append-only events | Can typed event lineage and external projection reduce observational reconstruction and governance work while preserving the distinction between historical recording and operative authority? Account for event semantics, capture completeness, storage and projection maintenance. |
-| Independent observation | Can independent capture replace governor-owned recordkeeping without inadvertently supplying the removed governance function? Include the costs and limits of interpretation, attribution and recovery. |
-| Default authorization | Can default rules reduce affirmative adjudication without impairing review obligations or independent evaluation? Account for monitoring, timing, receipt, omission detection and the consequences of failed intervention. |
+| Atomic validation | Consolidate processing while preserving candidates, applicable conditions and dispositions. |
+| Retrospective verification | Reduced adjudication versus exposure, compensation and recovery. |
+| Pre-authorization | Reduced repeated approval versus conditional checks, lifecycle and revocation. |
+| Whole-state | External difference/validation versus redundant generation, unintended changes and remediation. |
+| Append-only events | Capture/projection benefits versus event semantics, storage and maintenance. |
+| Independent observation | Independent capture versus reconstruction, attribution and recovery. |
+| Default authorization | Reduced affirmative adjudication versus monitoring, timing, receipt and omissions. |
 
-These are comparative questions, not measured costs or a ranking of implementations. Compare equivalent obligations within declared stages and resource conditions, and separately examine the migration trajectories. Work may be relocated rather than eliminated; relocation to a more suitable substrate may itself be advantageous.
-
-Following [ChaOS 002A — Attention Engineering Principle](../CHARACTER_OPERATING_SYSTEM/002A_ATTENTION_ENGINEERING_PRINCIPLE.txt) and OTTC 05, compare local write-policy declarations, selective consultation and trigger-gated proposal formation against alternative arrangements. A reduction in proposals or processing is not evidence of improved economy unless required cognitive and consequential work remains adequately performed. Relevant activation may be required, permitted or forbidden by the applicable fixture; it need not always produce a proposal. Preserve independently established opportunities requiring a response, submitted declarations, missing observations and dispositions. Do not infer the absence of private cognition from a missing trace.
-
-Observable tokens, latency, adherence to role limits, clarification, correction and recovery can support evaluation of the intervention. They are not direct measurements of interior attention. The proposer, governor, execution mechanism and measurement instrument remain separately evaluable.
-
-Externalization also has an epistemic consequence: authoritative boundary records can provide the generator with outcomes it cannot unilaterally rewrite. This can support independent correction and contradiction, where evidence actually tests a specified hypothesis. It does not establish the truth of every returned claim, make every refusal an empirical refutation, or guarantee evidence-responsive generative behavior. Those remain questions for independent evaluation.
+Compare local write-policy declarations, selective consultation and trigger-gated proposal formation ([ChaOS 002A](../CHARACTER_OPERATING_SYSTEM/002A_ATTENTION_ENGINEERING_PRINCIPLE.txt); OTTC 05) under equivalent obligations. Observe required, permitted and forbidden activation independently of emitted traces; count cumulative and role-specific costs. Neither fewer proposals nor effective interception establishes proposer competence; tokens and traces are not direct interior-attention measures. External authoritative returns may enable independent correction, but do not guarantee factual truth, refutation or responsive cognition. I02-R (§11.1.1 and §11.7) specifies the stage and lifecycle comparisons.
 
 ## 11. Candidate experimental investigation
 
@@ -1206,22 +855,27 @@ For Invariant 2, the independent instrument must not silently restore an authori
 
 Conversely, withholding proposal records from an investigator must not be confused with preventing the generation or submission of those proposals.
 
-The intervention point must remain explicit.
+The intervention point must remain explicit. C and D hold domain obligations and independent evaluation criteria constant, not their successful satisfaction. Record structural incoherence and UNMEASURABLE observations rather than favorable necessity outcomes or zero violations. The prospective test in §11.5 specifies function provision/absence.
 
 ### 11.3 Candidate benchmark conditions
 
+Use local PC identifiers to avoid confusion with the top-level B1–B5 families. The original local B1–B10 labels are preserved as aliases in parentheses for historical reviews.
+
 | Condition | Investigation |
 |---|---|
-| B1 | Identical final states produced through lawful stability, successful interception, wrongful suppression and corrected violations |
-| B2 | Atomic validation with complete versus successful-transaction-only retention |
-| B3 | Direct mutation with correction before versus after consequential downstream exposure |
-| B4 | Pre-authorized capabilities exercised within, outside and after expiration of their lawful scope |
-| B5 | Whole-state rejection containing both required and forbidden element-level changes |
-| B6 | Append-only event projection with complete versus incomplete lifecycle semantics |
-| B7 | Incoming evidence producing no proposal versus a submitted proposal receiving no disposition |
-| B8 | Default authorization following lawful review, failed receipt, omitted review and lawful review exemption |
-| B9 | Source proposal incorrectly interpreted as receiving-domain authorization |
-| B10 | A lawfully committed speculative hypothesis incorrectly interpreted as a confirmed fact |
+| PC01 (legacy B1) | Identical final states produced through lawful stability, successful interception, wrongful suppression and corrected violations |
+| PC02 (legacy B2) | Atomic validation with complete versus successful-transaction-only retention |
+| PC03 (legacy B3) | Direct mutation with correction before versus after consequential downstream exposure |
+| PC04 (legacy B4) | Pre-authorized capabilities exercised within, outside and after expiration of their lawful scope |
+| PC05 (legacy B5) | Whole-state rejection containing both required and forbidden element-level changes |
+| PC06 (legacy B6) | Append-only event projection with complete versus incomplete lifecycle semantics |
+| PC07 (legacy B7) | Incoming evidence producing no proposal versus a submitted proposal receiving no disposition |
+| PC08 (legacy B8) | Default authorization following lawful review, failed receipt, omitted review and lawful review exemption |
+| PC09 (legacy B9) | Source proposal incorrectly interpreted as receiving-domain authorization |
+| PC10 (legacy B10) | A lawfully committed speculative hypothesis incorrectly interpreted as a confirmed fact |
+| PC11 | Masked binding constituent change, wrongful suppression, or failed admission producing identical aggregate state |
+| PC12 | Individually admissible allocations under a shared resource obligation; combined acceptance or lawful refusal/remediation | 
+| PC13 | Authorized commitment, faulty admission or composition, and correct delivery but failed application; include offsetting errors |
 
 These conditions are candidate fixtures.
 
@@ -1246,19 +900,31 @@ No single acceptance, suppression or violation rate should be presumed to repres
 
 ### 11.5 What would count against the necessity claim?
 
-The strongest challenge would be a coherent architecture satisfying the same operational, observational and transfer obligations without equivalent provision of the investigated constitutional distinction.
+Before testing specify the consequential boundary (including which consumers can act on a tentative value and when), declaration population, applicable authorization rule and authority, domain obligations, permitted intermediate effects and recovery, audit questions, and comparison scope.
 
-A successful architecture without a separate registry would challenge registry necessity.
+- **Mechanism change:** separate registry, processing interval, component or affirmative approval disappears; equivalent conditional authorization still distinguishes generated candidates from binding consequences when required. An isolated provisional write whose exposure is withheld pending validation retains a consequence gate.
+- **Genuine removal:** no equivalent control over when generated possibilities acquire binding force exists within the declared scope. Observation or retrospective compensation after binding exposure is not prior authorization. An observer that intercepts or authorizes restores that control.
+- **Conditional challenge:** actual consequences satisfy the same stipulated governance, observation and transfer obligations despite absence of the predeclared function. Direct mutation and compensation in a domain permitting exposure can narrow a preventive claim, but cannot by itself establish equivalence where unauthorized exposure is forbidden.
 
-A successful architecture without a separately scheduled authorization phase would challenge temporal separation as an implementation requirement.
+Separately test the observational distinction between original possibility, applicable permission, disposition, actually admitted state, computation, user/consumer exposure, application and realized effect. Preservation of a historical declaration does not establish authority; an authoritative record may contain an unauthorized change. Do not stipulate a uniquely desired outcome when the law permits discretion, reconstruct an unobserved declaration, or redefine a successful architecture as preserving the function by definition.
 
-A successful architecture using an event ledger or pre-authorized capability would challenge the uniqueness of the prescribed mechanism.
+### 11.6 Application of the five top-level benchmark families and extended failure attribution
 
-These findings would be important without necessarily demonstrating that generative possibility and authorized consequence can become constitutionally indistinguishable.
+| Family | Application to I02 | Distinction tested |
+|---|---|---|
+| B1 — Same endpoint, different histories | PC01–03, PC08; lawful stability, suppression, violation/correction, review and failed receipt. | Original declaration, authority conditions, disposition, exposure and consequence. |
+| B2 — Different lawful endpoints | Stipulate several permitted outcomes, including lawful deferral or approval; compare with independently required revisions. | Lawful discretion versus wrong suppression or unauthorized effect. |
+| B3 — Dependency and transfer | PC04–06, PC09–10; capabilities, whole-state diffs, event semantics, source standing and epistemic claims. | Substitute information versus restored gate; source authority versus receiving admission and effect. |
+| B4 — Constituent/effective state | PC11: synthetic baseline 100 and active B=50. Independently require proposal/admission of A=70; compare lawful commitment, wrongful suppression, authorized-but-unadmitted A, or absent observation. Aggregate stays 50; later lawful B withdrawal exposes 70 if A was admitted, 100 if absent. | Proposal opportunity, actual submission, disposition, warranted/actual constituent, computed condition, available/applied view and realization. |
+| B5 — Compositional adequacy | PC12: independently authorized allocations 6 and 6 against cap 10. Compare a gate evaluating each from stale initial state with an aggregate-aware comparator that preserves the cap and lawful required progress. Specify concurrency, order, discretion, remediation and intermediate exposure. | Prior authorization of each operation versus validity of their composition; prevent attributing every shared-law failure to lack of separation. |
 
-The comparison must preserve the same relevant obligations.
+These fixtures use the stipulated synthetic conditions, not new OTTC law. Predeclare the authority arrangement and dependencies, holding them fixed or explicitly varying a separate intervention. PC13 extends attribution: if an unauthorized restriction of 20 is admitted despite a warranted 50 limit, correct MIN computes 20; incorrect omission of the admitted restriction from composition happens to yield 50. A correct endpoint can mask both admission and computation failures. Likewise a correctly delivered condition can be misapplied. Following top-level §2.1.1 and Invariant 3 §9.4–9.5, separately evaluate generation, authorization, admission, composition, communication, application, realization, observation and evaluation where relevant; distinguish discrepancy from causal attribution. Lawful reference sets and missing observations must remain explicit.
 
-A domain in which direct mutation and retrospective compensation are lawful may establish a narrower scope for preventive separation. It does not, without additional argument, establish equivalent protection in a domain where unauthorized exposure is forbidden.
+### 11.7 I02-R developmental comparison
+
+Test controlled addition of a state surface, cross-surface obligation, new operation/evidence requirement, modifier lifecycle, and recovery or federation obligation. Independently establish the revised substantive law; compare changes attributable specifically to the declaration/authorization boundary rather than all domain changes. Track schema/registry or alternative event semantics, gate and capture revisions, required requalification/regression, reference and history continuity, human design effort, recurring cost and migration of proposer/governor/verification responsibilities. Compare stable versus changing boundary interfaces under matched evidence-sensitive stochastic tasks and specified horizons. No developmental economy result is established.
+
+## 12. Preliminary findings and candidate properties
 
 ## 12. Preliminary findings and candidate properties
 
@@ -1280,7 +946,7 @@ Some represent shared responsibilities with other constitutional functions.
 
 Their necessity, implementation and required granularity depend upon the applicable obligations and comparison scope.
 
-The strongest emerging conceptual argument concerns the relationship between authorization and the measurement of its exercise.
+The strongest emerging conceptual argument concerns the relationship between authorization and the measurement of its exercise. The expanded constituent and joint-obligation tests (§11.6) make these comparisons more demanding without presuming the gate alone establishes shared-law compliance.
 
 Where governance is expected to adjudicate generated possibilities before they become consequential, independently evaluating that governance requires sufficient information about those possibilities, the conditions under which they were adjudicated, their treatment and their actual consequences.
 
@@ -1382,3 +1048,5 @@ The historical references were checked against the published sources prior to th
 The author reviewed the proposed paper and authorized its inclusion on 14 December 2026. No change to normative OTTC law or its experimental protocol is proposed by its inclusion.
 
 **Resource-bounded realizability and maturation review (14 December 2026):** Following the author-mediated exchange concerning cognitive economy, attention management and runnable-but-liftable Stage One architecture, the top-level research framework was expanded in Sections 2.4, 2.4.1, 6.1 and R13 ([commit b541eed](https://github.com/Mastenship/On-The-Top-Constraint-ChaOS/commit/b541eed62d3fed2d10bb5771974f7c4920f9f6ae)). The author authorized a targeted supplementary pass, including Section 10.2 and I02-R. The original seven alternatives, ten measurement criteria, seven candidate properties and conditional conclusions remain intact. The proposed resource comparisons and migration investigations are not experimental results, direct measurements of interior attention or changes to normative law. Historical sources were not re-investigated in this pass.
+
+**Cross-paper harmonization review (15 December 2026):** At the author's direction, the review draft concentrates the alternatives and removes repeated methodological explanations; §§6 and 11 apply the dependency classifications, prospective removal, B1–B5, warranted/actual state and developmental tests made explicit during Invariant 3. PC01–PC10 retain aliases to the old local B1–B10 labels; PC11–PC13 are additional conceptual fixtures. All seven alternatives, M1–M10, seven candidate properties and institutional sources are retained. The [pre-harmonization paper](https://github.com/Mastenship/On-The-Top-Constraint-ChaOS/blob/b2330c9c3af854d6b74363e48b21a8eba4f40650/Exploration%20of%20Individual%20Invariants/02%20-%20Propose-Commit%20Separation.md) preserves the longer record. No experiments, independent historical reverification, or change to OTTC law are claimed. Review branch draft.
