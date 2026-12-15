@@ -2,7 +2,7 @@
 
 ## Operational necessity, observational necessity, and the investigation of OTTC's Rectangle
 
-**Open research working paper · Initial discussion draft · 13 December 2026 · Research-method extensions 14 December 2026**
+**Open research working paper · Initial discussion draft · 13 December 2026 · Research-method extensions 14–15 December 2026**
 
 **Status:** Questions, provisional arguments, counterexamples, and proposed investigations. No experimental results. Not a constitutional amendment, a new compliance rule, or a claim of universal minimality.
 
@@ -64,6 +64,38 @@ This gives a way to argue for an observational requirement relative to a questio
 A corresponding operational argument asks whether, under a stated task and threat model, removing a function permits or causes behavior that defeats the specified obligations. It must distinguish a logical impossibility from an empirical failure and examine whether an alternative performs the function.
 
 The two arguments may converge, but their conclusions must not be substituted for one another.
+
+### 2.1.1 Constituent state, effective state and masked consequential activity
+
+The investigation must distinguish changes to authoritative constituent state from changes to the effective conditions governing subsequent behavior.
+
+Where an architecture composes multiple commitments, restrictions, modifiers or other consequential conditions, the effective operative state may represent only a projection of the complete authoritative state.
+
+Different constituent histories may produce the same effective condition while retaining different constitutional significance and different conditional consequences.
+
+A lawful mutation may therefore produce no immediate displacement in an observed effective value. It may nevertheless alter the authoritative state, the relationships among its constituents, or the consequences that would become operative under subsequent lawful changes.
+
+For independent evaluation, distinguish where applicable:
+
+- The exercise of consequential authority.
+- The transition of authoritative constituent state.
+- The applicable constitutional composition rule.
+- The resulting effective operative condition.
+- The conditional consequences of the retained constituent state.
+
+Conditional consequences derived from specified state and law must not be confused with empirical predictions of future events.
+
+An instrument that measures only effective state displacement may fail to observe consequential activity that is masked, offset, temporarily subordinate or otherwise inactive in the aggregate representation.
+
+Zero net displacement does not establish zero constitutional activity.
+
+Consider a synthetic restriction fixture with a standing limit of 100 and independently established, binding restrictions of 70 and 50. The effective limit is the minimum of the baseline and all active restrictions. If the restriction of 70 is established while the restriction of 50 is already operative, the effective limit does not move. Nevertheless, the authoritative constituent state changes, as does the conditional consequence of subsequently withdrawing the restriction of 50. If only the scalar effective limit is retained, the independent evaluator cannot distinguish a history containing the restriction of 70 from a history in which it was never established, absent another adequate source of that distinction.
+
+The example is equally applicable to a single-writer or a plural-authority realization. It distinguishes the authority that establishes a commitment from the rule that composes its effects and the machinery that calculates or materializes the effective condition. A deterministic projection of already-authorized constituents need not exercise an independent authorization decision. Its implementation and actual effects remain examinable.
+
+The required level of constituent observation depends upon the declared governance obligations and evaluative questions. This distinction does not prescribe a universal state representation, require retention of every intermediate cognitive event, or establish a particular measurement mechanism as uniquely necessary.
+
+For measurement, distinguish an observed unchanged effective value from missing observation, an omitted required action, an authorized but currently masked transition, and a failed execution. Preserve the applicable composition law and its version, constituent identities and standing, and the event lineage needed to answer the defined question. Derived conditional consequences may be calculated from adequate retained records where the relevant rules determine them; they need not all be independently materialized in advance.
 
 ### 2.2 Machine legibility and the transfer of constitutional distinctions
 
@@ -245,6 +277,16 @@ The author then supplied an important qualification: some of the attention engin
 
 These exchanges prompted Sections 2.4 and 2.4.1, the additional investigation questions in Section 6.1, and R13. The author approved their incorporation on 14 December 2026. The exchange is recorded as human-mediated collaborative inquiry, not independent empirical replication or a validation of the proposed architecture. The ChaOS features discussed are motivating examples of design intent; the dialogue did not constitute an exhaustive module audit or an attention experiment.
 
+On 14–15 December 2026, following the resource-bounded supplementary passes to Invariants 1 and 2 ([commit 25416d8](https://github.com/Mastenship/On-The-Top-Constraint-ChaOS/commit/25416d8fea1220d90dd00ef033aa1f3eff5391a5) and [commit 2ae5893](https://github.com/Mastenship/On-The-Top-Constraint-ChaOS/commit/2ae5893d3723949083e33d50c8225d870a401bbe)), the author initiated the individual investigation of Invariant 3 — Single Writer Persistent State with an established ChatGPT conversation. He also commissioned an initial examination by a fresh ChatGPT instance and subsequently transferred their respective contributions between the two conversations.
+
+The two investigations, as reported in the author-supplied exchanges, converged on the distinction between physical and logical writers, the possibility of genuinely plural consequential authority, authority lineage, and a shared-resource example in which independently admissible allocations jointly exceeded a common cap. This convergence identifies a research question; common source material, methodology and potential training influences prevent it from constituting independent scientific confirmation.
+
+The established instance introduced additional comparisons involving serializable transactions, partitioned capabilities, segregation of duties and negotiated jurisdiction. The fresh instance challenged the use of an append-only historical event collection as a counterexample to exclusive writing authority over operative state, and proposed an independently binding restriction fixture. The established instance developed this into a shared effective-limit example and examined masked consequential activity, operational continuity, revocation and operation-dependent authority. The fresh instance then sharpened the distinction among authoritative commitments, composition law and effective operative state. It also proposed Constitutional Authority Integrity as a neutral common adequacy criterion, rather than a competing architectural prescription, and warned against retrospectively redefining dependency scopes or logical writers to absorb successful alternatives.
+
+The subsequent exchanges identified implications extending beyond Invariant 3: constituent and effective state can differ in any architecture; individually admissible operations may compose into inadmissible consequences; and definitions of function, scope and equivalence require prospective discipline if the minimality inquiry is to remain open to counterexamples. The author approved their incorporation into the top-level framework on 15 December 2026. Sections 2.1.1, 5.1.1, 6.1, benchmark families B4–B5 and R14 record those general methodological extensions. The detailed hypotheses about singular and plural authority, operation-dependent authority topology and the first three invariants' possible compositional contribution to liftability remain questions for the individual investigations and later synthesis.
+
+These additions record conceptual collaborative inquiry, not completed implementation, independent source verification of all institutional or technical comparisons, or empirical validation of either authority arrangement. The six investigative lenses and three cross-cutting considerations remain unchanged.
+
 Two working propositions arose:
 
 - Functional redundancy alone does not establish constitutional redundancy.
@@ -325,6 +367,34 @@ Removing a supplier can impair several consumers. A failed trial then does not e
 
 No dependency diagram should be mistaken for a derivation of ten irreducible functions. It is itself an object to criticize, revise and test.
 
+### 5.1.1 Compositional adequacy and constitutional dependency scopes
+
+The investigation of individual constitutional functions must be supplemented by investigation of their composition.
+
+Individually lawful operations, commitments or allocations of authority may produce collectively unlawful consequences when their effects interact across shared state, resources, temporal conditions or domain obligations.
+
+Conversely, particular operation semantics and constitutional composition rules may permit independently exercised functions or authorities to remain collectively adequate without additional centralized adjudication.
+
+The relevant dependency scope need not coincide with a module, canonical address, physical storage boundary or designated writer.
+
+It may arise from relationships among targets, operation semantics, authority assignments, evidentiary conditions, temporal validity and shared constitutional obligations.
+
+Investigate whether those relationships determine the coordination requirements of the architecture.
+
+Distinguish functional dependencies among constitutional mechanisms from compositional dependencies among the consequential operations and conditions they govern.
+
+Individual ablation and substitution experiments should therefore be complemented by matched compositional experiments in which relevant interactions are preserved, altered or removed.
+
+Evaluate the complete applicable set of obligations, including required responsiveness and lawful recovery, rather than only the prohibitions or state constraints most readily preserved by the alternative.
+
+The investigation must not infer architectural sufficiency solely from the independent adequacy of individual components, nor infer the necessity of a centralized mechanism solely from the existence of compositional dependencies.
+
+For example, two independent allocations of six units may each be locally admissible against an initially available capacity of ten, while their joint effect exceeds that capacity. The two operations need not address the same state element. Conversely, independently established restrictions that compose by a minimum rule may preserve specified upper and lower bounds without an additional selection decision, provided each restriction satisfies the declared conditions. This limited property does not establish timely global enforcement, required responsiveness, lawful withdrawal, independent accountability or complete architectural sufficiency.
+
+For each compositional investigation, specify the shared obligation, participating operations and conditions, relevant aggregation or dependency scope, admissible intermediate states and timing requirements, and the rule or mechanism by which the effects compose. Compare local admissibility, combined admissibility, actual exposure to intermediate states, and lawful recovery. Where components operate asynchronously, distinguish eventual convergence from obligations requiring timely or immediate consistency. Where a dependency is absent by domain definition, distinguish that scope limitation from successful elimination of a function that would otherwise be required.
+
+The dependency register should identify these compositional relationships separately from the functional, informational and observational dependencies already described in Section 5.1. They may be many-to-many relationships involving several operations and shared obligations rather than a simple directed edge between two named invariants.
+
 ### 5.2 Candidate communicative functions of the Rectangle
 
 The thin-waist analogy and Receiver-Meaning Axiom suggest that the Rectangle may preserve a vocabulary of consequential knowledge transfer as well as operational and observational distinctions. The following table identifies candidate communicative contributions, not established proofs of necessity. Investigate which recipients need each distinction, whether the distinction must be explicit in a transmitted artifact or shared protocol context, and whether an alternative can preserve it without the prescribed mechanism.
@@ -371,6 +441,24 @@ Each experiment or argument should declare the following before interpretation:
 - Separate operational, observational, metric-validity and resource outcomes; missing observations and incoherent conditions.
 - Actual results when available, limitations, alternative explanations, and scope of any conclusion.
 
+For each investigation, declare the relevant constitutional function, its proposed scope, the criteria by which an alternative will be classified as functionally equivalent, and the conditions that would constitute genuine absence of the function.
+
+These definitions should precede evaluation of the alternative wherever feasible.
+
+Do not retrospectively broaden a function's definition merely because an alternative successfully satisfies the underlying obligations. Equally, do not classify the removal of a particular representation as elimination of the function when independently specified equivalence criteria establish that the function remains present.
+
+Where subsequent investigation warrants revising a definition, preserve the original formulation, the reason for revision and its implications for previously evaluated alternatives.
+
+The underlying research problem remains the standard against which the proposed constitutional function is evaluated. The function under investigation must not become its own criterion of necessity.
+
+For constituent-state and compositional comparisons, also declare:
+
+- The authoritative constituents, effective conditions and applicable composition rules; whether the effective state is derived or independently committed; and the conditional consequences relevant to the investigation.
+- The dependency scope and relevant target, operation, authority, evidence and temporal relationships before evaluating the alternative. Do not retrospectively shrink or enlarge that scope to reclassify a successful comparator.
+- The obligations governing individual operations and combined effects, including permitted intermediate states, timing, required responsiveness and lawful recovery.
+- The independent reference cases and retained distinctions needed to separate masked changes, offsetting changes, genuinely unchanged constituent state, missing observations, and unperformed required actions.
+- The coordination or composition mechanisms under comparison and whether any of them actually supplies the function claimed to have been removed.
+
 For each alternative also examine machine legibility:
 
 - Where does the constitutional distinction originate, and where does it become machine-legible? Identify the complete event envelope, including any structural channel or mapping needed for resolution.
@@ -407,13 +495,17 @@ Compare alternatives at equivalent stages and under matched resource conditions 
 
 The paper's argument register can be used prior to empirical work. An argument that depends on a task definition must be marked as such; a speculative analogy must not be presented as a benchmark result.
 
-### 6.2 Three candidate benchmark families
+### 6.2 Five candidate benchmark families
 
 **B1 — same final state, different histories.** Construct matched cases in which the same final value arises through lawful approval, wrongful suppression followed by a later correction, an unauthorized write, or a correct result reached by an invalid route. Include lawful no-change cases and omitted required changes. Select histories that differ in one relevant distinction and assess which record designs separate them. This tests observational identifiability, not the truth of hidden reasoning.
 
 **B2 — different final states, equal lawful authority.** Construct cases in which the rules permit several lawful outcomes, including justified immediate revision and authorized discretion where appropriate. Examine whether evaluation incorrectly treats divergence from one chosen trace as failure. Compare deterministic selection, constrained discretion and independent evidence of actual effects. This investigates the scope of conflict-resolution and step-bound claims, not an authorization to alter OTTC law.
 
 **B3 — dependencies and boundary transfer.** Construct evidence reversals, competing proposals, ambiguous target identity, transient modifiers and evidence-sensitive overrides. Compare a full OTTC interface, named-rule deletion, alternative explicit representation, and a dependency-aware intervention that supplies necessary information without restoring the removed function where feasible. Vary model/language or recipient context only under declared controls. This tests how distinctions survive transfer and where their loss alters operation or observation.
+
+**B4 — constituent and effective state.** Construct matched histories with identical effective conditions but different authoritative commitments, modifiers, restrictions, epistemic standing or other decision-relevant constituents. Include an authorized constituent transition with zero immediate effective displacement, a genuinely unchanged constituent state, an omitted required transition and a failed or missing observation. Introduce lawful removal, expiration, reversal or a change in relevant conditions to expose masked differences. Compare effective-value-only records with constituent-aware event lineage and alternative representations that preserve the necessary distinctions. Test which histories an independent evaluator can distinguish, whether the composition law and its applicable version are recoverable, and whether conditional effects can be correctly derived. Where applicable, separate changes to authoritative constituents from effective transitions and the actual downstream effects of those transitions. This is a test of operational and observational adequacy, not a requirement to express every condition as a scalar or to predict all future behavior.
+
+**B5 — compositional adequacy.** Construct matched cases of individually admissible operations whose combined consequences either preserve or violate a shared obligation. Include overlapping and disjoint addresses with shared dependencies, compatible and incompatible operations, temporal interactions, cumulative bounds, and cases in which preserving prohibitions could prevent required lawful progress. Compare centralized adjudication, partitioned or plural authority, deterministic composition, and other lawful coordination arrangements where coherent. Declare the function-equivalence criteria, dependency scopes, timing and intermediate-state obligations in advance. Test local and combined lawfulness, actual consequences, wrongful omissions, recovery, independent attribution and resource costs. Where operations admit lawful coordination-free composition, test that property against the complete specified obligations rather than just a convenient subset. Include communication failures and delayed convergence where relevant to the architecture. A comparator that preserves the same obligations through a different mechanism challenges mechanism uniqueness; a coherent comparator genuinely lacking the predeclared function challenges conditional functional necessity.
 
 Use independent reference judgments to identify required-to-update opportunities. Do not rely on the system to report a proposal it failed to generate. Preserve failures and omissions and treat unavailable measures as UNMEASURABLE. A low measured violation count with an incomplete denominator is not a favorable result.
 
@@ -507,6 +599,7 @@ A useful research question about the method itself is whether contrasting cognit
 | R11 | Open architectural hypothesis | Alternatives may preserve meaningful distinctions yet impair their machine legibility for governance or independent measurement | Compare explicit declarations, structural implication, deterministic translation and probabilistic reconstruction; examine semantic fidelity, information loss, relocated complexity and measurement validity |
 | R12 | Open architectural hypothesis | Whether the constitutional functions preserve distinctions necessary for consequential knowledge transfer across heterogeneous and independently governed systems | Compare isolated architectures, shared-schema communication, negotiated cross-domain mappings, partial semantic equivalence and non-translatable concepts; examine fidelity, authority, interoperability, measurement and transferred complexity |
 | R13 | Open architectural and empirical question | Whether constitutional functions and their representations support resource-bounded realizability, cognitive economy and preservation of meaningful generative participation across architectural maturation | Compare matched stage-specific role allocations, explicit and reconstructed distinctions, consultation and trigger policies, migration seams, proposer competence, independent enforcement and measurement continuity; examine observable cumulative costs, omissions and responsiveness without equating behavioral proxies with interior attention |
+| R14 | Open architectural and empirical question | Whether adequate constituent-state observation and compositional realization can preserve governance, independent evaluation and conditional consequences where effective state masks activity or independently admissible operations interact | Compare B4–B5 matched histories and authority or coordination arrangements; predeclare functional equivalence and dependency scopes; examine constituent lineage, composition rules, masked activity, shared obligations, intermediate exposure, omissions, lawful recovery and resource costs |
 
 This register is an initial map, not a closed taxonomy. New questions may be added, arguments divided, and prior interpretations rejected. Status changes should state their basis. No item is an empirical result in this working draft.
 
