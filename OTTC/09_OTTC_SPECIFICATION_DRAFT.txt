@@ -43,7 +43,7 @@ O = ontology
 - Canonical address space, schemas, registries, enums, ordinals, and invariant-bearing structures.
 
 V = lawful operation vocabulary
-- Bounded set of allowed mutation operations at the governance boundary.
+- Finite, explicitly declared set of domain-authorized mutation operations at the governance boundary.
 
 G = governance mechanism
 - Propose→commit structure, role partition, conflict handling, verification, and write authority.
@@ -210,13 +210,17 @@ STATE_INTENT:
 
 === SECTION: OPERATION_VOCABULARY ===
 
-The lawful operation set V is bounded:
+The lawful operation vocabulary V is a finite, explicitly declared set of domain-authorized operations. The constitutional requirement is domain-independent; the vocabulary and operation semantics are defined by each square according to its ontology, transition law, and applicable OTTC requirements.
 
-V = {SET, TRANSITION, ADD_MODIFIER, REMOVE_MODIFIER, CAP, VETO}
+V = {op_1, ..., op_n} for the applicable governing square.
 
-No other mutation class is lawful at the governance boundary unless explicitly declared by an OTTC-compliant square.
+The ChaOS reference realization is:
 
-OPERATION_INTENT:
+V_ChaOS = {SET, TRANSITION, ADD_MODIFIER, REMOVE_MODIFIER, CAP, VETO}
+
+These six operations are a reference example, not a required or exhaustive enumeration for every OTTC-compliant square. Operations may differ among squares; only operations in the applicable square's declared vocabulary are lawful at intake, and their exercise remains subject to all applicable legality checks. A change to that vocabulary must be lawfully declared before use, not improvised at the mutation boundary.
+
+OPERATION_INTENT (ChaOS reference realization):
 SET: Directly assign a field where direct assignment is legal.
 TRANSITION: Move between enumerated/ordinal states subject to transition law.
 ADD_MODIFIER: Introduce a transient overlay.
@@ -237,7 +241,7 @@ Where:
 - source = originating COT, subsystem, or role
 - target = canonical address or governed target set
 - op = lawful operation from V
-- payload = proposed value / transition / modifier spec / cap / veto content
+- payload = operation-specific proposed content required by the declared semantics (e.g., value, transition, modifier specification, cap, or veto content)
 - justification = explicit rationale
 - strength = optional confidence, urgency, or weight field
 - epistemic_tag = required closed-enum epistemic status of the claim (first-class field)
@@ -245,7 +249,7 @@ Where:
 - metadata = timestamps, cycle IDs, override proofs, etc.
 
 TOOL_INTENT_NOTE:
-TOOL_REQUEST is an EPISTEMIC_TAG declaring that the model is requesting an external interaction, not reporting an executed action or asserting a fact. Tool identity, arguments, purpose, and authorization/execution status belong to a separately governed actuation interface; TOOL_REQUEST does not become a seventh member of the state-mutation operation vocabulary V. A tool return is externally sourced evidence with provenance and an admissibility decision, not automatically COMMITTED_FACT.
+TOOL_REQUEST is an EPISTEMIC_TAG declaring that the model is requesting an external interaction, not reporting an executed action or asserting a fact. Tool identity, arguments, purpose, and authorization/execution status belong to a separately governed actuation interface; TOOL_REQUEST is not itself a state-mutation operation in V. A tool return is externally sourced evidence with provenance and an admissibility decision, not automatically COMMITTED_FACT.
 
 All proposals reside in the volatile process surface P, not directly in durable state.
 

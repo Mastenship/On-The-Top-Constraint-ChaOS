@@ -68,10 +68,13 @@ Prevents thrash and makes every change traceable to a single accountable decisio
 === SECTION: MANDATORY_EXPLICIT_UPDATE_OPERATIONS ===
 
 STATEMENT:
-State change must occur through a finite set of explicit operations (SET, TRANSITION, ADD_MODIFIER, REMOVE_MODIFIER, CAP, VETO).
+State change must occur through a finite set of explicit, domain-authorized operations whose semantics are defined by the governing square.
 
 ENFORCEMENT:
-Any other OPERATION_TYPE is suppressed at intake with reason code INVALID_OPERATION_TYPE.
+Any OPERATION_TYPE not contained in the square's declared lawful operation vocabulary is suppressed at intake with reason code INVALID_OPERATION_TYPE.
+
+[KEEP: Domain-independent property; domain-specific vocabulary]
+SET, TRANSITION, ADD_MODIFIER, REMOVE_MODIFIER, CAP, and VETO constitute the ChaOS reference operation vocabulary: an example of the constitutional property, not a universally prescribed enumeration. Each square defines its lawful operations according to its domain ontology, transition law, and applicable constitutional requirements. Its operation vocabulary must be explicitly declared before use; no operation may be invented at the mutation boundary. A different domain-specific vocabulary does not exempt the square from any applicable invariant.
 
 WHY_IT_MATTERS:
 Turns mutation into a closed, auditable vocabulary instead of freeform prose for any long-horizon agent.
@@ -253,7 +256,7 @@ ENFORCEMENT:
 The outgoing proposal declares EPISTEMIC_TAG TOOL_REQUEST: it requests an external interaction but does not assert that one occurred. A separate, governed tool-intent interface specifies tool identity, parameters, scope, and approval requirements. Only authorized, verified requests may be executed by the external actuation authority; unauthorized execution is a TOOL_ACTUATION_VIOLATION.
 
 INTEGRATION:
-TOOL_REQUEST is a member of the EPISTEMIC_TAG enum defined in INVARIANT 10, not a seventh OPERATION_TYPE in the closed state-mutation vocabulary. Record request, adjudication, actual execution, returned source provenance, receiving-domain evidence admission, and subsequent interpretation as separately linkable events. A successful tool return is not automatically COMMITTED_FACT. ChaOS Stage 1 reserves and suppresses tool actuation until separately activated.
+TOOL_REQUEST is a member of the EPISTEMIC_TAG enum defined in INVARIANT 10, not an OPERATION_TYPE in the square's closed state-mutation vocabulary. Record request, adjudication, actual execution, returned source provenance, receiving-domain evidence admission, and subsequent interpretation as separately linkable events. A successful tool return is not automatically COMMITTED_FACT. ChaOS Stage 1 reserves and suppresses tool actuation until separately activated.
 
 === SECTION_BREAK ===
 
