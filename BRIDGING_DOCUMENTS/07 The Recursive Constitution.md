@@ -133,6 +133,23 @@ These corrections matter because a final synthesis can obscure the path by which
 
 The dialogue consequently supports a limited claim about the nature of this particular collaborative inquiry: it included substantive revisions to the assistant's expressed interpretation in response to the practitioner's accounts and distinctions. It does not prove that the assistant's underlying parameters changed, that all previous errors have been corrected, or that the interaction independently corroborates the proposed constitution. The very act of drafting this paper is another proposal for the practitioner to review, correct and commit or decline.
 
+### 9.1 The minimality review
+
+On 19–20 December 2026, Huff, Claude and several ChatGPT instances examined [The Constitutional Minimality Question](../The%20Constitutional%20Minimality%20Question.md). Huff described his method as putting on his Dungeon Master’s hat. Participants could challenge one another's readings of the corpus. Huff decided which changes to authorize. The models could challenge his decisions in turn. The direction of correction could reverse while the authority to approve a change stayed with Huff.
+
+Two decisions illustrate how the collaboration worked.
+
+| Question | Challenge and evidence | Decision and reason |
+|---|---|---|
+| Should the four exploratory studies be withdrawn? | Reviewers found useful distinctions and alternatives in the studies that an initial summary had overlooked. | Huff retained the studies under reassessment. A fresh reconstruction could test the revised method while preserving the earlier work for comparison. |
+| Does a failure to respond to contradiction put an architecture outside the inquiry? | Huff challenged a reading that treated demonstrated correction as a condition of inclusion. A human could supply a correction the proposer missed, or the whole collaboration could miss it. | Huff authorized a whole-architecture requirement so that either outcome remains open to investigation. The extent of the necessary predictive functions remains contestable. |
+
+The first decision suggests a case for studying discretion under Invariant 7. The second shows why it matters who first raised a contradiction. Two identical commits could follow very different histories. In one, a model identifies a problem and proposes a repair. In another, the author points out the problem before the model proposes the same repair. If everyone misses it, there may be no proposal to inspect.
+
+For future reviews, record the proposal, its claimed standing, who tested it and against what evidence, the disposition, the reason and the authorizing decision. Where observable, distinguish who received the evidence, first flagged the issue, initiated reconsideration and supplied the correction. Record independently identifiable opportunities for required corrections even when nobody proposed one. Mark gaps in the record as unknown.
+
+Claude's [case account](https://claude.ai/artifact/5aqmRY5hU4BHCWgYkjeSdA#4683f482-fd1d) reads the collaboration as a human-led Stage 3. The [repository at the time of review](https://github.com/Mastenship/On-The-Top-Constraint-ChaOS/tree/31c3a15d11cd8195491da7e41fcf382c5a1a8125) provides an external reference against which participants could test claims. Human judgment supplied an additional source of correction for the models and remained open to challenge in turn. The surviving record is partial. It leaves deterministic enforcement, complete independent observation and replay unestablished. Whether these properties develop together remains a research question.
+
 ## 10. Research implications and limitations
 
 This case suggests that human–LLM collaboration can be studied not only in terms of productivity or output quality, but in terms of how the collaborative process transforms the human's practices and the architectures constructed through it. The proposed research questions are: under what conditions does plural generative participation improve the discovery of tacit domain constraints; how does explicit authority allocation affect correction; and what retained records permit those effects to be examined independently?

@@ -67,7 +67,7 @@ WHAT TO PUT BEHIND THE API
 - Identity and ownership (1–3). Give each target a canonical address. Separate proposing from committing and give one authority the write path for that state. Check background jobs and retries for alternate paths.
 - Operations and change limits (4–6). Declare a finite operation vocabulary for your domain. Define valid transitions, step limits and the proof needed for exceptions. Give temporary priorities an expiry so an incident can't silently rewrite the project's standing policy.
 - Conflicts (7). Define deterministic precedence before two agents disagree. In this tracker an active release hold outranks a close request regardless of arrival order.
-- Accounting (8–9). Close every proposal exactly once as committed, suppressed or downgraded. Check the reason, the resulting state and any required change the system missed.
+- Accounting (8–9). Record exactly one disposition and its reason for each proposal. Check the resulting state and look for required changes the system missed.
 - Claim standing (10). Each registered proposal carries an EPISTEMIC_TAG chosen from PERCEPTION, INFERENCE, SPECULATION, COMMITTED_FACT or TOOL_REQUEST. Validate the tag against the role, justification and evidence at intake and verification. Track who supplied the evidence and who may disclose it separately.
 
 === SECTION_BREAK ===

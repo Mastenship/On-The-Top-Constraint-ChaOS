@@ -313,6 +313,8 @@ with an attached rationale.
 
 No proposal may silently disappear from the cycle record.
 
+A square must declare which of these dispositions its governance law uses and preserve their consequential meanings. If linked records represent deferral, the original proposal still receives exactly one disposition. The outstanding condition and its subsequent resolution must remain independently traceable wherever the square’s law or measurement obligations require it.
+
 === SECTION_BREAK ===
 
 === SECTION: VERIFICATION ===

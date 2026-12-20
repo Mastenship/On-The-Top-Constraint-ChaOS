@@ -158,7 +158,7 @@ These are OTTC's **ten prescribed kernel invariants**. The first nine specify th
 5. **Hard State vs. Soft Modifiers** — Durable baseline state is distinguished from transient overlays. Short-lived context does not rewrite identity.
 6. **Step Limits and Override Triggers** — Hard-state changes are bounded per cycle. Breaking bounds requires explicit, named override triggers with proof.
 7. **Deterministic Conflict Resolution** — When proposals conflict, resolution follows deterministic policy (precedence + tie-breakers).
-8. **Audit Closure** — Every proposal accounted for exactly once (committed/suppressed/downgraded) with a reason. No silent drops.
+8. **Audit Closure** — Every proposal receives exactly one accountable disposition, with a reason.
 9. **Post-Commit Verification** — After commit, a verification pass checks invariants and integrity. It certifies or flags — it never invents new changes.
 10. **Epistemic-Status Typing** — Every proposal submitted to the registry declares a canonical `EPISTEMIC_TAG`: `PERCEPTION`, `INFERENCE`, `SPECULATION`, `COMMITTED_FACT`, or `TOOL_REQUEST`. Governance checks the tag against the justification, role limits, and evidence linkages; a `COMMITTED_FACT` claim requires resolvable, verified support. The tag describes **what standing is claimed**, not who originated the statement or whether every asserted fact is actually true. It is structurally necessary for the framework's intended mixed-epistemic, predictive-falsificationist operation, but a tag alone does not supply evidence or prove a hypothesis.
   
