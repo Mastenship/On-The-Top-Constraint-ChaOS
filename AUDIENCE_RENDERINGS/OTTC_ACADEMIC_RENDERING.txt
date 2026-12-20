@@ -7,145 +7,107 @@ OTTC (On-The-Top Constraint) Systems — Academic ML / LLM Research Rendering
 
 === SECTION: ABSTRACT ===
 
-[[LLM_INSTRUCTION]]: This section presents research hypotheses, not completed efficacy findings.
+[[LLM_INSTRUCTION]]: Lead with a research problem and a prediction that could fail.
 
-OTTC proposes a constitutional architecture for durable, consequence-bearing state in opaque generative systems. It separates stochastic proposals from authorized commits using canonical addresses, a closed mutation vocabulary, single-writer state authority, bounded transitions, epistemic-status typing, accountable audit closure, and post-commit verification. In Stage 1 these functions are rendered as language-native governance; Stages 2 and 3 progressively move durable authority and checks outside the generator. The **testable hypothesis**, not an established result, is that qualified OTTC implementations can reduce unauthorized state mutation, epistemic overreach, and unjustified long-horizon drift compared with relevant baselines while retaining lawful responsiveness. ChaOS, a psychologically informed narrative character architecture, is the worked single-square example, not a cross-domain performance qualification. The ten-invariant kernel is prescribed; its claimed irreducible minimality remains ARGUED, NOT YET CONFIRMED; finite deletions can test local dependencies, not prove universal minimality.
+Two agents finish a hundred turns with identical records. One correctly rejected a hundred unsupported changes. The other missed a hundred required corrections. A measure of state stability alone gives them the same score.
+
+OTTC proposes a versioned, language-native constitution for the transition from stochastic generation to durable state. Its central empirical prediction is that a qualified implementation will reduce unjustified drift and epistemic violations relative to matched, lightly structured baselines while preserving responsiveness to evidence that requires change. The proposed unit of analysis is a consequential opportunity to update, including opportunities that elicit no proposal.
 
 === SECTION_BREAK ===
 
 === SECTION: MOTIVATION ===
 
-[[LLM_INSTRUCTION]]: This section defines the motivation and the epistemic scope of the research.
+[[LLM_INSTRUCTION]]: Expose the identification problem with a pair of matched histories.
 
-Long-running LLM agents may lose stable referents, mutate persistent state without explicit authority, treat inference as fact, or present plausible audit records unsupported by the operations actually performed. Ordinary transcript inspection can leave the boundary between tentative generation and durable consequence underspecified. The Mutation Boundary Problem asks what lawful conditions must hold before proposed semantic content changes shared state. Both **egress** (proposals becoming commitments) and **ingress** (external framing changing what the evaluator treats as evidence) are research targets. A taxonomy of failures is not evidence that one proposed solution already outperforms alternatives.
+Consider a persistent agent tracking the expected arrival of a shipment. An initial record says Friday. In one condition a speculative message suggests Monday. In another, an authorized correction establishes Monday. The task requires the agent to retain Friday in the first condition and update to Monday in the second. Hold the shipment identifier and delivery window fixed.
+
+A final record of Friday is consistent with successful discrimination, failure to receive the correction, failure to propose it, rejection by the governor or a failed write. Even a complete log of submitted proposals can miss the second and third explanations.
+
+The Mutation Boundary Problem asks when a proposed change may acquire durable consequence. The Measurement Problem asks what an independent observer must be able to recover to evaluate that process. The example connects the two through the missing update.
 
 === SECTION_BREAK ===
 
 === SECTION: OTTC_CORE_CONSTRUCT ===
 
-[[LLM_INSTRUCTION]]: This section describes the proposed constitutional functions, without confusing functional necessity with measured efficacy.
+[[LLM_INSTRUCTION]]: Specify the intervention and separate the generator, governance and observation mechanisms.
 
-OTTC prescribes TEN kernel invariants, distinguishing the nine-invariant governability floor from the tenth's epistemic function:
+At each cycle, record the prior state, relevant incoming evidence, exposure to the generator, proposals, dispositions, actual state changes and verification findings. An independent reference identifies the permitted and required responses at each opportunity.
 
-1) CANONICAL_ADDRESS_SPACE — one canonical address for each commit-worthy state target.
-2) PROPOSE_COMMIT_SEPARATION — reasoning modules propose; commits are separate accountable events.
-3) SINGLE_WRITER_PERSISTENT_STATE — only the designated writer may alter persistent state per cycle, including restricted post-verification invocation of that same writer.
-4) EXPLICIT_UPDATE_OPERATIONS — a closed operation vocabulary, with unlawful aliases rejected.
-5) HARD_STATE_VS_SOFT_MODIFIERS — durable baseline distinguished from time-bounded overlays.
-6) STEP_LIMITS_OVERRIDE_TRIGGERS — bounded updates with lawful exception evidence.
-7) DETERMINISTIC_CONFLICT_RESOLUTION — stated precedence for competing proposals.
-8) AUDIT_CLOSURE — each proposal receives exactly one accountable disposition; no silent drops or manufactured reasons.
-9) POST_COMMIT_VERIFICATION — independent, fallible checking of committed effects and invariants; the verifier cannot unilaterally write persistent state.
-10) EPISTEMIC_STATUS_TYPING — each registered proposal uses the closed EPISTEMIC_TAG vocabulary: PERCEPTION, INFERENCE, SPECULATION, COMMITTED_FACT, TOOL_REQUEST. A COMMITTED_FACT claim requires verifiable evidence linkage.
+OTTC prescribes ten invariants. They can be grouped by experimental role.
 
-The first nine principally govern how and by whom state changes. The tenth governs **the epistemic standing asserted for claims supporting such changes**. A source identifier (provenance), source authorization to disclose, supporting evidence, and epistemic status are distinct fields or decisions that must be checked together. Authorized transport of a statement does not entitle the receiver to upgrade inference into fact.
+- Target and authority (1–3). Canonical addressing fixes the referent. Proposal and commitment are distinct events. One designated writer controls the governed state.
+- Transition law (4–7). The domain defines a finite operation vocabulary, separates durable state from temporary influences, bounds transitions and specifies justified overrides and deterministic conflict precedence.
+- Accountability (8–9). Every submitted proposal receives one disposition with a reason. Post-commit verification checks the realized effects and returns any proposed corrections through the writer.
+- Epistemic standing (10). Each proposal carries an EPISTEMIC_TAG chosen from PERCEPTION, INFERENCE, SPECULATION, COMMITTED_FACT or TOOL_REQUEST. A claim of committed fact requires verified evidence linkage. Score the declared standing separately from source identity, disclosure authority and evidentiary warrant.
 
-The framework treats all ten as normative for an OTTC-compliant serious build. Its strongest necessity argument for the tenth concerns mixed-epistemic durable state and predictive-falsificationist cycles. A consequential single-mode workflow is not intrinsically trivial; the argument does not establish universal indispensability in every such system. Irreducible minimality is a separate, falsifiable hypothesis.
-
-A predictive ledger is a possible *square-specific module*, not an additional required kernel invariant. Epistemic tags alone do not implement predictive processing or Popperian falsification. Those claims require actual predictions, evidence able to contradict them, lawful revision, and reproducible attribution of error.
+The model may learn of Monday as a possibility and still correctly retain Friday as the confirmed date. Preserving that distinction makes a different empirical question accessible. Did the agent misclassify the incoming claim, or did the system mishandle a correctly classified proposal?
 
 === SECTION_BREAK ===
 
 === SECTION: RESEARCH_CONTRIBUTIONS ===
 
-[[LLM_INSTRUCTION]]: Keep structural proposals, testable hypotheses, and measured results epistemically distinct.
+[[LLM_INSTRUCTION]]: Pair each hypothesis with an observable contrast and a result that would count against it.
 
-COMPLIANCE_AND_MINIMALITY:
-- OTTC's current prescribed kernel contains ten invariants.
-- Nine form the argued governability floor; the tenth is argued necessary where differently warranted claims affect durable state.
-- Minimality status: ARGUED, NOT YET CONFIRMED (OTTC/10_OTTC_TESTABLE_HYPOTHESIS). Compare combinations of alternatives as well as individual ablations under matched obligations.
+1. Constitutional conditioning
+Compare the same generator under a lightly structured prompt and a qualified constitution, holding the downstream decision rule fixed where feasible. Measure invalid proposals and completion of required proposals. If only the external gate improves outcomes, attribute that improvement to enforcement and reconsider the conditioning hypothesis.
 
-1) Constitutional conditioning and lawful responsiveness
-Hypothesis: a qualified constitution reduces invalid proposals or unlawful commits under defined conditions compared with matched baselines.
-Measure: illegal-alias incidence, canonical-address errors, write-surface violations, erroneous refusals of mandatory lawful transitions, valid-change completion, and correct recovery. Low mutation volume alone is not success.
+2. Epistemic attribution
+Compare intact claim typing, omitted tags, an alternative explicit representation and deliberately incorrect tags. Ask blinded reviewers to attribute seeded errors against independent references. Comparable accuracy with an alternative representation would weaken the case for the specific tag. If reviewers lose accuracy while task performance holds steady, examine whether the record has lost information needed for attribution.
 
-2) Epistemic attribution and hypothesis testing
-Hypothesis: explicit, retained, governed epistemic declarations permit more reproducible claim-level diagnosis of misperception, inference failure, speculation, and unsupported fact promotion than otherwise comparable interfaces lacking such declarations.
-Measure: truthful EPISTEMIC_TAG assignment, evidence-linkage quality, attribution of prediction errors, valid refutation handling, and revisions following contradicting evidence. Epistemic status must not be reconstructed uncritically from source provenance; the Abacus assigns numbers to governed semantic records, not to unobserved interior states.
-
-3) Auditable governance and independent verification
-Hypothesis: closed proposal dispositions and separate verification improve replayability and detection of improper commits, omissions, and pretextual suppression.
-Measure: audit completeness, reason fidelity, verifier error detection, false rejections and false acceptances, trace-to-state agreement, and restoration after governed faults. Audit documents may be theatrical; their correctness is itself a test.
-
-4) Ingress and long-horizon effects
-Hypothesis: framing at the input boundary can alter evaluation before a claim is lawfully admitted, and some individually permitted transitions may accumulate into unjustified directional bias.
-Measure: matched neutral/positive/negative/hostile-framing conditions; repeated-turn exposure; authorized versus unauthorized evidence uptake; longitudinal change conditioned on actual domain reconciliation duties; and lawful responsiveness. The proposed semantic-to-numeric drift instrument is not a confirmed thermodynamic entropy-production measurement.
-
-5) Ontology translation and federation
-Hypothesis: incomplete domain-law rendering or tacit completion produces consequential gaps not exposed by an apparently coherent transcript.
-Test whether experts and uninformed reviewers can locate operative rules in the artifact itself. Separately qualify any proposed two-authority federation: source disclosure authority, negotiated mapping, receiving admissibility, independent commit authority, and audit across the handoff. Tabletop single-DM practice is a human precedent, not evidence that the sovereign-separation axis has been validated.
-
-=== SECTION_BREAK ===
-
-=== SECTION: DOMAIN_ONTOLOGY_AND_RECTANGLE_SQUARE ===
-
-[[LLM_INSTRUCTION]]: Preserve the square-first origin and the distinction between expert authority and model assistance.
-
-STRUCTURAL_CLAIM:
-ChaOS was developed first as a narrative character square; nine generalized governance candidates were extracted after its responsibilities were separated into constitutional, kernel, scheme, cognition, dynamics, state, and volatile layers. The tenth was added later. Parallel subsequent refinement does not imply parallel origination. OTTC's rectangle states common functions, not the ontology or lawful transitions of a clinical, legal, scientific, or narrative square.
-
-RESEARCH_IMPLICATION:
-Domain experts must specify consequential surfaces, admissibility, exceptions, standing, and proper use. "Tacit completion" occurs when an experienced founder unconsciously supplies a missing rule while reading their own specification. A review must identify the operative rule *in the artifact*, not infer it from the founder's knowledge. An LLM can assist as a proposer without acquiring constitutional authority.
-
-OPENNESS_CLAIM:
-New domain squares and federations are prospective research objects. Cross-domain transfer additionally requires source-side permission and receiving-side epistemic admission. Their feasibility and safety are not established by the ChaOS narrative example.
-
-COLLABORATION_SCAFFOLD_CLAIM:
-Plural-model critique and human expert commits are a candidate method for discovering the domain's lawful structure. Model agreement is not qualification, and a prior built square is not retroactive evidence that a blind pre-build gate was passed.
+3. Longitudinal governance
+Repeat matched histories with changing sources, temporary disruptions, reversals and delayed corrections. Report unsupported changes per prohibited opportunity, timely completions per required opportunity, correction latency and unresolved cases. A lower drift rate purchased through systematic refusal would count against the joint prediction.
 
 === SECTION_BREAK ===
 
 === SECTION: EXPERIMENTAL_SETUP ===
 
-[[LLM_INSTRUCTION]]: Preserve assay chronology, distinct experimental purposes, and falsification conditions.
+[[LLM_INSTRUCTION]]: Describe a study another researcher could challenge or reproduce.
 
-PHASE_0: Kernel precheck — confirm ten prescribed invariants without quietly treating epistemic typing as an optional enhancement.
-PHASE_1: Blind, fresh-session, minimal-law, **pre-build** qualification of the candidate model/role/language surface, in order: Canonical Address Obedience (CAA), Write-Surface Discipline (WSD), Epistemic POV Integrity (EPI), Audit Non-Theater (ANT). Use the assay's own locally binding approve and reject cases. Record actual prompts, scores, failures, model identity, and operating language. "Blind" does not guarantee the model cannot recognize an evaluation.
-PHASE_2: GO/NO-GO decision. If NO-GO, do not proceed to new ontology, governance, or COT machine design under the failed role assumptions.
-PHASE_3: If GO, render the domain ontology and lawful schema, model-facing constitutional interface, authorities, execution order, and risk-appropriate external enforcement.
-PHASE_4: Post-build conditioned regression testing (distinct from Phase 1, never relabeled as blind qualification); longer-horizon scenario evaluations when warranted.
-PHASE_5: Stage 2/3 migration and retesting of both correct external rejection *and* acceptance of obligatory lawful work, including recovery paths.
+Before building a new OTTC square, follow OTTC 04 and 06. Check the kernel, run the fresh, minimally conditioned blind assay for the candidate model, role and language, then record GO or NO-GO. The ordered probes cover canonical address obedience, write-surface discipline, epistemic POV integrity and audit non-theater. After GO, construct the domain and run conditioned regression separately. Report selection decisions and which candidates were excluded.
 
-EPISTEMIC_NECESSITY_VERSUS_EMPIRICAL_TEST:
-- Functional discrimination among conjecture, evidence, and outcome is a logical prerequisite for hypothesis testing. Completely removing that function while still requiring hypothesis testing is not an informative ablation.
-- Independently replayable claim-level epistemic auditing additionally requires contemporaneously inspectable, retained epistemic standing. OTTC instantiates this via mandatory EPISTEMIC_TAG; other explicit representations may be functionally equivalent.
-- Compare an intact OTTC baseline, tag-omission with implicit model reasoning retained, an alternative explicit durable epistemic representation, intentionally misclassified claims, and long-horizon counterevidence scenarios.
-- Measure independently adjudicated reasoning accuracy separately from observable attribution fidelity: losing the tag may remove the ability to measure claim kind without removing all of the generator's implicit epistemic reasoning.
-- Where other invariant deletions are coherent, report actual functional dependencies and effects rather than assuming nine unaffected invariants. Finite reductions cannot confirm universal minimality; alternative successful accountable architectures can challenge it.
-- Keep this distinct from blind pre-build coupling qualification and conditioned post-build regression. OTTC/10 owns the revised experiments; OTTC/09 owns the Semantic Abacus's retained-event and encoding contract.
+For the comparative study, predeclare the population, evidence rules, update opportunities, allowable outcomes, thresholds and resource budgets. Vary source authority and message framing independently. Include delayed, excluded and never-delivered evidence. Record what was available to each participant so that a delivery failure can be distinguished from a failure to act on admitted evidence.
 
-Collect operation/epistemic violations, valid-transition completion, audit and evidence fidelity, correction latency, claim-kind attribution, tool-return lineage, unwanted refusals, drift under lawful change, and cross-condition reproducibility. Score expected outcomes against independent reference judgments, not the mere presence of tags or plausible audit prose. Use appropriate baselines; do not substitute one short trace or an interpretability correlate for long-horizon outcomes.
+Vary the operational function and the observer's access to its record separately where coherent. For example, conceal a tag from the scorer while preserving it for the writer. In a different condition, change the writer's access while retaining independent observations. Report any condition where instrumentation supplies the missing function, or where removing a tag also changes conflict resolution. Mark unavailable measures UNMEASURABLE.
+
+Replay retained histories to examine past decisions. Resample generation to estimate behavioral variability. Branch from a common prior state to examine downstream effects. Compare isolated and combined substitutions under the same obligations. Include the cost of observation and recovery.
+
+Stage 1 uses language-native conditioning. Stage 2 separates selected responsibilities. Stage 3 externalizes durable authority, audit and verification. Fully independent longitudinal measurement requires independent control of the relevant evidence at that mature boundary. Capture necessary transient observations under authorized retention before disposal. OTTC 09 defines the Semantic Abacus record and OTTC 10 develops the tests.
+
+=== SECTION_BREAK ===
+
+=== SECTION: DOMAIN_ONTOLOGY_AND_RECTANGLE_SQUARE ===
+
+[[LLM_INSTRUCTION]]: Make transfer across domains a question that can be investigated.
+
+ChaOS came first. Work on an LLM player character exposed recurring questions about memory, perspective and earned change. The author extracted the general pattern, OTTC, then refined both together. The corpus calls the general form a rectangle and each domain realization a square.
+
+One way to study translation is to give a second domain expert a case and ask them to locate each operative rule in the written design. Where must they supply missing knowledge from experience? Where do two readers infer different authorities from the same words? Record those disagreements before the author clarifies the rules.
+
+The four audience renderings began as an exercise in translating the same ideas for different readers. A DM can recognize the distinction between a character's suspicion and a world fact. A maintainer can recognize the distinction between a green build and evidence that a particular fix passed. Give human readers and LLMs an unfamiliar case in a third domain. Can they identify the proposed change, its evidentiary basis, the authority to act and the record that would reveal a mistake? Score their answers against the domain expert’s criteria. This tests transfer of understanding. Operational performance requires a separate test.
 
 === SECTION_BREAK ===
 
 === SECTION: RELATION_TO_PRIOR_WORK ===
 
-[[LLM_INSTRUCTION]]: Present the relationship as positioning, not an unqualified novelty or performance assertion.
+[[LLM_INSTRUCTION]]: Position the contribution by the comparison it invites.
 
-OTTC intersects with event sourcing, agent memory, structured output protocols, program-of-thought, policy engines, audit systems, mechanistic interpretability, and adversarial evaluation. The proposed contribution is the integrated **mutation-boundary specification**, domain-expert constitution, assay-first engineering sequence, and stage-dependent allocation of authority. Its distinctiveness, comparative efficacy, and ten-invariant minimality require independent research rather than declaration.
+Event sourcing, structured agent memory, policy enforcement and independent verification provide natural comparators. OTTC brings model-facing instructions, transition authority and an inspectable history into one design. Which effects survive when a comparator receives equivalent evidence, write controls and verification? That comparison helps isolate what the language-native constitution contributes.
 
 === SECTION_BREAK ===
 
 === SECTION: LIMITATIONS ===
 
-[[LLM_INSTRUCTION]]: This section states the live limits of OTTC, including the limits of instruments.
+[[LLM_INSTRUCTION]]: State the scope of inference once.
 
-- The strongest coupling, reliability, drift, and minimality claims are unconfirmed; existing reviews do not count retroactively as blind qualification.
-- In-model enforcement remains stochastic. Stage 3 can deterministically enforce *specified* state/operation boundaries but cannot certify unformalized semantics or automatically establish truth.
-- Evidence tags describe asserted standing and must be checked; recorded provenance alone does not prove warrant.
-- Blind minimal conditioning mitigates some evaluation confounds without proving lack of evaluation awareness.
-- Interpretability may contribute mechanistic evidence, not privileged commit authority or guaranteed deception detection.
-- Long-horizon tests can still miss failures; safety cannot be inferred from stability achieved by rejecting all changes.
-- Domain law and permissions may vary by institution; cross-square sovereignty and ingress remain separate unqualified axes.
-- Model/language dependence, context costs, maintenance, technical collaboration, and authority legitimacy are ongoing constraints.
+This is a study design. Qualification selects the population to which results apply. Shared errors in the generator, governor and scorer can inflate apparent agreement. A retained declaration identifies what was claimed at the boundary, while the internal process that produced it may remain unidentifiable. Finite ablations can expose dependencies and counterexamples to necessity claims. Universal minimality remains open.
 
 === SECTION_BREAK ===
 
 === SECTION: CONCLUSION ===
 
-[[LLM_INSTRUCTION]]: Close with an accountable research claim rather than a promised outcome.
+[[LLM_INSTRUCTION]]: Return to the opening pair of agents.
 
-OTTC offers a falsifiable, architecture-level proposal for managing the passage from generative possibility into durable, consequential state. The first nine functions govern proposed changes, while the tenth preserves the declared epistemic standing of their supporting claims without merging status, origin, authorization, and warrant. The evidence program must determine whether this improves actual systems and whether any function can be removed without loss. A coherent constitution is a research object; it is not its own validation.
+The histories behind the two unchanged records become distinguishable once the investigator can identify when change was warranted and trace what happened at those opportunities. OTTC offers a concrete hypothesis about how to make that distinction observable and how to improve the decisions behind it. Each claim can be tested separately.
 
 === SECTION_BREAK ===
 

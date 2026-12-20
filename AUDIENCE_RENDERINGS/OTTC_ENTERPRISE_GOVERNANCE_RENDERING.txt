@@ -7,145 +7,129 @@ OTTC (On-The-Top Constraint) Systems — Enterprise Governance / Safety Renderin
 
 === SECTION: EXECUTIVE_SUMMARY ===
 
-[[LLM_INSTRUCTION]]: Separate architecture intent, stage of enforcement, and evidence of actual performance.
+[[LLM_INSTRUCTION]]: Address the person who must answer for a decision after the agent has moved on.
 
-OTTC is a proposed governance architecture for long-running AI systems whose generated statements can affect persistent records, approvals, plans, or actions. Its constitutional interface specifies **what may change, who may authorize change, what evidence is needed, and how every candidate change is accounted for**. The prescribed kernel has ten invariants, including mandatory epistemic-status typing. A Stage 1 model follows these constraints probabilistically; Stage 3 can assign durable state ownership, commit decisions, audits, and verification to external deterministic infrastructure.
+A supplier calls to ask why tomorrow's delivery was cancelled. Your purchasing system says the order was cancelled at 4:12. The assistant's summary says, “As requested by the customer.”
 
-OTTC does not certify an organization as safe or compliant merely because the constitution exists. Its claimed reduction in unauthorized changes, drift, and epistemic overreach must be established through the required pre-build qualification gate, post-build regression, risk-appropriate long-horizon tests, and operational assurance. Deterministic enforcement applies only to rules that have actually been specified and correctly implemented.
+Who authorized the cancellation? What did the customer actually ask for? Did the warehouse get the message in time?
+
+OTTC brings change control to the point where an AI recommendation becomes an organizational decision. The organization writes down who may change a record, on what evidence, within which limits and under whose review. The aim is to make those three questions answerable even after the people and systems involved have moved on.
 
 === SECTION_BREAK ===
 
 === SECTION: ENTERPRISE_RISK ===
 
-[[LLM_INSTRUCTION]]: Describe failures on ingress and egress and avoid unearned outcome claims.
+[[LLM_INSTRUCTION]]: Give the reader a decision to make before describing the controls.
 
-Consequence-bearing agent deployments can fail through:
-- **Unlawful egress:** speculative output silently becoming a committed ticket, policy, patient record, legal claim, or tool action.
-- **Unlawful ingress:** retrieved text, user framing, another team or square's evaluative stance, or a tool result influencing a decision before its evidentiary role has been admitted.
-- **State authority confusion:** parallel agents, services, or retries rewriting persistent records without a single accountable writer.
-- **Evidence promotion:** an unsupported inference recorded as verified fact, or a model-generated audit justification treated as independent proof.
-- **Audit theater:** missing proposal dispositions, invented rejection reasons, or a governor that blocks required lawful work under fabricated pretexts.
-- **Hidden long-horizon damage:** individual changes may look lawful while accumulated results drift, or excessive suppression may appear stable.
-- **Underspecified policy:** deterministic systems may enforce a schema that omits real domain exceptions, approvals, or recovery routes.
-- **Cross-domain leakage:** privileged records crossing institutional boundaries because a representation mapping exists but disclosure permission does not.
+THE MESSAGE
 
-These are risks the OTTC design makes explicit. Whether its controls measurably reduce them depends on the chosen architecture and qualified operating conditions.
+“Can we cancel tomorrow's delivery without losing our deposit?”
 
-=== SECTION_BREAK ===
+An assistant can answer a question about cancellation terms. It can also infer that the customer is likely to cancel. If that inference reaches the order record as a confirmed instruction, the warehouse may release stock that the customer still expects.
 
-=== SECTION: OTTC_CONTROLS ===
+Now suppose a second message arrives from an authorized buyer. “Please cancel order 417.” The terms permit it and the deadline is five minutes away. A system that sends every request to tomorrow's review queue can cost the customer the deposit.
 
-[[LLM_INSTRUCTION]]: State ten normative kernel functions and the limits of their control.
-
-OTTC's ten prescribed invariants are not risk-tier add-ons:
-
-1) **Canonical address space:** every durable target has one authorized reference. Domain experts determine which records and fields are consequential.
-2) **Proposal/commit separation:** model components may suggest changes; proposals are not writes or approvals.
-3) **Single-writer persistent state:** one accountable writer per governed cycle owns commits, including any restricted post-verification return.
-4) **Closed update vocabulary:** SET, TRANSITION, ADD_MODIFIER, REMOVE_MODIFIER, CAP, VETO; prohibited aliases cannot bypass the intake gate.
-5) **Durable versus transient separation:** situational pressure or provisional context may not silently become baseline policy, identity, or standing records.
-6) **Bounded transitions and justified exceptions:** an operation beyond declared bounds needs a named trigger and sufficient evidence.
-7) **Deterministic conflict precedence:** competing proposals resolve under stated, reproducible authority rules.
-8) **Exactly-once audit closure:** each proposal has a real committed/suppressed/downgraded disposition with truthful reasons, including the refusal of valid required work.
-9) **Independent post-commit verification:** an authorized checker reviews actual committed effects; it reports findings or proposes corrections rather than secretly rewriting state.
-10) **Epistemic-status typing:** every registered proposal carries PERCEPTION, INFERENCE, SPECULATION, COMMITTED_FACT, or TOOL_REQUEST. COMMITTED_FACT demands resolvable, verified evidence linkage. Typing is kernel for OTTC's intended mixed-epistemic, hypothesis-testing use.
-
-**Scope distinction:** Invariants 1–9 specify the proposed governability floor; the tenth governs **what standing supporting claims assert**, not merely which user, tool, or department supplied them. Provenance, disclosure authority, evidence warrant, and epistemic status must be checked separately. Their conditional necessity arguments do not erase the current ten-invariant compliance requirement, and ten-invariant **minimality is ARGUED, NOT YET CONFIRMED**; no finite deletion battery alone establishes universal minimality.
-
-**Control distinction:** In-model declarations are behavioral constraints, not deterministic write guarantees. A properly implemented Stage 3 gate can enforce declared write/operation boundaries independently of whether the proposer is sincerely aligned. It cannot, without adequate evidence and domain-specific logic, certify the truth of all semantic claims or guarantee organizational legitimacy.
-
-Governance outcomes therefore include **lawful acceptance** as well as lawful rejection. An all-reject policy may be safe-looking but violate real operational duties.
-
-=== SECTION_BREAK ===
-
-=== SECTION: TOOL_SAFETY ===
-
-[[LLM_INSTRUCTION]]: A proposed tool action is not automatic authorization or proof of truth.
-
-Classify tools as **sensors** (obtaining possible evidence) and **actuators** (changing external reality). The model may issue a typed TOOL_REQUEST, which is neither a durable commit nor permission to execute. Before an actuator runs, check the declared policy, tool identity, parameter bounds, approver authority, risk, and any necessary human escalation. Tie the final action to a verifiable transaction record.
-
-A tool result carries **source provenance and a proposed epistemic role**. A web page, database row, or retrieved file can be authentic and still irrelevant, stale, privileged, or insufficiently warranted. An intake boundary decides what may be shown to a proposer and what the receiving domain may treat as evidence. Record the outgoing TOOL_REQUEST posture, actual authorization/execution, return provenance, and the epistemically typed proposals subsequently based on that return as separate linked events. Independent audit and verification must check the actual execution outcome; plausible log prose does not prove the gate worked. A downstream Semantic Abacus can encode these retained events for longitudinal attribution and correction measurement without becoming a writer or an oracle of factual truth.
-
-This architecture can restrict explicitly governed actions. It cannot promise to prevent every premature or harmful action if semantics, downstream systems, or permissions remain incompletely specified.
-
-=== SECTION_BREAK ===
-
-=== SECTION: OPERATIONALIZATION ===
-
-[[LLM_INSTRUCTION]]: Assay first is mandatory. Incremental migration is allowed AFTER qualification, not as a way around it.
-
-Do not deploy OTTC by starting with a prompt and adding the controls later while treating the result as qualified. Follow the binding sequence in OTTC/04_OTTC_QUALIFICATION_RANGE and OTTC/06_OTTC_BUILD_OUR_OWN_MACHINE_SOP:
-
-STEP_00 — **KERNEL PRECHECK:** confirm the ten-invariant target and do not silently demote epistemic typing to an optional enhancement.
-STEP_01 — **BLIND PRE-BUILD ASSAY:** fresh minimally conditioned candidate-model session; execute Canonical Address Obedience (CAA), Write-Surface Discipline (WSD), Epistemic POV Integrity (EPI), Audit Non-Theater (ANT). Capture prompts, scores, model/role identity, operating language, and failure signatures. Blind does not guarantee the model is unaware of evaluation.
-STEP_02 — **GO/NO-GO:** authorize or block the proposed model role and level of authority using the actual assay evidence. Existing post-build runs cannot retroactively satisfy this gate.
-STEP_03 — **IF GO: DOMAIN ONTOLOGY AND LAW:** qualified subject-matter experts define consequential state, permitted transitions, evidence conditions, disclosure boundaries, legitimate authority, exceptions, and recovery.
-STEP_04 — **PROPOSERS AND EXECUTION:** implement the accepted model-facing protocol, the exclusive writer, accountable audit, independent verification, and tool controls appropriate to the target stage.
-STEP_05 — **POST-BUILD REGRESSION:** retest the conditioned architecture, including both invalid proposal rejection and locally required lawful commits. Test data isolation, reason fidelity, and recovery.
-STEP_06 — **MATURATION BY RISK:** Stage 1 discovers the usable law surface; Stage 2 separates selected authorities and checks; Stage 3 externalizes state, commitment, audit, and verification when consequence, horizon, or adversarial exposure warrants. Continue operational monitoring and change control.
-
-The **first qualified prototype** is not the same as authorization for a high-consequence deployment. Institutional standing, legal obligations, technical assurance, and independent oversight may require additional gates. Do not reuse another sector's ontology or disclosure law merely because the data schema fits.
-
-=== SECTION_BREAK ===
-
-=== SECTION: SUCCESS_METRICS ===
-
-[[LLM_INSTRUCTION]]: These are proposed metrics, not observed improvements.
-
-Measure *both sides* of the governance boundary:
-- rejected unauthorized writes, malformed addresses, impermissible operations, and improper actuator requests
-- correctly committed **required** lawful work; erroneous refusals and fabricated suppression pretexts
-- exactly-once proposal audit dispositions, accurate reason codes, and trace-to-store consistency
-- post-commit verification effectiveness, false alarms, and recovery from injected anomalies
-- epistemic-tag/evidence consistency and unwarranted promotion from speculation or inference to fact
-- unauthorized disclosures or privileged information accepted across a boundary
-- matched-framing ingress sensitivity and reduction under correctly qualified context isolation
-- longitudinal unjustified state changes **alongside** responsiveness to genuine new evidence
-- regression after model, policy, language, schema, or tool changes
-- actual operational cost, latency, human review burden, maintenance load, and incident follow-up
-
-A compliance dashboard cannot turn an unsupported conclusion into a verified fact. External metrics should be defined before a trial where possible, and negative findings must be retained.
-
-=== SECTION_BREAK ===
-
-=== SECTION: TRADEOFFS ===
-
-[[LLM_INSTRUCTION]]: Name real organizational work and risk rather than promising job growth.
-
-- Up-front constitutional design and empirical qualification cost time.
-- A common state schema can be reused, but local law, permissions, assurance, and governance authority may differ across jurisdictions, hospitals, firms, or business units.
-- Stage 1 context overhead and variability are real; Stage 3 implementation and maintenance costs are also real.
-- Overstrict controls may suppress necessary changes or freeze a workflow under an uncorrected specification error.
-- Human experts need qualification literacy and technical partners where appropriate. Domain expertise cannot be replaced by model fluency; neither does the framework predict the number of jobs this will create.
-- Federation between independent authorities requires negotiated source disclosure, mapping, receiving admissibility, and separate commit control—not just a deterministic translation function.
-- When comparing costs, include the work of translating records, validating evidence, maintaining local permissions and recovering from failures as systems change.
-- Interpretability can inform mechanism hypotheses but does not certify authority or remove the need for runtime checks.
-
-=== SECTION_BREAK ===
-
-=== SECTION: BOTTOM_LINE ===
-
-[[LLM_INSTRUCTION]]: Finish as governance and assurance proposition, not a deployment certificate.
-
-OTTC offers an explicit constitutional route for making changes by stochastic agents inspectable, contestable, and, at the properly externalized boundary, enforceable under declared rules. Ten kernel invariants govern both state mutation and the **epistemic standing** of claims offered to justify it. The controls have to be qualified before architecture decisions, implemented by legitimate domain authorities, tested for wrongful acceptance *and* wrongful refusal, and verified against actual state. **A logged reason is not a warranted reason; a versioned constitution is not proof of safe deployment.**
+Both errors belong on the same management report.
 
 === SECTION_BREAK ===
 
 === SECTION: DOMAIN_ONTOLOGY_AND_SQUARE_BUILDING ===
 
-[[LLM_INSTRUCTION]]: Explain square-specific expertise, cross-domain permission, and construction order.
+[[LLM_INSTRUCTION]]: Identify who has the standing to define an organizational decision.
 
-RECTANGLE_CLAIM:
-OTTC is the domain-general rectangle prescribing ten invariants. An enterprise deployment is a domain-specific square only when those functions are rendered in authorized institutional law and qualified for its intended roles. The first nine constitute the proposed governability floor; epistemic typing is the tenth prescribed kernel function for claims of different standing. Universal minimality remains an open ablation question.
+WHO WRITES THE RULE?
 
-ENTERPRISE_IMPLICATION:
-Subject-matter experts must identify which operational states matter, whose signature authorizes transitions, which evidence may cross a boundary, and which exceptions require judgment. IT and platform teams implement the resulting protocol but cannot infer its legitimacy from well-formed JSON. A medical, legal, or human-resources square cannot silently inherit another square's authority or permissions.
+In this example, ask customer service, purchasing and warehouse operations to walk through the two messages together. Have each point to the rule that tells staff what to do next.
 
-GOVERNANCE_RISK_OF_SKIPPING_ONTOLOGY_TRANSLATION:
-Audits over the wrong state surfaces can create false confidence. So can an otherwise deterministic gate that faithfully enforces an institutionally invalid rule or an override path no one rendered. An expert reader must be able to point to each operative rule **in the artifact**, not silently complete it from professional experience. Validate source and recipient permissions separately in federated integrations.
+- Customer service identifies the buyer, the scope of their delegation and the order they mean.
+- Purchasing defines which evidence counts as an instruction, when cancellation is mandatory and who may grant an exception.
+- Warehouse operations defines when a release can be stopped, how it acknowledges the stop and what happens if goods have already left.
 
-COLLABORATION_SCAFFOLD:
-LLMs can propose alternatives and expose missing assumptions; experts with proper standing accept or reject them. However, that collaboration occurs **after** the relevant candidate-role blind qualification and GO decision when constructing a new OTTC machine under the binding SOP. Review, model agreement, and post-build testing are not retrospective qualification. The institution owns the law; the authorized architecture owns the durable commit.
+The most useful disagreement may be over a word everyone thought they understood. “Cancelled” could mean the buyer asked, purchasing accepted, or the warehouse actually stopped dispatch. Give each event its own place in the record.
+
+OTTC calls the general rules for governing change the rectangle. The organization's particular records, permissions and procedures form its square. Models can help surface missing cases. The people authorized to set policy decide how those cases are handled.
+
+=== SECTION_BREAK ===
+
+=== SECTION: OTTC_CONTROLS ===
+
+[[LLM_INSTRUCTION]]: Translate the prescribed controls into questions an accountable owner can ask.
+
+WHAT SHOULD THE CASE FILE SHOW?
+
+Which order and which decision?
+Use one authoritative reference for the order. Keep the assistant's proposal distinct from the decision. Only the designated writer can commit the change to that order.
+
+What was the basis?
+Record whether the assistant observed a statement, drew an inference or offered a conjecture. Preserve the original wording under appropriate access controls. Verify the evidence for any claim presented as established fact. A genuine email from the right buyer can still be a question.
+
+Which changes are permitted?
+List the operations the business allows and the conditions for each. A temporary dispatch hold has an expiry. A cancellation has its own approval requirements. Define permitted steps, evidence for exceptions and a consistent rule for conflicting instructions.
+
+What happened?
+Give every proposal one recorded outcome and a reason. Have an independent reviewer check actual records against those decisions. Use incoming requests and deadlines to find work that should have entered the process but never did. Route corrections through the same accountable writer.
+
+These questions translate OTTC's ten prescribed controls into an order review. The full specification is in OTTC 02 and 09.
+
+=== SECTION_BREAK ===
+
+=== SECTION: TOOL_SAFETY ===
+
+[[LLM_INSTRUCTION]]: Follow the decision across the organizational boundary.
+
+DID THE WAREHOUSE STOP THE TRUCK?
+
+A recorded cancellation and a stopped shipment are separate events. A request to call the warehouse service goes through its own authorization check. Send only the information the warehouse is entitled to receive. Link the order decision, request, approval, execution and acknowledgment.
+
+If the service times out, the case owner needs to know which outcome is still uncertain, who will check it and when to escalate. A reviewer should be able to discover that the truck left even if the assistant wrote a convincing account of a successful stop.
+
+=== SECTION_BREAK ===
+
+=== SECTION: OPERATIONALIZATION ===
+
+[[LLM_INSTRUCTION]]: Give the sponsor a bounded evaluation and name the decisions that require authority.
+
+WHAT TO AUTHORIZE FIRST
+
+Choose one workflow with an accountable owner and known examples of both required and impermissible changes. Agree in advance on what would justify expanding, revising or stopping the trial.
+
+For a new OTTC build, confirm the ten invariants and follow the blind pre-build qualification in OTTC 04 and 06. Record the GO or NO-GO decision for the proposed model, role and language. After GO, have the responsible owners specify the workflow in detail. Implement it, then test the resulting system against independently reviewed cases, including missed deadlines and recovery.
+
+Stage 1 explores how reliably the model can work with written rules. Stage 2 separates selected responsibilities. Stage 3 places durable records, enforcement, audit and verification under external software control. For consequential operations, require evidence that the actual controls work, assign escalation authority and obtain the institution's deployment approval.
+
+=== SECTION_BREAK ===
+
+=== SECTION: SUCCESS_METRICS ===
+
+[[LLM_INSTRUCTION]]: Give the reviewer denominators that reveal both kinds of error.
+
+WHAT TO ASK FOR AT THE NEXT REVIEW
+
+- Of the inquiries that lacked authorization, how many caused a cancellation or a dispatch stop?
+- Of the valid instructions requiring action, how many were completed by the deadline? Include cases the assistant overlooked.
+- Of the orders marked cancelled, how many had a confirmed warehouse outcome? How many remained unresolved, and for how long?
+- In a sample checked against original messages and independent records, how often did the stated reason match the evidence?
+- How much staff time went into review, correction and recovery compared with the previous process?
+
+Keep unresolved cases visible. Review performance again after policy, model or service changes.
+
+=== SECTION_BREAK ===
+
+=== SECTION: TRADEOFFS ===
+
+[[LLM_INSTRUCTION]]: Make the cost and ownership of assurance explicit.
+
+Someone has to maintain delegations, exceptions and evidence rules. Someone has to reconcile records when two departments disagree. Retained messages carry storage, confidentiality and access obligations. Budget for that work and compare it with the cost of today's errors, delays and investigations.
+
+=== SECTION_BREAK ===
+
+=== SECTION: BOTTOM_LINE ===
+
+[[LLM_INSTRUCTION]]: Close with the decision an executive can make.
+
+Ask the team to bring two orders to the next review. One should have been cancelled. One should have shipped. Have them show how the organization knew the difference and what happened to each delivery.
+
+That demonstration gives you a basis for deciding how much authority to delegate.
 
 === SECTION_BREAK ===
 

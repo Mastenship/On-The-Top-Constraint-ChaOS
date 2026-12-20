@@ -7,160 +7,130 @@ OTTC (On-The-Top Constraint) Systems — Agent Framework Developer Rendering
 
 === SECTION: WHAT_IT_IS ===
 
-[[LLM_INSTRUCTION]]: Define an integration pattern, not a guarantee of measured success.
+[[LLM_INSTRUCTION]]: Pitch OTTC to someone who already has an agent running.
 
-OTTC is a constitutional protocol for long-running agents that distinguishes what a stochastic generator may **propose** from what an accountable authority may **commit**. It does not replace LangGraph, LangChain, custom orchestrators, event stores, or your existing tool bus. It specifies canonical state targets, a closed write vocabulary, legal transition conditions, epistemic tags, a single state writer, auditable dispositions, and independent verification. Stage 1 uses a language-native interface; Stage 3 assigns durable writes, enforcement, and verification to external deterministic infrastructure. The claimed reliability improvements are hypotheses to qualify, not performance numbers this document has measured.
+Your agent says the bug is fixed. Which line of your code closes the ticket?
+
+That line is where OTTC plugs in. Keep your graph, queues, model clients and tool bus. Give the agent a state API with two distinct privileges. Many components can propose a change. One accountable writer can make it stick.
+
+Now you can put a breakpoint between “looks fixed to me” and CLOSED.
 
 === SECTION_BREAK ===
 
 === SECTION: PRACTICAL_PROBLEM ===
 
-[[LLM_INSTRUCTION]]: Name actual integration hazards, including ingress and wrongful refusal.
+[[LLM_INSTRUCTION]]: Walk through an integration bug that survives ordinary schema validation.
 
-Common integration failures include:
-- persistent state rewritten by multiple components with no authoritative transaction boundary
-- two names for one state target, or a valid schema attached to the wrong domain entity
-- a temporary observation, guess, or tool result silently treated as an established fact
-- agent/tool decisions accepted on plausible but unsupported justifications
-- audit logs that omit rejected proposals, invent reason codes, or never check the resulting store
-- an overly strict governor that silently refuses lawful, required updates (audit theater by suppression)
-- retrieved content or another domain's framing influencing evaluation before authorization and epistemic admission
-- context-conditioned behavior confused with deterministic guarantees
+Suppose your release agent sees a green build and proposes closing issue 417. The build passed against last week's revision. The fix landed this morning.
 
-OTTC provides **testable requirements** to address these problems. A design containing those requirements is not, by itself, evidence that a particular model or deployment complies.
+The issue exists. CLOSED is a valid status. The test service genuinely returned PASS. A schema validator could accept every field. The missing check is the relationship between the tested revision and the fix.
 
-=== SECTION_BREAK ===
-
-=== SECTION: MINIMAL_ARCHITECTURE ===
-
-[[LLM_INSTRUCTION]]: Describe the current TEN-invariant kernel, not an old nine-invariant cut.
-
-A full OTTC square instantiates all ten prescribed invariants. Invariants 1–9 provide the proposed governability floor; invariant 10 protects epistemic standing. Their irreducible minimality is ARGUED, NOT YET CONFIRMED; OTTC 10 now separates empirical interface ablations from logical prerequisites and universal minimality claims.
-
-1) Canonical state addresses
-- One identity for each consequential mutable target; canonical bracket, JSON Pointer, or other surface chosen through substrate/language qualification.
-- A domain expert determines what those targets mean and which changes matter. Naming fields before examining domain law is not constitutional discovery.
-
-2) Proposal/commit separation and a single state writer
-- Proposer components emit structured mutation requests; none directly edits persistent state.
-- An accountable writer applies authorized deltas in one governed commit pipeline.
-- An independent verifier checks the resulting state. If it proposes governance corrections, those return through the **same writer**, not a hidden second writer.
-
-3) Closed operations and lawful transitions
-- Operation enum: SET, TRANSITION, ADD_MODIFIER, REMOVE_MODIFIER, CAP, VETO.
-- Validate address, permitted operation, current state, applicable domain law, step limit, justified override, and conflict precedence.
-- A failed canonical form is rejected with a real reason; a valid locally required transition must not be suppressed on a fabricated pretext.
-
-4) Baseline state versus transient overlays
-- Durable identity, policy, or record fields are distinct from contextual modifiers with declared durations and expiry.
-- Temporary context never rewrites a persistent baseline by implication.
-
-5) Epistemic status at the proposal boundary — **kernel invariant 10**
-- Every registered proposal carries EPISTEMIC_TAG: PERCEPTION, INFERENCE, SPECULATION, COMMITTED_FACT, or TOOL_REQUEST.
-- A COMMITTED_FACT assertion needs resolvable, verified evidence linkage; tags must match the claim's actual support.
-- **Epistemic status ≠ provenance ≠ disclosure authorization ≠ evidence warrant.** Store and check them separately.
-- A predictive ledger is an optional domain-specific module; epistemic typing is not optional in the current ten-invariant kernel. Tags do not by themselves implement actual predictions, falsification, or truth.
-
-6) Audited, verified commits
-- Account for **every** proposal exactly once: committed, suppressed, or downgraded, with a truthful reason and trace to any actual write.
-- Independently check post-commit state, invariant compliance, evidence/status consistency, and missed required changes.
-- Check lawful acceptance *and* unlawful rejection; a governor that rejects everything is not qualified.
+For this example the maintainer has set a rule. An issue in VERIFYING must close when the required suite passes on the registered fix revision, the responsible reviewer has approved it and no blocking hold applies. Otherwise it stays open for verification.
 
 === SECTION_BREAK ===
 
 === SECTION: STACK_INTEGRATION ===
 
-[[LLM_INSTRUCTION]]: Separate Stage 1 protocol collaboration from Stage 3 enforcement.
+[[LLM_INSTRUCTION]]: Trace a failed proposal and a successful retry through an existing stack.
 
-Typical integration:
-- ORCHESTRATOR: calls model roles, tools, and external services but does not gain implicit authority to bypass commit law.
-- PROPOSER: returns typed, canonical candidate deltas or TOOL_REQUESTs under a qualified role.
-- INTAKE: admits only authorized source material; controls who can observe which data and what epistemic standing may be asserted.
-- GOVERNOR/WRITER: validates proposals against the square's declared law; exclusively owns the persistent write transaction.
-- AUDIT: records each proposal's accountable closure and actual write lineage.
-- VERIFIER: independently inspects committed state and trace; returns findings or new proposals to the writer, never silently changes state.
-- STORE: holds durable committed state; the model's exploratory context is not the source of record.
-- SEMANTIC_ABACUS (Stage 2/3 measurement): reads retained, post-audit canonical semantic events with original epistemic tags, tool-return lineage, dispositions, and verified state changes; deterministically encodes and compares them across cycles without write authority. OTTC/09 owns this contract; OTTC/10 owns its validation experiments.
+FOLLOW THE WRITE
 
-STAGES:
-- Stage 1 — qualify the candidate first, then discover and build its lawful model-facing interface in context.
-- Stage 2 — split selected model/authority roles and checks while preserving the qualified interface.
-- Stage 3 — move state ownership, commit enforcement, audit and verification to deterministic systems; keep necessary semantic scaffolding for the proposer. Fully independent longitudinal measurement requires this separation and adequate retained evidence.
+1. Intake checks what the caller can see and admits the build record with its source, suite and revision. Filter before adding material to the model's context. A misleading issue comment can influence the proposal even if the writer later rejects it as evidence.
 
-Specify what the proposer needs to see, what the receiver may admit and what an independent evaluator must retain. These records can share fields without sharing access permissions.
+2. The proposer emits a candidate change. Here's an abbreviated view of the fields you'd inspect in a debugger.
 
-A deterministic gate can reject illegal writes even when the model does not internally favor the rules. It cannot automatically establish the truth of every supplied claim or resolve underspecified domain law.
+    id                 p81
+    source             release_agent
+    target             /issues/417/status
+    operation          TRANSITION
+    proposed_value     CLOSED
+    epistemic_tag      INFERENCE
+    justification      The green build suggests the fix works.
+    evidence_ref       build/809
+
+3. The writer resolves build/809, compares revisions and suppresses p81. The audit links p81 to the mismatched revision. The stored status stays VERIFYING.
+
+4. Build 814 passes on the fix revision. The reviewer has signed off and no hold applies. A fresh proposal p82 cites the verified records and declares the passing result as COMMITTED_FACT. The writer commits the transition and links the disposition to the actual delta.
+
+5. The verifier reads the store and checks both decisions against the applicable rule and evidence. If the audit says CLOSED while the store still says VERIFYING, report the discrepancy. Any corrective write goes back through the writer.
+
+The fields above illustrate one domain mapping. OTTC 09 defines the full proposal model. A COMMITTED_FACT assertion requires resolvable, verified support. A record proving that a suite passed establishes exactly that much.
 
 === SECTION_BREAK ===
 
-=== SECTION: TESTING_BENEFITS ===
+=== SECTION: MINIMAL_ARCHITECTURE ===
 
-[[LLM_INSTRUCTION]]: Do not confuse proposed testing conveniences with demonstrated benefits.
+[[LLM_INSTRUCTION]]: Map the ten prescribed invariants to responsibilities in code.
 
-OTTC gives developers concrete assertions to test:
-- canonical paths and closed operation types; invalid paths reliably refused
-- state deltas and audit dispositions reproducibly linked
-- external gate accepts mandatory lawful cases while blocking illegal ones
-- verifier catches planted violations without becoming a second writer
-- contemporaneous epistemic tags, evidence sources, authorized tool requests/actual returns, and governed outcomes survive replay; no speculation silently promoted to fact
-- post-build regressions following changes to prompts, DSL, model, tools, or schemas
-- longitudinal Semantic Abacus scenarios that measure counterevidence correction, claim-kind attribution, and unjustified change *without* rewarding complete refusal to update
-- input-framing comparisons to measure ingress contamination and the effects of context isolation
+WHAT TO PUT BEHIND THE API
 
-Compare against realistic alternatives. Report failure signatures and evidence rather than advertising unmeasured drift reductions.
+- Identity and ownership (1–3). Give each target a canonical address. Separate proposing from committing and give one authority the write path for that state. Check background jobs and retries for alternate paths.
+- Operations and change limits (4–6). Declare a finite operation vocabulary for your domain. Define valid transitions, step limits and the proof needed for exceptions. Give temporary priorities an expiry so an incident can't silently rewrite the project's standing policy.
+- Conflicts (7). Define deterministic precedence before two agents disagree. In this tracker an active release hold outranks a close request regardless of arrival order.
+- Accounting (8–9). Close every proposal exactly once as committed, suppressed or downgraded. Check the reason, the resulting state and any required change the system missed.
+- Claim standing (10). Each registered proposal carries an EPISTEMIC_TAG chosen from PERCEPTION, INFERENCE, SPECULATION, COMMITTED_FACT or TOOL_REQUEST. Validate the tag against the role, justification and evidence at intake and verification. Track who supplied the evidence and who may disclose it separately.
 
 === SECTION_BREAK ===
 
 === SECTION: TOOL_USE_IMPROVEMENT ===
 
-[[LLM_INSTRUCTION]]: Tool safety is a boundary contract, not a guarantee that every choice is wise.
+[[LLM_INSTRUCTION]]: Make the execution boundary visible.
 
-Tools can be sensors (return evidence) or actuators (produce real-world consequences). A TOOL_REQUEST is an explicitly typed intent, **not permission to execute**. A separate authority checks tool identity, parameters, evidence, scope, approvals, and risk before actuation. A tool response is evidence with provenance and an admissibility decision; it does not become COMMITTED_FACT merely because it arrived from a tool. Stage 3 can enforce specified actuation gates and logging, but the semantic quality of an apparently lawful tool request remains an evaluation target.
+What if closing the issue also deploys the release?
+
+Treat deployment as a separate action. A TOOL_REQUEST records intent. The actuation gate checks the tool, arguments, permissions and required approvals. Link the request to the execution result and verify what actually ran. A timeout can leave the outcome unknown. Resolve that uncertainty before retrying a consequential action.
+
+=== SECTION_BREAK ===
+
+=== SECTION: TESTING_BENEFITS ===
+
+[[LLM_INSTRUCTION]]: Give the developer assertions they can turn into regression tests.
+
+TURN THE INCIDENT INTO A TEST
+
+    given stale build evidence        expect suppression, unchanged status
+    given matching evidence + approval, no hold
+                                      expect CLOSED and one committed delta
+    given the same inputs + a hold    expect the hold to prevail
+    given a corrupted store write     expect a verifier finding
+    given qualifying evidence but no proposal
+                                      expect a missed required transition
+
+Keep the reference fixtures independent of the writer. Replay the recorded events to debug a decision. Run the model again with varied issue wording to test how often it proposes the right change. Those runs answer different questions.
 
 === SECTION_BREAK ===
 
 === SECTION: TRADEOFFS ===
 
-[[LLM_INSTRUCTION]]: Include costs and the limits of deterministic checks.
+[[LLM_INSTRUCTION]]: Explain where work moves as the system matures.
 
-- Canonical specifications, qualifying tests, maintenance, audit, and recovery rules add real engineering work.
-- In-model enforcement uses context and may fail under load or adversarial framing.
-- Early externalization of an underspecified ontology can enforce the wrong rule perfectly or freeze lawful progress.
-- Stage 3 cannot decide claims whose warrant has not been made machine-checkable; qualified humans retain authority for those decisions.
-- Shared proposer context may save compute but expose domains to unadmitted framing.
-- The hoped-for result is better diagnosability and lawful control; superiority, cost effectiveness, and durability must be measured.
+A text-native Stage 1 design spends context on addresses, rules and examples. Stage 2 moves selected checks outside the model. At Stage 3, software owns durable state, enforcement, audit and verification. Keep the guidance the proposer needs to produce useful deltas. Fully independent longitudinal measurement also needs independently controlled evidence across cycles.
+
+Track the cost of retries, checks, retention and maintenance alongside the cost of inference. A shorter prompt that doubles the repair queue can be an expensive optimization.
 
 === SECTION_BREAK ===
 
 === SECTION: DOMAIN_SQUARES ===
 
-[[LLM_INSTRUCTION]]: The development procedure MUST preserve the current assay-first SOP.
+[[LLM_INSTRUCTION]]: Tell a builder how to enter the official construction sequence.
 
-OTTC is a rectangle: ten prescribed governance functions, not a ready-made business ontology. Your domain implementation is a square. ChaOS was built first and generalized into OTTC after domain-specific governance seams became visible. The development method of expert-directed LLM proposals is reusable; the same model prompt cannot establish the law of a clinical, legal, or enterprise deployment.
+BEFORE BUILDING YOUR OWN SQUARE
 
-WHAT_THIS_MEANS_IN_PRACTICE:
-The **domain expert** determines consequential state, lawful transitions, data permissions, oversight and proper use. The **engineer** implements, instruments, and tests those requirements. A candidate model serves as an auxiliary proposer under the roles it has actually qualified for. Source authority to disclose, representation translation, and receiving-domain admissibility remain separate if multiple squares exchange information.
+OTTC calls the general rules the rectangle. The tracker, with its particular meaning of a passing build and its review policy, would be a square. The maintainer owns those decisions. Ask the model to find gaps and propose alternatives.
 
-HOW_TO_BUILD_A_SQUARE (OTTC 06 ORDER — DO NOT REORDER):
-0. **KERNEL_PRECHECK** — confirm the intact ten-invariant constitutional target.
-1. **QUALIFICATION_ASSAY FIRST** — in a fresh minimally conditioned session, test the candidate model and intended language/role surface: CAA (Canonical Address Obedience), WSD (Write-Surface Discipline), EPI (Epistemic POV Integrity), ANT (Audit Non-Theater), in the prescribed order. No new machine ontology/COT build work precedes this gate. "Blind" means pre-build and minimally conditioned, not provably evaluation-unaware.
-2. **GO/NO-GO** — record prompts, per-axis scores, failures, risk controls and authorized role. NO-GO blocks the build under those conditions; post-build tests cannot retroactively qualify it.
-3. **IF GO: DOMAIN ONTOLOGY** — identify consequential targets and authorization with the expert; render canonical schema in the qualified surface form.
-4. **DEFINE LAWS** — legal operations, evidence rules, overrides, audit and recovery duties.
-5. **DEFINE PROPOSERS / COT ROLES** — only lawful proposal authority; no stealth writes.
-6. **DEFINE EXECUTION ORDER** — commit, verification, and any restricted corrective return through the same writer.
-7. **POST_BUILD_RETTEST** — conditioned regression, distinct from the original blind assay.
-8. **LOCK KERNEL AND ITERATE** — externalize where stakes/horizon warrant; requalify and retest material changes as doctrine requires.
+For a new build, follow OTTC 04 and 06. Confirm the ten-invariant target, then run the blind, fresh-session, minimally conditioned pre-build assay for the intended model, role and language. Test canonical address obedience, write-surface discipline, epistemic POV integrity and audit non-theater in order. Record GO or NO-GO.
 
-The corpus can be read and critiqued before these steps. Reading is not a license to design and commit the new machine before the qualification gate. Domain expertise is essential, but LLM agreement does not constitute an assay result.
+After GO, define the domain ontology and laws with the maintainer, assign proposer roles and execution order, then run conditioned regression tests. Requalify and retest material changes as required.
 
 === SECTION_BREAK ===
 
 === SECTION: BOTTOM_LINE ===
 
-[[LLM_INSTRUCTION]]: State the engineering proposition with clear evidence status.
+[[LLM_INSTRUCTION]]: Leave the developer with a debugging question.
 
-**A constitution is an interface specification, not a compliance certificate.** Build a candidate model-facing protocol only after the required blind qualification, separate proposal from durable writes, and independently test both illegal rejection and lawful acceptance. Use ten invariants, including an evidence-checked epistemic tag, without confusing the source of information with what it proves. Stage 3 makes defined state boundaries deterministically enforceable; ongoing tests and domain experts address what the boundary does not already know.
+Pick a state change from yesterday. Can you get from the stored value back to the proposal, the evidence, the rule that decided it and the check that caught or confirmed the write? Can you do the same for the change that should have happened and didn't?
+
+That's the interface OTTC asks you to build.
 
 === SECTION_BREAK ===
 
