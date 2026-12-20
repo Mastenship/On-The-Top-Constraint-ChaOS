@@ -277,16 +277,10 @@ HUMAN_CHECK:
 - If no domain expert with genuine field knowledge has reviewed the SCHEME_ and DYNAMICS_ modules, the ontology translation is incomplete.
 - LLM-proposed ontology that has not been reviewed and committed by a domain expert is a proposal, not an architecture.
 
-[KEEP: Research scope — not a build authorization]
-A candidate alternative investigated under The Constitutional Minimality
-Question is not a prescription for changing an OTTC square. Establish
-its domain obligations, receiver-facing guarantees, model-facing form and
-necessary independent observations before claiming equivalent adequacy.
-Retain the native OTTC design and its qualification/acceptance gates as
-the reference unless and until the human authority approves a distinct
-experimental condition or a revised specification. Prospective measurement
-requires planning authorized capture and retention before necessary
-transient artifacts are disposed of, per OTTC 09.
+[KEEP: Build review]
+Retain the approved design and qualification gates unless the human authority
+authorizes a change. Plan authorized capture before any transient evidence
+needed for independent evaluation is discarded (OTTC 09).
 
 === SECTION_BREAK ===
 

@@ -6,7 +6,7 @@
 
 **Status:** Exploratory research contribution. Conditional conceptual and identifiability arguments, technical and institutional comparisons, alternative architectures and candidate experiments. No experimental results, validated alternative architecture, proof of universal irreducibility or proposed further amendment to constitutional law.
 
-**Research review status — 19 December 2026:** Earlier-standard investigation under reassessment following R15 and R16 in [The Constitutional Minimality Question](../The%20Constitutional%20Minimality%20Question.md). Its arguments, candidate properties, alternatives and limitations remain part of the research record. This notice does not invalidate or supersede the paper; any adopted successor will be separately identified and linked.
+**Review note · 19 December 2026.** This study predates the revised comparison method and remains under reassessment. The original study remains on record.
 
 Prepared through human-directed dialogue with James J. Huff and three ChatGPT investigative contributions, including author-mediated comparison and adversarial conceptual review.
 

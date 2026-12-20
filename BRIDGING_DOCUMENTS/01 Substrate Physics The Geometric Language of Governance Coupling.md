@@ -72,7 +72,7 @@ This is an attempt at mass redistribution against context and salience loss. Rep
 
 The geometric vocabulary makes a previously implicit design intention legible. A reader who finds repeated write contracts redundant may be observing a deliberate attempt to protect local constraints against context effects. The repetition is an engineering hypothesis, not a license to duplicate every instruction indefinitely: compare placements and lengths, retain the versions that improve both lawful obedience and lawful responsiveness, and externalize non-negotiable enforcement when the risk warrants it.
 
-Constitutional locality concerns the proposer-facing rendering. A minimally sufficient receiver-facing contract, if one can be established, need not imply a minimal number of tokens, repetitions or markers in that rendering. Different substrates may require differently conditioned or redundant expressions of equivalent consequential distinctions. Conversely, reducing model-facing context may transfer burdens to parsing, semantic interpretation, retries or external adjudication. Compare the full costs and lawful responsiveness of these arrangements, not merely prompt length. The [constitutional minimality investigation](../The%20Constitutional%20Minimality%20Question.md) treats protocol sufficiency (R16) and compositional and lifecycle economy (R15) as distinct open questions.
+A receiver may need a distinction expressed only once while the proposer needs a reminder at each point of use. Shortening the prompt can move work into parsing, retries or external adjudication. Compare those costs alongside the lawful actions the model completes or misses.
 
 ## 7. The Mutation Boundary as Engineered Concentration
 

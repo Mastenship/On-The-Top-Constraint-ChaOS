@@ -174,17 +174,11 @@ Both are valuable and complementary.
 Only the qualification assay is the “ground test” that informs architecture choices.
 The post-build retest is ongoing system hygiene after an architecture is selected.
 
-[KEEP: Scope of qualification versus comparative research]
-These are qualification and regression gates for the intended OTTC build.
-The Constitutional Minimality Question compares constitutional functions,
-protocol guarantees and alternative realizations under independently declared
-obligations and qualification populations. Architecture-specific assay
-conformance is not a general cross-architecture efficacy measure. A research
-comparison, record ablation or fresh reviewer critique is not build
-qualification. A materially changed proposer-facing realization requires
-its applicable qualification and regression decisions; changed retained
-records require observational validation. Do not infer common guarantee
-satisfaction from a passing native-form probe alone.
+[KEEP: Qualification scope]
+A passing probe supports the tested build under the stated conditions.
+Comparative studies cannot substitute for qualification. Reassess applicable
+qualification and regression requirements when the proposer-facing form
+changes. Validate changes to retained records against the observations needed.
 
 === SECTION_BREAK ===
 

@@ -34,15 +34,9 @@ The correct doctrine is:
 Stage progression is maturation, not repudiation.
 
 [KEEP: Scope of the maturation doctrine]
-This doctrine describes the OTTC discovery, migration and enforcement
-pathway. Its engineering gates apply to OTTC construction. Architectural
-comparisons may investigate other paths to a mature boundary under equivalent
-domain, measurement and communication obligations; such paths must demonstrate
-their actual qualified semantics and enforcement rather than be credited
-with OTTC's guarantees by analogy. No comparison is authorization to skip
-the OTTC gates. The cost and reliability of discovery, migration, external
-enforcement and independent observation are open comparative questions
-(R15–R16 in The Constitutional Minimality Question).
+These gates govern OTTC construction. A different development path must
+demonstrate the semantics and enforcement it claims. Its existence does
+not waive any OTTC gate.
 
 === SECTION_BREAK ===
 

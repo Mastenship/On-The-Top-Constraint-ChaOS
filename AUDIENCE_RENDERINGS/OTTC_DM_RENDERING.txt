@@ -118,8 +118,6 @@ The player-character proposes actions. The DM or the authorized world-state auth
 **Several characters, NPCs, and factions.**
 Separate character sheets may share one human DM without constituting a proven machine federation. A separate WorldState square, independently owned by another commit authority, is still a proposed architecture. Crossing between character and world requires the source to authorize the disclosure, the information to be translated lawfully, and the receiving square to decide what its viewpoint admits. No one gets all the DM's secret notes just by entering a room.
 
-The same requirements may apply even to characters whose internal machinery differs completely. We are investigating how little consequential meaning must be shared to let each authorized participant act, receive appropriate evidence, govern its own state, and still support accountable independent observation. Sharing meaning does not grant access to other characters' minds, the DM's secrets, or their write permissions. The Constitutional Minimality Question treats the possibility of an economical shared interface as an open question, not a working implementation of independent WorldState or large-scale play.
-
 **Narrative anti-fragility.**
 Governed variability can be material for play. A stress state that produces a surprising but lawful character reaction is not the same as a direct write, secret omniscience, or missing audit. Those remain genuine failures.
 

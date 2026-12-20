@@ -118,7 +118,7 @@ A compliance dashboard cannot turn an unsupported conclusion into a verified fac
 - Overstrict controls may suppress necessary changes or freeze a workflow under an uncorrected specification error.
 - Human experts need qualification literacy and technical partners where appropriate. Domain expertise cannot be replaced by model fluency; neither does the framework predict the number of jobs this will create.
 - Federation between independent authorities requires negotiated source disclosure, mapping, receiving admissibility, and separate commit control—not just a deterministic translation function.
-- Compare a candidate shared interface and alternative or hybrid arrangements under equivalent declared organizational obligations, independently warranted observation, authority-specific confidentiality, resource conditions and stage of deployment. The Constitutional Minimality Question investigates where semantic reuse saves work and where repeated interpretation, adapters, retention, coordination, or migration relocate or add it. A smaller schema or lower initial inference cost is not sufficient evidence of lower lifecycle cost, equivalent lawful operation, independent measurement, or minimality. No particular cross-institutional protocol or compliance outcome is established.
+- When comparing costs, include the work of translating records, validating evidence, maintaining local permissions and recovering from failures as systems change.
 - Interpretability can inform mechanism hypotheses but does not certify authority or remove the need for runtime checks.
 
 === SECTION_BREAK ===

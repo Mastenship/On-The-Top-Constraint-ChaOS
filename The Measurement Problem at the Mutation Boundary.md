@@ -201,7 +201,7 @@ These are functional descriptions, not a ranking. The experiment should record t
 
 Where possible, use crossed or staged interventions: the same generator under multiple boundary arrangements, and multiple generators under comparable boundary functions. This will not eliminate every confound—different interfaces can change model behavior—but it makes the source of differences more interpretable.
 
-The four families are a starting comparison, not an exhaustive partition of sufficient architectures. Include implemented alternatives within their actual design scope, individual substitutions, composed substitutes and integrated realizations. Declare equivalent governance, measurement and communication obligations independently of the candidates and record the deployment conditions, available authority, observational limitations and resource constraints. An alternative that meets a different, narrower objective is not automatically equivalent; a stronger implementation of a reference-specific diagnostic is not automatically a better realization of the common objective. The investigation of compositional and lifecycle economy (R15) and minimally sufficient bidirectional protocols (R16) is maintained in [The Constitutional Minimality Question](The%20Constitutional%20Minimality%20Question.md).
+These four families can also be combined. Compare them against the same independently specified obligations, recording the authority, resources and observations available in each case. A system designed for a narrower task may still be informative within that scope. Give each system credit for the distinctions an independent evaluator can recover, whatever form its native records take.
 
 ### 7.3 Construct matched scenario histories
 

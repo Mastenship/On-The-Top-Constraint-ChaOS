@@ -85,8 +85,9 @@ Typical integration:
 STAGES:
 - Stage 1 — qualify the candidate first, then discover and build its lawful model-facing interface in context.
 - Stage 2 — split selected model/authority roles and checks while preserving the qualified interface.
-- Stage 3 — move state ownership, commit enforcement, audit and verification to deterministic systems; keep necessary semantic scaffolding for the proposer.
-- A qualified proposer-facing rendering, a candidate shared consequential interface, and an authorized retained measurement record are distinct contracts. They may reuse semantic representations where adequate, but a receiver's admissibility decision and independent observation have different obligations. The Constitutional Minimality Question (R15/R16) compares alternative compositions and lifecycle costs, including translation, observation, maintenance and migration. No shared wire schema has been established or adopted; compare equivalent outcomes, including lawful work completed, rather than the number of identical fields. Fully independent longitudinal measurement is a mature externalized-boundary requirement, not an assurance supplied by Stage 1 capture or a partial Stage 2 split alone.
+- Stage 3 — move state ownership, commit enforcement, audit and verification to deterministic systems; keep necessary semantic scaffolding for the proposer. Fully independent longitudinal measurement requires this separation and adequate retained evidence.
+
+Specify what the proposer needs to see, what the receiver may admit and what an independent evaluator must retain. These records can share fields without sharing access permissions.
 
 A deterministic gate can reject illegal writes even when the model does not internally favor the rules. It cannot automatically establish the truth of every supplied claim or resolve underspecified domain law.
 

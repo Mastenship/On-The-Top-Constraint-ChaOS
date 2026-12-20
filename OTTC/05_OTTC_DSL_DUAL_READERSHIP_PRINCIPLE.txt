@@ -90,16 +90,10 @@ Integrity) is to the epistemic tag what CAA is to the canonical path — the ass
 that band of meaning survives attention competition and is applied truthfully under ambiguity and
 injection.
 
-[KEEP: Rendering and protocol scope]
-Substrate-conditioned canonical forms and local reinforcement are part of
-OTTC's model-facing engineering design. A shared receiver-facing contract,
-if shown sufficient, need not require all substrates to use the same
-rendering or the fewest possible tokens. Compare forms by qualified
-behavior and human legibility, not glyph count or the presumed mechanism
-of attention alone. Preserve required meaning, lawful responsiveness and
-inspection across a change of rendering. Protocol guarantees and the
-observation records needed to test them are separate research objects.
-See The Constitutional Minimality Question (R15–R16).
+[KEEP: Rendering scope]
+Different substrates may need different markers or local repetition to convey
+the same distinction. Evaluate each rendering for qualified behavior, human
+legibility and preservation of meaning at the receiving boundary.
 
 === SECTION_BREAK ===
 

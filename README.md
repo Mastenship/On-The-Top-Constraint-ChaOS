@@ -219,7 +219,7 @@ An unavailable measurement is UNMEASURABLE, not evidence of zero failures. An in
 
 The purpose of this methodology is to expose the constitutional functions to more discriminating investigation, not to establish minimality by definition. Alternative architectures, equivalent representations, and contrary empirical findings remain legitimate challenges to OTTC's architectural claims.
 
-[The Constitutional Minimality Question](The%20Constitutional%20Minimality%20Question.md) extends this inquiry to compositional and lifecycle economy (R15) and the minimality of a candidate shared bidirectional constitutional protocol (R16). The investigations distinguish functional necessity, mechanism necessity, protocol guarantees, representation, enforcement and comparative economy; they do not establish universal minimality or the superiority of a particular realization. The ten prescribed invariants remain the current OTTC compliance requirements. ChaOS is a reference architecture for comparison, not a design every alternative must reproduce.
+[The Constitutional Minimality Question](The%20Constitutional%20Minimality%20Question.md) asks what it costs to meet these obligations together over the life of a system (R15) and which guarantees a shared interface needs in each direction (R16).
 
 ---
 
@@ -318,7 +318,7 @@ Honest scope is what separates a framework from a promise.
 - **Not a replacement for software** — For high-stakes decisions, deterministic validators, policy gates, and external enforcement are required, not optional. The in-model layer is the proposal layer; the deterministic layer is where consequential action happens.
 - **Not a substitute for oversight** — Audit artifacts can be performative unless cross-checked. OTTC creates the record. Humans and deterministic validators have to read it.
 - **Not a guarantee of measurability** — Constitutional compliance, complete-looking audits, and deterministic numerical encoding do not establish observational adequacy or metric validity. The retained history, independent reference standards, and measurement procedures must themselves be evaluated.
-- **Not empirically settled or proven minimal** — OTTC prescribes ten kernel invariants and argues for their functions, including epistemic typing in mixed-epistemic, hypothesis-testing state. [OTTC 10](OTTC/10_OTTC_TESTABLE_HYPOTHESIS.txt) labels minimality **ARGUED, NOT YET CONFIRMED**. [The Constitutional Minimality Question](The%20Constitutional%20Minimality%20Question.md) investigates alternative functions and realizations, their compositions, candidate protocol sufficiency, and lifecycle economy; finite failed ablations cannot prove universal minimality. The framework also lacks the comprehensive running-system comparisons needed to establish its strongest performance claims.
+- **Not empirically settled or proven minimal** — [OTTC 10](OTTC/10_OTTC_TESTABLE_HYPOTHESIS.txt) labels minimality **ARGUED, NOT YET CONFIRMED**. A finite series of failed ablations cannot prove universal necessity. The strongest performance claims still require comparisons of running systems.
 
 ---
 
