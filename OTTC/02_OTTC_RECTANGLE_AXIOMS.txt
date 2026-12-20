@@ -238,12 +238,14 @@ correction, and truthfulness remain behaviors to test, not guaranteed consequenc
 The invariant set is normative for OTTC; irreducible universal minimality remains unconfirmed.
 
 [KEEP: Two-tier summary]
-- Nine invariants: a governable mutation boundary (durable state cannot be changed without canonical
-  address, single accountable writer, bounded ops, step limits, deterministic conflict resolution,
-  audit closure, and post-commit verification).
-- Ten invariants: all of the above, plus epistemic-status typing — a mutation boundary that is also a
-  self-correcting, falsifiable inference engine. Required for any hypothesis machine and for any
-  architecture with mixed-provenance state.
+- First nine invariants: OTTC's proposed governability floor, addressing
+  durable-state mutation through canonical reference, accountable authority,
+  bounded operations, conflict adjudication, audit closure and verification.
+- Full ten-invariant kernel: the foregoing plus prescribed epistemic-status
+  typing for claim-level accountability. Actual self-correction, prediction
+  and empirical falsification additionally require adequate independent
+  evidence, responsive judgment and effective governance; they remain testable
+  behavior, not consequences guaranteed by the presence of a tag.
 
 === SECTION_BREAK ===
 
@@ -293,10 +295,11 @@ This section previously defined epistemic-status tagging as an optional extensio
 "OTTC systems in which lawful point-of-view is a first-class governance requirement." It has been
 PROMOTED to a kernel invariant: see MANDATORY_EPISTEMIC_STATUS_TYPING (INVARIANT 10) above.
 
-The promotion was made because epistemic-status typing is necessary for any architecture required to
-function as a hypothesis machine (predictive processing + Popperian falsification over cycles), which is
-effectively any architecture with mixed-provenance durable state. The original "POV-bounded" trigger was
-a special case of a deeper trigger: predict-and-be-refuted intent.
+The promotion occurred to provide claim-level epistemic accountability in
+OTTC's proposed hypothesis-machine architecture, especially where different
+epistemic standings can affect durable state. The original POV-bounded trigger
+was narrower than this accountability objective. The promotion records OTTC's
+prescribed kernel, not an empirical proof that no other realization suffices.
 
 This section is retained as a pointer only. The normative content now lives in INVARIANT 10 and is
 checked by the verification step via EPISTEMIC_TAG_VALID_AND_CONSISTENT_WITH_LINKAGE_AND_ROLE.

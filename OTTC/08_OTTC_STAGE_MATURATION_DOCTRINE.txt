@@ -33,6 +33,17 @@ The correct doctrine is:
 
 Stage progression is maturation, not repudiation.
 
+[KEEP: Scope of the maturation doctrine]
+This doctrine describes the OTTC discovery, migration and enforcement
+pathway. Its engineering gates apply to OTTC construction. Architectural
+comparisons may investigate other paths to a mature boundary under equivalent
+domain, measurement and communication obligations; such paths must demonstrate
+their actual qualified semantics and enforcement rather than be credited
+with OTTC's guarantees by analogy. No comparison is authorization to skip
+the OTTC gates. The cost and reliability of discovery, migration, external
+enforcement and independent observation are open comparative questions
+(R15–R16 in The Constitutional Minimality Question).
+
 === SECTION_BREAK ===
 
 === SECTION: CORE_THESIS ===
@@ -358,11 +369,13 @@ Across all stages, OTTC still requires the ten kernel invariants:
 - epistemic-status typing
 
 [KEEP: Cardinality note]
-The first nine make the mutation boundary governable across every stage. The tenth — epistemic-status
-typing — is what keeps the system a hypothesis machine (predictive processing + Popperian falsification)
-across every stage, and is kernel for any architecture with mixed-provenance durable state. Stage
-progression deepens enforcement of all ten; it never reduces the count. A maturation step that drops an
-invariant is not maturation — it is regression.
+The first nine constitute the proposed OTTC governability floor. Invariant 10
+supplies the kernel's prescribed claim-level epistemic accountability,
+especially for mixed-epistemic state. Prediction, independent evidence and
+warranted correction must still occur for a genuine hypothesis machine.
+Stage progression preserves the prescribed kernel and its measurement
+obligations; a maturation step that drops an invariant is regression, not
+an authorized alternative realization.
 
 What changes is:
 - whether these are represented entirely in-model
@@ -590,6 +603,16 @@ lawful corrections. Numeric encoding alone does not prove refutation, truth, or 
 be evaluated against domain evidence and independently specified reference outcomes.
 Varying context load and horizon length tests whether the model remains responsive rather than
 self-ratifying. OTTC/09 owns the measurement contract; OTTC/10 owns its empirical tests.
+
+For the complete independent longitudinal measurement objective, the mature
+externalized boundary must preserve the relevant event evidence independently
+of the proposer. Stage 1 and Stage 2 observations may be valuable within
+their declared limitations. Capture required observations before disposal;
+neither promotion nor replay reconstructs a distinction never retained.
+Preserving the model-facing interface during migration does not imply that
+its representation is identical to a sufficient receiver contract or to
+the retained observation record. Evaluate the economy of those allocations
+without weakening their applicable guarantees.
 
 === SECTION_BREAK ===
 

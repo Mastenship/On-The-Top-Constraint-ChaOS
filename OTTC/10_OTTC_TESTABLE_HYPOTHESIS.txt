@@ -14,6 +14,17 @@ Given a probabilistic text policy tasked with long-horizon stateful behavior, in
 This is not OTTC makes models smarter.
 This is OTTC makes behavior more governable and state evolution more legible.
 
+[KEEP: Research scope — 19 December 2026]
+The preceding claim remains an independently testable architectural
+efficacy hypothesis relative to its specified baselines. Protocol
+minimality (R16) and compositional and lifecycle economy (R15) are
+separately investigated in The Constitutional Minimality Question.
+Architectural efficacy does not establish protocol minimality, and
+protocol sufficiency does not establish implementation efficacy or
+measurement validity. Distinguish representation-specific conformance
+from cross-architecture outcome measures. Any additional experimental
+protocol or revised metrics require separate review.
+
 === SECTION_BREAK ===
 
 === SECTION: DEFINITIONS ===
@@ -233,6 +244,23 @@ UNMEASURABLE; do not substitute favorable assumptions or zero violations.
 These interventions investigate functional roles and observational requirements.
 They do not presuppose or establish the ten-invariant kernel's universal
 minimality, sufficiency, or the validity of a particular instrument.
+
+COMPARATIVE_RESEARCH_SCOPE:
+In addition to isolated interventions, the Constitutional Minimality
+Question investigates composed alternatives and integrated architectures
+under independently declared equivalent obligations and conditions. A
+candidate guarantee may be realized through different representations
+and enforcement mechanisms. Compare native conformance separately from
+common measured outcomes and independently adjudicated reference events.
+A structurally recoverable historical distinction may satisfy a specified
+measurement requirement; a new retrospective interpretation is not a
+contemporaneous declaration. Evaluate operational and observational
+interventions separately where coherent and report when they cannot be
+separated. Comparative economy includes relocated work, independent
+validation, retention and correlation of errors; adequacy must be established
+before claiming an advantage at equivalent obligations. This scope does
+not alter the existing hypothesis, metrics, batteries or falsifiers; new
+protocol hypotheses and tests require separate human adjudication.
 
 FALSIFIERS_AND_LIMITS:
 - OTTC-specific empirical claims are weakened or refuted if an otherwise qualified alternative achieves equal or better independently measured epistemic attribution, evidence responsiveness, and governance integrity.

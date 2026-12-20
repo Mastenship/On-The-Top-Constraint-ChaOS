@@ -53,7 +53,7 @@ A predictive ledger is a possible *square-specific module*, not an additional re
 COMPLIANCE_AND_MINIMALITY:
 - OTTC's current prescribed kernel contains ten invariants.
 - Nine form the argued governability floor; the tenth is argued necessary where differently warranted claims affect durable state.
-- Minimality status: ARGUED, NOT YET CONFIRMED (OTTC/10_OTTC_TESTABLE_HYPOTHESIS). Calling the architecture minimal before ablation would turn a hypothesis into a finding.
+- Minimality status: ARGUED, NOT YET CONFIRMED (OTTC/10_OTTC_TESTABLE_HYPOTHESIS and The Constitutional Minimality Question). Finite ablations cannot establish universal necessity. Distinguish necessary functions from a particular mechanism, joint adequacy, protocol sufficiency and comparative economy; test composed alternatives under independently specified equivalent domain, measurement, communication and resource conditions. R15/R16 are open research questions, not findings.
 
 1) Constitutional conditioning and lawful responsiveness
 Hypothesis: a qualified constitution reduces invalid proposals or unlawful commits under defined conditions compared with matched baselines.

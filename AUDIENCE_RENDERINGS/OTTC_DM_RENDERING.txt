@@ -98,7 +98,7 @@ DM benefit:
 - You can investigate a strange character turn using an accountable record rather than a retrospective excuse.
 - A trace is useful evidence but does not prove the model secretly reasoned as the trace claims.
 
-ChaOS's current normal cycle contains **15 character-cognition priorities** followed by a primary governance pass, independent verification, and a restricted post-verification pass through the *same* writer: 18 execution priorities, not 18 different COTs. Consult 005_UPDATE_CASCADE_REGISTRY rather than treating this narrative summary as the runtime spec.
+ChaOS's current normal cycle contains **15 character-cognition priorities** followed by a primary governance pass, role-separated verification, and a restricted post-verification pass through the *same* writer: 18 execution priorities, not 18 different COTs. In Stage 1 the terminal pass is not independently checked by a later in-model verifier; its in-model trace is wiped; any observation needing that trace requires separate authorized capture before disposal. Consult 005_UPDATE_CASCADE_REGISTRY and 006_STATE_GOVERNANCE_AND_COMMIT rather than treating this narrative summary as the runtime spec.
 
 === SECTION_BREAK ===
 
@@ -117,6 +117,8 @@ The player-character proposes actions. The DM or the authorized world-state auth
 
 **Several characters, NPCs, and factions.**
 Separate character sheets may share one human DM without constituting a proven machine federation. A separate WorldState square, independently owned by another commit authority, is still a proposed architecture. Crossing between character and world requires the source to authorize the disclosure, the information to be translated lawfully, and the receiving square to decide what its viewpoint admits. No one gets all the DM's secret notes just by entering a room.
+
+The same requirements may apply even to characters whose internal machinery differs completely. We are investigating how little consequential meaning must be shared to let each authorized participant act, receive appropriate evidence, govern its own state, and still support accountable independent observation. Sharing meaning does not grant access to other characters' minds, the DM's secrets, or their write permissions. The Constitutional Minimality Question treats the possibility of an economical shared interface as an open question, not a working implementation of independent WorldState or large-scale play.
 
 **Narrative anti-fragility.**
 Governed variability can be material for play. A stress state that produces a surprising but lawful character reaction is not the same as a direct write, secret omniscience, or missing audit. Those remain genuine failures.

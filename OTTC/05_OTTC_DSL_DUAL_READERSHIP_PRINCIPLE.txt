@@ -30,10 +30,10 @@ tokenizer or in a different language. Do not copy these glyphs literally across 
 property and let the optimal form be discovered by measurement (see ASSAY_IMPLICATION).
 
 RATIONALE:
-Transformer attention weights are influenced by token-level salience. Tokens that resemble ordinary prose blend into the continuation distribution and lose structural authority. Tokens that are visually and tokenically alien — whatever counts as alien on the target substrate — function as high-salience anchors that the model is more likely to treat as structurally binding rather than as content to be fluidly continued.
+Structural markers that differ from ordinary prose motivate a candidate engineering intervention: they may help a particular substrate distinguish the governance surface from content. Behavioral qualification establishes performance under the tested conditions; visual distinctness or assumed token statistics do not establish a unique underlying attention mechanism.
 
 DESIGN CONSEQUENCES (illustrated on the ChaOS/English reference substrate; forms are examples, not mandates):
-- Bracket-path canonical addressing (e.g., [STATE_BODY][BIOCHEMICAL_STATE_MARKERS][CORTISOL]) is one solution because, on this substrate, it is maximally distinct from any natural language sentence the model might generate. On another substrate the best-coupling form might be /STATE_BODY/BIOCHEMICAL_STATE_MARKERS/CORTISOL, @STATE_BODY@...@CORTISOL, ??STATE_BODY??...??CORTISOL??, or another alien delimiter entirely — to be determined by measurement, not assumed.
+- Bracket-path canonical addressing (e.g., [STATE_BODY][BIOCHEMICAL_STATE_MARKERS][CORTISOL]) is a reference form used by ChaOS. Other substrates may favor slash-, sigil-, or other delimited forms. Which form best satisfies the dual-readership requirement on a given substrate is to be determined through qualification, not assumed from the appearance of its tokens.
 - A casing or marking convention that reduces token-level confusion with narrative content (UPPER_SNAKE on this substrate) is the requirement; the specific convention that achieves it is substrate-conditioned.
 - Structural section markers serve as attention anchors that segment the governance surface from deliberative prose. The reference form is === SECTION: ===; an equivalent on another substrate might be -!- SECTION -!- or any marker that is alien-to-prose and human-scannable there.
 - The write surface must never use tokens, casing, or formatting conventions that could be confused with the content surface — on the substrate in question.
@@ -68,7 +68,7 @@ Coupling strength is partly a function of how well the DSL's structural markers 
 RATIONALE:
 Different models tokenize differently. Different languages produce different attention distributions. The same delimiter token may be high-salience in one model family and fragmented into subword tokens with reduced structural weight in another. The same constitutional phrasing may anchor strongly in English and weakly in another language due to training distribution differences.
 
-This is why qualification assays are necessary and why coupling cannot be assumed from design alone. The assay measures whether the DSL's attention architecture actually binds in the specific substrate. CAA (Canonical Address Obedience) is, at its most fundamental level, a test of whether the structural distinctness of canonical tokens is surviving attention competition in that model.
+This is why qualification assays are necessary and coupling cannot be assumed from design alone. CAA tests whether the candidate model obeys canonical addressing under the declared probe conditions. Such observations may inform hypotheses about attention competition but do not by themselves identify the internal causal mechanism.
 
 [KEEP: Surface-form discovery rule — the form is assay output, not assay input]
 Because the optimal alien-to-prose form is substrate- and language-dependent, the canonical surface form
@@ -89,6 +89,17 @@ is substrate-conditioned and discovered by measurement, not fixed by these examp
 Integrity) is to the epistemic tag what CAA is to the canonical path — the assay that measures whether
 that band of meaning survives attention competition and is applied truthfully under ambiguity and
 injection.
+
+[KEEP: Rendering and protocol scope]
+Substrate-conditioned canonical forms and local reinforcement are part of
+OTTC's model-facing engineering design. A shared receiver-facing contract,
+if shown sufficient, need not require all substrates to use the same
+rendering or the fewest possible tokens. Compare forms by qualified
+behavior and human legibility, not glyph count or the presumed mechanism
+of attention alone. Preserve required meaning, lawful responsiveness and
+inspection across a change of rendering. Protocol guarantees and the
+observation records needed to test them are separate research objects.
+See The Constitutional Minimality Question (R15–R16).
 
 === SECTION_BREAK ===
 

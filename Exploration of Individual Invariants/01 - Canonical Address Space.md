@@ -6,6 +6,8 @@
 
 **Status:** Exploratory research contribution. Conditional arguments, candidate dependencies, a documented institutional precedent, and proposed experiments. No experimental results, proof of irreducibility, or amendment to the constitutional law.
 
+**Research review status — 19 December 2026:** Earlier-standard investigation under reassessment following R15 and R16 in [The Constitutional Minimality Question](../The%20Constitutional%20Minimality%20Question.md). Its arguments, candidate properties, alternatives and limitations remain part of the research record. This notice does not invalidate or supersede the paper; any adopted successor will be separately identified and linked.
+
 Prepared through human-directed dialogue with James J. Huff and ChatGPT. Adapted from the first individual-invariant exploration following [The Constitutional Minimality Question](../The%20Constitutional%20Minimality%20Question.md). The six lenses are different vantage points from which to discover properties, dependencies, limitations, and alternative implementations, not six independent proofs of necessity.
 
 ## Introduction

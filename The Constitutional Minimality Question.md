@@ -2,7 +2,7 @@
 
 ## Operational necessity, observational necessity, and the investigation of OTTC's Rectangle
 
-**Open research working paper · Initial discussion draft · 13 December 2026 · Research-method extensions 14–15 December 2026**
+**Open research working paper · Initial discussion draft · 13 December 2026 · Research-method extensions 14–15 December 2026 · Protocol-minimality and lifecycle-economy methodological extension 19 December 2026**
 
 **Status:** Questions, provisional arguments, counterexamples, and proposed investigations. No experimental results. Not a constitutional amendment, a new compliance rule, or a claim of universal minimality.
 
@@ -10,9 +10,9 @@ Prepared through human-directed dialogue with James J. Huff and multiple LLM ins
 
 ### Abstract
 
-The Mutation Boundary Problem asks how the outputs of opaque generative systems can lawfully acquire durable consequence. The complementary Measurement Problem asks what observations allow the exercise of that authority and its cumulative consequences to be independently evaluated. Taken together, they sharpen an unresolved question about the ten constitutional functions prescribed by On The Top Constraint (OTTC): what is necessary to govern consequential mutation, what is necessary to make governance independently examinable, and where must the corresponding functions and distinctions reside? A function may contribute to operation, observation, or both. An alternative architecture may preserve a necessary distinction without implementing OTTC's particular mechanism. Conversely, apparent operational success following removal of a function may conceal a loss of the ability to detect failure. The tenth invariant, epistemic-status typing, provides the immediate case: its original predictive-falsificationist justification may extend to the epistemic investigation of governance even where the governed activity does not itself perform hypothesis testing. This paper records that possibility without assuming its conclusion, extends the inquiry to the other nine invariants, identifies tensions in the current doctrinal language, and proposes dependency-aware comparative investigations. It also treats the human-mediated multi-LLM process that produced these questions as a methodological object of inquiry. The intended contribution is a public, revisable research agenda, not a demonstration that the Rectangle is sufficient, irreducible, or uniquely necessary.
+The Mutation Boundary Problem asks how the outputs of opaque generative systems can lawfully acquire durable consequence. The complementary Measurement Problem asks what observations allow the exercise of that authority and its cumulative consequences to be independently evaluated. Taken together, they sharpen an unresolved question about the ten constitutional functions prescribed by On The Top Constraint (OTTC): what is necessary to govern consequential mutation, what is necessary to make governance independently examinable, and where must the corresponding functions and distinctions reside? A function may contribute to operation, observation, or both. An alternative architecture may preserve a necessary distinction without implementing OTTC's particular mechanism. Conversely, apparent operational success following removal of a function may conceal a loss of the ability to detect failure. The tenth invariant, epistemic-status typing, provides the immediate case: its original predictive-falsificationist justification may extend to the epistemic investigation of governance even where the governed activity does not itself perform hypothesis testing. This paper records that possibility without assuming its conclusion, extends the inquiry to the other nine invariants, identifies tensions in the current doctrinal language, and proposes dependency-aware comparative investigations. It also treats the human-mediated multi-LLM process that produced these questions as a methodological object of inquiry. The intended contribution is a public, revisable research agenda, not a demonstration that the Rectangle is sufficient, irreducible, or uniquely necessary. Subsequent individual-invariant investigations sharpened a further question: whether a minimally sufficient bidirectional constitutional interface can preserve the semantic distinctions and guarantees required by heterogeneous stochastic generators, governing architectures, independent measurement systems and communicating domains. This inquiry distinguishes functional necessity, mechanism necessity, protocol sufficiency and minimality, and comparative lifecycle economy. They are related but independently investigable. The thin-waist interpretation remains a candidate architectural account, not an established replacement for OTTC's existing constitutional identity.
 
-**Keywords:** constitutional minimality; operational and observational surfaces; epistemic-status typing; receiver-meaning; independent evaluation; mutation boundary; ablation; human–LLM collaboration; cognitive economy; resource-bounded realizability; architectural maturation
+**Keywords:** constitutional minimality; operational and observational surfaces; epistemic-status typing; receiver-meaning; independent evaluation; mutation boundary; ablation; human–LLM collaboration; cognitive economy; resource-bounded realizability; architectural maturation; protocol minimality; compositional and lifecycle economy
 
 ## 1. Why this investigation is now necessary
 
@@ -42,16 +42,24 @@ The phrase constitutional minimality is ambiguous unless the object being minimi
 | Conceptual prerequisite | A distinction or function follows from the defined activity itself | A logical argument with explicit premises, not an ablation that makes the activity undefined |
 | Conditional operational necessity | A function is needed for specified behavior under specified constraints | A coherent intervention or argument against relevant alternatives |
 | Conditional observational necessity | A distinction is needed to independently answer a defined evaluative question | An identifiability argument and tests of alternative observable records |
-| Implementation necessity | A particular mechanism or representation is necessary | Comparative evidence ruling out relevant equivalent mechanisms within a declared scope |
-| Architectural sufficiency | An implemented arrangement meets specified operational and observational obligations | Independent reference judgments, adequate records, validated measures, and qualification across the claimed conditions |
-| Minimality | No permitted reduction or alternative of lower specified complexity satisfies the criteria | A declared comparison class and cost or cardinality criterion; a much stronger argument than failed deletion tests |
+| Mechanism necessity | A particular means of realizing a constitutional function is necessary | Comparative evidence against relevant equivalent mechanisms within the declared scope |
+| Representation necessity | A particular expressive or structural form is necessary rather than an equivalent form or deterministically recoverable structure | Prospective equivalence criteria, proposer qualification and independent record-fidelity comparisons |
+| Architectural sufficiency | An implemented arrangement meets specified operational, observational and applicable communicative obligations | Independent reference judgments, adequate records, validated measures and qualification across the claimed conditions |
+| Functional minimality | No strictly lesser functional arrangement under the declared ordering satisfies the specified obligations | Independently defined functions, a comparison class, ordering and coherent individual and joint removal or substitution investigations |
+| Protocol sufficiency | A shared constitutional contract satisfies independently specified receiver obligations | Prospectively declared receiver requirements, qualification conditions and conformance tests |
+| Protocol minimality | No strictly weaker contract within the declared comparison class remains sufficient under the specified conditions | An ordering of contracts, sufficiency and conformance criteria, and tests of individual and composed weakening or substitution |
+| Comparative economy | A sufficient realization meets equivalent obligations at lower specified architectural or lifecycle cost | Matched comparisons of sufficient arrangements, accounting for interactions, relocated work and declared resource conditions |
 | Universal irreducibility | No alternative architecture can satisfy the relevant obligations with fewer functions | An argument of generality not established by finite empirical trials |
 
 A normative ten-function compliance minimum is not a finding of universal ten-function necessity. Likewise, an architecture that fails OTTC compliance might still be a scientifically useful comparator, or might satisfy a domain's obligations through different mechanisms.
 
 Even the term function requires discipline. One implementation component can realize several constitutional functions, and several components can jointly realize one. Counting modules, rules, fields, or named invariants does not establish functional cardinality. A compressed representation that preserves every relevant distinction may reduce cost without eliminating a function. Conversely, naming ten functions does not prove they are irreducible or exhaustive.
 
+Functional cardinality, logical strength, representational complexity and comparative economy are distinct. A logically stronger or more explicit interface may be less costly for a stochastic generator to inhabit, a governor to enforce or an investigator to measure. Establish any asserted logical weakening under the same declared premises: a stronger contract entails the weaker contract, but the reverse entailment does not hold. Several logically incomparable minimal contracts may exist. Neither field count nor the number of named invariants determines this ordering, and protocol minimality does not independently establish a uniquely preferable implementation.
+
 We should also distinguish the kernel from the broader architecture. The kernel supplies prescribed functions and meaningful distinctions. The measurement contract supplies the requirements for observation, capture, retention and linkage. The domain supplies legitimate authorities, evidence rules, and obligations. The implementation must actually realize these provisions. The instrument and independent reference judgments must be adequate for the claims made. None of these responsibilities is discharged by naming the others.
+
+For comparison, the full OTTC reference uses all ten invariants and requires an epistemic tag on every proposal. The every-proposal rule in [OTTC 02](OTTC/02_OTTC_RECTANGLE_AXIOMS.txt) and the single-mode schema exception in [OTTC 06](OTTC/06_OTTC_BUILD_OUR_OWN_MACHINE_SOP.txt) leave the compliance status of an untagged single-mode implementation unresolved. Investigate that case separately without assuming the answer to the necessity question.
 
 ### 2.1 A preliminary identifiability argument
 
@@ -168,6 +176,25 @@ The necessity of explicit representation, the appropriate location of that repre
 
 Protocol sufficiency is introduced here as a cross-cutting consideration of the operational and observational obligations of consequential governance, not as a third general research problem, an additional invariant or a demonstration of the universal minimality of the Rectangle.
 
+### 2.3.1 Protocol minimality and constitutional realization
+
+The thin-waist analogy motivates a further question: whether the shared constitutional interface admits a minimally sufficient contract independently of the particular mechanisms through which it is realized. For each investigated constitutional function, distinguish four analytical layers:
+
+| Layer | Object of investigation |
+|---|---|
+| Representation | The form in which consequential information is expressed, structurally conveyed or encoded. |
+| Semantic distinction | The consequential meaning that must remain identifiable under the declared obligations. |
+| Protocol guarantee | The condition upon which authorized participants may rely under declared assumptions. |
+| Enforcement mechanism | The arrangement through which the guarantee is realized, checked or enforced. |
+
+These layers are not necessarily separate components. Distinguish a guarantee from evidence of its satisfaction: successful parsing, an authenticated source, a valid referent identifier or a recorded authorization does not independently establish correct interpretation, legitimate authority, warranted change or faithful realization.
+
+The candidate constitutional interface is bidirectional. Its investigation encompasses consequential incoming stimuli and evidence, proposals, dispositions, commitments, realized consequences, verification, correction, and governed tool requests and returns, including incoming events for which no proposal follows. Model-facing representations, receiver-facing interchange records and authorized records retained for independent measurement need not be identical. Lawful disclosure, operational availability and observation retention remain distinct.
+
+Model-facing representations may vary across substrates, languages and roles. Receiver-facing interchange may employ common schemas or adequately governed versioned mappings. Distinguish deterministic recovery from structure and deterministic translation from additional semantic interpretation; neither syntactic equivalence nor successful translation alone establishes consequential fidelity.
+
+A shared protocol and a richer constitutional reference architecture are compatible possible outcomes. Which distinctions and guarantees belong to the common contract, to governed domain-specific extensions, to retained observation records or to internal realization remains open. No allocation of the ten prescribed invariants among these responsibilities, and no replacement of the current compliance requirements, is established by this investigation (R16).
+
 ### 2.4 Cognitive economy and resource-bounded realizability
 
 The investigation of constitutional minimality must distinguish formal architectural sufficiency from the realizability of constitutional functions within the resource limitations of the intended substrate.
@@ -200,6 +227,10 @@ Specify whether activation is required, permitted or forbidden, including applic
 The comparative investigation must account for resource demands across the entire relevant architecture, including generation, interpretation, adjudication, execution, verification, measurement, translation, correction and recovery.
 
 An alternative may genuinely reduce these demands. It may instead relocate work into another component or computational substrate. Such relocation may itself be advantageous, particularly where deterministic infrastructure can discharge responsibilities otherwise assigned to stochastic cognition.
+
+Investigate whether consequential semantic distinctions produced during ordinary constitutional operation can, where appropriate, be reused across stochastic cognition, governance, execution, independent measurement and communication. Such reuse may reduce repeated interpretation, but shared artifacts may also propagate correlated errors or obscure failures requiring independent validation. Shared semantic production is not independent evidence of correctness.
+
+Account for the whole relevant lifecycle, including work introduced into translators, adapters, secondary interpreters, independent adjudicators and coordination infrastructure; necessary retention, qualification, maintenance, recovery and migration; and constitutional evolution when new legitimate domain responsibilities must be accommodated. Establish compositional adequacy before claiming comparative economy at equivalent adequacy. Resource constraints may themselves determine realizability; record costs and failures of inadequate alternatives without counting them as equivalent successes (R15).
 
 The investigation must distinguish observable resource consumption and behavioral consequences from the underlying cognitive mechanisms that may produce them.
 
@@ -241,7 +272,11 @@ Stage Three economy concerns concentrating stochastic cognition on the responsib
 
 Externalization also changes the generator's epistemic situation. As OTTC 08 explains, independent authoritative boundary records provide an exterior that the generator cannot unilaterally rewrite. This can support independent correction and genuine contradiction where the evidence supplies an appropriate test of a specified hypothesis. Independence of a record does not establish the truth of its source content, and a governance refusal is not necessarily an empirical refutation. Whether the generator responds appropriately to independent feedback remains subject to measurement.
 
-The investigation should examine whether each alternative architecture preserves the semantic interface during migration, reduces or relocates cognitive burden, and remains independently measurable across stages. The measurability obligation applies throughout maturation; the migration of record ownership and measurement machinery does not authorize deferring necessary observation until Stage Three.
+The investigation should examine whether each alternative architecture preserves the necessary semantic distinctions, constitutional guarantees and measurement continuity during migration, and whether it reduces or relocates cognitive burden. Continuity of consequential meaning does not require an unchanged serialization.
+
+The measurability obligation applies throughout maturation. In OTTC's developmental architecture, complete architectural independence of longitudinal measurement at the mutation boundary is a Stage Three objective, requiring the relevant governance, authoritative records and measurement responsibilities to be independently externalized. Earlier stages must preserve the observations and distinctions necessary for that realization; migration does not authorize deferring necessary observation until Stage Three. Neither preliminary observation nor externalization alone establishes that the Measurement Problem has been solved or that the instrument is valid.
+
+Fully independent longitudinal measurement concerns declared observable constructs, not access to the interior of stochastic cognition. Distinctions that are neither directly retained nor independently identifiable with the required fidelity from available evidence remain unmeasurable at any stage. Compare alternative allocations and maturation trajectories where they satisfy equivalent independently specified obligations.
 
 Liftability, cognitive economy and substrate realizability are comparative architectural considerations. They do not establish the necessity of a particular maturation sequence for every conceivable alternative, constitute additional kernel invariants, or demonstrate OTTC's superiority. The current stage-maturation doctrine remains normative for OTTC; alternative maturation trajectories may be examined as research comparators rather than treated as already compliant.
 
@@ -296,6 +331,10 @@ Two working propositions arose:
 
 Both are conditional on the obligations and comparison class under investigation. They are guides for inquiry, not a proof of the Rectangle.
 
+On 19 December 2026, the author's examination of how alternative mechanisms might compose, and the cost of preserving consequential distinctions across governance, cognition and independent measurement, motivated further investigation of OTTC as a possible thin-waist protocol. Author-mediated review involving Claude and multiple ChatGPT instances refined the distinction between representation, semantic distinction, protocol guarantee and enforcement mechanism. Reviewers corrected an initial characterization of the earlier individual explorations: important elements of the protocol and economy inquiries had already emerged in those papers. The exploratory record and its corrections are preserved in the linked review materials.
+
+The resulting questions concern protocol minimality (R16) and compositional and lifecycle economy (R15), alongside the earlier functional and architectural inquiries. The first four individual-invariant explorations retain their conditional arguments, candidate properties, comparators and provenance; reassessment under the revised standard is not a finding of invalidity. These developments are conceptual and methodological, not empirical confirmation of constitutional necessity, implemented efficacy, comparative economy or protocol sufficiency.
+
 ## 4. The tenth invariant as a test case
 
 [OTTC 02](OTTC/02_OTTC_RECTANGLE_AXIOMS.txt) requires every proposal in the OTTC registry to declare one of five canonical epistemic tags, with intake and verification checks. This is the prescribed OTTC mechanism, not a universal claim that every architecture must use those tokens.
@@ -320,6 +359,8 @@ These arguments overlap. The same dependence on evidence distinctions may suppor
 
 Consider a bounded transactional system that records a properly authorized transfer or rejects an unauthorized one. Its ordinary activity need not include predictive hypothesis testing. Yet an investigation of a suspected wrongful rejection might need to distinguish an observed transaction, the source's assertion of authorization, the governor's inference, an investigator's speculative explanation, and a verified correction.
 
+The bounded example isolates an accountability question; a purely deterministic transaction processor may therefore serve as a limiting control or component-level comparator without itself being an in-scope architecture for consequential opaque generative participation. Where stochastic participation is involved, specify its actual evidentiary and domain obligations. Distinguish factual hypothesis testing, assessments of warrant, constitutional permissibility, proposed commitments or actions, and domain-relative narrative confirmation. Not every correction, refusal, permissible action or narrative outcome constitutes empirical refutation. The example does not by itself settle the scope of the Hypothesis Machine classification or the necessity of epistemic typing.
+
 There are at least three questions:
 
 1. Which epistemic distinctions must exist for the specified evaluation?
@@ -336,6 +377,8 @@ Compare a defined single-mode transactional task and a mixed-epistemic longitudi
 
 Hold the reference question constant when comparing records. Record the extent to which an alternative preserves the same function. Test misclassification, source authentication without warrant, admitted versus merely presented evidence, and changes in the world rather than falsity of earlier observations. Test both unnecessary rejection and unwarranted acceptance.
 
+Separate in-scope stochastic alternatives from restricted or deterministic controls. A comparison intended to challenge an in-scope necessity claim must preserve the relevant independently specified governance, measurement and communication obligations and actual stochastic participation; success on a narrower control does not establish complete architectural sufficiency.
+
 A result in which an alternative retains sufficient information without the literal tag weakens a uniqueness claim about representation. A result in which it also eliminates the corresponding function while meeting the defined obligations would be stronger evidence against functional necessity under those conditions. Failure to retain an original declaration is decisive only for questions that require that declaration or an equivalent record, not for every possible evaluation.
 
 ## 5. Applying the same scrutiny to the entire Rectangle
@@ -343,6 +386,8 @@ A result in which an alternative retains sufficient information without the lite
 The tenth invariant was the immediate occasion for this investigation, not an exception to it. The other nine should receive comparable scrutiny.
 
 Use six lenses for each function: operational; observational; epistemological; receiver-meaning; human institutional; and architectural dependency. A lens is a question-generating perspective, not evidence in itself. The institutional column proposes analogues to investigate, not documented historical claims. Each row below is a provisional argument with a potential challenge.
+
+Apply the six investigative lenses across the four analytical layers in Section 2.3.1. The lenses generate questions; the layers identify objects of inquiry. Investigate relevant intersections without requiring a finding at each or counting repeated candidate properties as evidence of independence, exhaustiveness or irreducibility. Machine legibility, protocol sufficiency, and cognitive economy with architectural maturation remain cross-cutting considerations. A named invariant is an initial unit of inquiry, not necessarily one indivisible function or guarantee.
 
 | Invariant | Operational and observational contributions to investigate | Epistemic/receiver distinction | Human institutional analogy to investigate | Alternative or counterexample to test |
 |---|---|---|---|---|
@@ -397,6 +442,10 @@ For each compositional investigation, specify the shared obligation, participati
 
 The dependency register should identify these compositional relationships separately from the functional, informational and observational dependencies already described in Section 5.1. They may be many-to-many relationships involving several operations and shared obligations rather than a simple directed edge between two named invariants.
 
+In addition to the composition of consequential operations and authority arrangements, investigate composition of the constitutional mechanisms and protocol guarantees themselves. An individually adequate substitution may fail in combination if another substitution removes its information, authority, observational or coordination dependencies. Conversely, failure of an isolated substitution against the remaining reference mechanisms does not establish failure of every composition containing it.
+
+Preserve a catalogue of alternative realizations, their stated obligations and conditions, dependencies, classification of adequacy or unresolved questions, and relevant evidence status. Use that catalogue to investigate individual substitutions, composed alternatives and integrated architectures, including implemented comparators where available. Hold the independently specified obligations fixed when substituting or weakening guarantees jointly. Distinguish compositional adequacy from the comparative economy of adequate compositions (R14–R16).
+
 ### 5.2 Candidate communicative functions of the Rectangle
 
 The thin-waist analogy and Receiver-Meaning Axiom suggest that the Rectangle may preserve a vocabulary of consequential knowledge transfer as well as operational and observational distinctions. The following table identifies candidate communicative contributions, not established proofs of necessity. Investigate which recipients need each distinction, whether the distinction must be explicit in a transmitted artifact or shared protocol context, and whether an alternative can preserve it without the prescribed mechanism.
@@ -431,6 +480,8 @@ For a specified function and audit question, start from the four existing interv
 
 A reduced record may mean no declaration, no capture, no retention, or no researcher access. These are different interventions. Withholding a retained record from an evaluator is not the same as removing a model-facing distinction. Changing the latter may alter behavior. Instrumentation must not silently become an additional governor.
 
+Keep proposer-facing operational interventions distinct from interventions on the retained observation record where coherent. If a changed interface alters both, qualify the changed proposer interface independently and report the coupled intervention. Reference-specific interface conformance is a legitimate diagnostic, not a substitute for independently specified cross-architecture outcome measures.
+
 ### 6.1 A common investigation record
 
 Each experiment or argument should declare the following before interpretation:
@@ -452,6 +503,23 @@ Do not retrospectively broaden a function's definition merely because an alterna
 Where subsequent investigation warrants revising a definition, preserve the original formulation, the reason for revision and its implications for previously evaluated alternatives.
 
 The underlying research problem remains the standard against which the proposed constitutional function is evaluated. The function under investigation must not become its own criterion of necessity.
+
+For each candidate constitutional function and interface guarantee, apply the four-layer distinction and the established lenses where relevant. In addition to the existing investigation record, declare the following under prospective comparison criteria:
+
+| Investigation element | Required declaration where applicable |
+|---|---|
+| Obligations and scope | Independently specified domain, measurement and receiver requirements; declared comparison class, resource conditions and ordering used to test minimal sufficiency. |
+| Representation and semantic distinction | Model-facing, receiver-facing and retained observational forms; equivalence conditions, deterministic recovery or translation, interpretation and information loss. |
+| Protocol guarantee | Required property, authorized recipients, trust and authority assumptions, consequences of failure, prospective equivalence and conformance tests. |
+| Enforcement mechanism and evidence | How the guarantee is realized; independently obtainable evidence of its satisfaction; distinguish formally valid declarations from semantic fidelity, lawful authority and realized effects. |
+| Responsibility allocation | Who produces, consumes, independently evaluates, retains and may correct the relevant information; stage allocation and migration conditions. |
+| Qualification | Prospectively specified substrate population, operating languages, procedures, conformance tests, acceptance thresholds and qualification evidence. |
+| Predicate-level liftability | Required inputs, their origin, availability and trustworthiness; what code can decide with those inputs, what judgment remains, and the stage at which the inputs become independently available. A decidable predicate is not necessarily an independently obtainable input. |
+| Interventions and dependencies | What is eliminated, retained, weakened, substituted, combined or relocated at each layer; effects on other mechanisms and guarantees; operational and observational intervention points; genuine absence versus alternative provision. |
+| Adequacy and economy | Matched obligations; individual and compositional sufficiency; shared artifacts, independent validation, correlated errors, relocated work and lifecycle costs. |
+| Epistemic status | Conditional arguments, formal results, candidate counterexamples, actual empirical evidence, unresolved judgments, falsifiers, incompatible conditions and missing or unavailable measurements. |
+
+Classify alternatives against prospectively established equivalence criteria. Classifications may overlap when an intervention changes several responsibilities. Distinguish guarantee satisfaction, proposer competence, lawful adjudication, actual execution and instrument validity. Do not infer liftability or work saved from a count of named rules or reason codes. Conceptual investigations may specify prospective tests and expose unresolved empirical requirements without asserting those tests have been performed. Record relevant information once and reference it where it bears upon several investigative considerations; avoid mechanical repetition.
 
 For constituent-state and compositional comparisons, also declare:
 
@@ -493,7 +561,7 @@ For each constitutional function and alternative mechanism, also examine cogniti
 - Identify externalization seams and test whether the semantic interface, consequential distinctions, lawful authority, recovery routes and measurement continuity survive migration. Include the independence and adequacy of corrective feedback where hypothesis-machine claims are made.
 - Specify observable resource measures and behavioral proxies, their validity and limitations. Do not interpret token counts, trigger traces or constitutional behavior as direct measurements of interior attention or infer mechanism from performance alone.
 
-Compare alternatives at equivalent stages and under matched resource conditions where feasible; separately investigate the costs and capabilities of their maturation trajectories. Report which requirements are met within the specified constraints and which remain unsupported. A less expensive but inadequate architecture is not a demonstration of equivalent sufficiency.
+Compare individual substitutions, composed alternatives and integrated architectures at equivalent stages and under matched resource conditions where feasible; separately investigate the costs and capabilities of their maturation trajectories. For implemented comparators, retain their actual engineering objectives, capabilities and limitations. Include the cost of constitutional evolution, independent validation and work displaced into translation, interpretation or coordination. Report which requirements are met within the specified constraints and which remain unsupported. A less expensive but inadequate architecture is not a demonstration of equivalent sufficiency; report its resource use and failure conditions separately.
 
 The paper's argument register can be used prior to empirical work. An argument that depends on a task definition must be marked as such; a speculative analogy must not be presented as a benchmark result.
 
@@ -516,6 +584,12 @@ Use independent reference judgments to identify required-to-update opportunities
 If an otherwise qualified alternative achieves the defined operational and observational requirements without a particular OTTC mechanism, the claim that the mechanism is uniquely necessary is weakened or refuted for those conditions. If it truly eliminates a function without equivalent provision, conditional functional necessity is challenged. If a record design cannot separate histories that the declared audit question requires distinguishing, its observational adequacy claim fails. If a metric rewards wrongful refusal, misclassifies valid revision, or measures only a convenient proxy, its validity claim fails.
 
 Costs also matter. A design may retain more information but impose unacceptable latency, privacy exposure, storage or operational burdens. A cheaper mechanism with equally adequate independent evaluation challenges the superiority of a more elaborate one. Resource constraints and lawful retention restrictions must be part of the comparison, not excuses for silently changing the question.
+
+A candidate protocol-minimality claim is challenged where a strictly weaker contract preserves the same independently specified obligations and qualification conditions. Failure to preserve necessary distinctions or guarantees, or failure of qualification within the declared scope, challenges the candidate's sufficiency. Distinguish these failures from implementation failure or failure of the measurement instrument. Several incomparable minimally sufficient contracts may remain.
+
+The broad thin-waist hypothesis is challenged where receivers repeatedly require implementation-specific knowledge or shared internal machinery to fulfill common obligations, such that the mandatory shared contract must progressively expand as heterogeneous architectures are introduced. Distinguish expansion driven by genuinely additional domain obligations from expansion caused by avoidable implementation coupling. A failed common schema or a serialization change during maturation does not by itself establish the impossibility of a sufficient shared semantic contract; a narrower shared protocol with a richer reference architecture remains a live outcome.
+
+For example, lawful exercise of authority, independent verification that a disposition belongs to the lawful set, and independent re-derivation of a uniquely prescribed disposition are distinct candidate guarantees. Investigate which receivers require which guarantees without prescribing exclusive authority or uniquely deterministic selection merely to define adequacy. Successful interoperation, weak logical structure or comparative economy does not establish protocol minimality.
 
 Neither unsuccessful alternatives nor repeated favorable trials prove universal minimality. Report exactly which configurations were compared and which obligations were satisfied.
 
@@ -563,6 +637,9 @@ The following are review targets, not authorized replacements. Line numbers refe
 | Q10 | [Mutation Boundary Chapter 6](The%20Mutation%20Boundary%20Problem%20-%20A%20Research%20Agenda%20for%20Stateful%20Opaque%20Generative%20Systems/6%20Provisional%20Constructive%20Responses.md), including line 23; Chapter 9 | Where does the original necessity argument exceed the evidence? Preserve the historical extraction and the independence of the two general problems. |
 | Q11 | [Measurement Problem](The%20Measurement%20Problem%20at%20the%20Mutation%20Boundary.md), Sections 2, 4 and closing falsifiers | How can operational and observational adequacy be investigated without presupposing the constitution or claiming a unique instrument? |
 | Q12 | [Philosophical statement](OTTC%20and%20the%20Governance%20of%20Opaque%20Generative%20Systems.md), [README](README.md), bridging documents and audience renderings | After the substantive investigation, which summaries need alignment? Which already express the distinctions adequately? |
+| Q13 | OTTC 03, thin-waist analogy; OTTC 05, dual readership; OTTC 09, proposal model, measurement contract and externalization seams | Which distinctions and guarantees belong to a minimally sufficient shared bidirectional contract, and which to a particular representation, governed extension, independent observation record or enforcement mechanism? |
+| Q14 | OTTC 01 and 02; OTTC 08, persistence across maturation | How should current ten-function compliance, conditional functional necessity, lawful compositional authority, verifiable versus uniquely re-derivable dispositions, and continuity of guarantees across maturation relate? Which prescriptions, if any, warrant subsequent amendment? |
+| Q15 | OTTC 04 and 10, qualification, architectural claim, metrics, two-surface methods and falsifiers | Preserve the existing architectural efficacy hypothesis while exploring separately challengeable protocol and economy hypotheses. Which outcome measures are architecture-neutral, and which diagnose conformance to a reference interface? |
 
 OTTC 05 and OTTC 08 should also be considered for transfer fidelity, DSL qualification and observational maturation. Neither is presumed defective simply because the new question touches its subject. The present paper does not reopen ChaOS implementation or alter existing requirements. A later proposal to alter normative wording, tests or authority boundaries needs its own review and human authorization.
 
@@ -584,6 +661,10 @@ For each pass retain a review identifier, source commit, reviewer/model identity
 
 A useful research question about the method itself is whether contrasting cognitive lenses and accountable human adjudication improve the identification of defects, alternative mechanisms, or testable questions relative to ordinary single-instance review. The observed conversation suggests such a study, not its outcome. Shared model training, context transfer, human framing, selection of responses and agreement-seeking can confound the comparison.
 
+Preserve the original individual investigations and their provenance when the methodological standard changes. Where practicable, undertake a bounded independent reconstruction using approved pinned sources, the declared research question and the revised investigative method, without supplying the original investigation or reviews disclosing its conclusions. Record the actual context supplied, restrictions on access during reconstruction, and findings already inherited through the shared corpus.
+
+Compare the reconstruction with the original for new distinctions, alternatives, counterexamples, dependencies, conformance conditions, testable questions, losses of relevant arguments and investigative economy. A practical pilot may inform whether to annotate, revise or supersede an earlier paper; it does not independently establish that a methodological change caused observed differences. A fresh comparison under the earlier standard is a further exploratory condition for R08. Account for reviewer context, model-family differences, shared training, framing and stochastic variation. Supersede an earlier study only when an actual reviewed successor is adopted and linked; otherwise preserve its earlier-standard status and revisability.
+
 ### 9.1 Initial question and argument register
 
 | ID | Status at this draft | Candidate question or proposition | Next challenge |
@@ -602,6 +683,46 @@ A useful research question about the method itself is whether contrasting cognit
 | R12 | Open architectural hypothesis | Whether the constitutional functions preserve distinctions necessary for consequential knowledge transfer across heterogeneous and independently governed systems | Compare isolated architectures, shared-schema communication, negotiated cross-domain mappings, partial semantic equivalence and non-translatable concepts; examine fidelity, authority, interoperability, measurement and transferred complexity |
 | R13 | Open architectural and empirical question | Whether constitutional functions and their representations support resource-bounded realizability, cognitive economy and preservation of meaningful generative participation across architectural maturation | Compare matched stage-specific role allocations, explicit and reconstructed distinctions, consultation and trigger policies, migration seams, proposer competence, independent enforcement and measurement continuity; examine observable cumulative costs, omissions and responsiveness without equating behavioral proxies with interior attention |
 | R14 | Open architectural and empirical question | Whether adequate constituent-state observation and compositional realization can preserve governance, independent evaluation and conditional consequences where effective state masks activity or independently admissible operations interact | Compare B4–B5 matched histories and authority or coordination arrangements; predeclare functional equivalence and dependency scopes; examine constituent lineage, composition rules, masked activity, shared obligations, intermediate exposure, omissions, lawful recovery and resource costs |
+
+The following two register items are presented in expanded form because their investigative conditions are part of the questions.
+
+#### R15 — Open architectural and empirical question
+
+**Compositional and lifecycle economy of constitutional realization**
+
+Whether, and under what conditions, constitutional mechanisms, individually and in combination, can economically produce, preserve, transfer and, where appropriate, reuse consequential semantic distinctions across stochastic cognition, governance, execution, independent measurement and communication while satisfying applicable obligations throughout architectural maturation and enabling fully independent longitudinal measurement at the mature, externalized governance boundary.
+
+**Next challenge**
+
+Compare individual substitutions, composed alternatives and integrated architectures, including implemented architectural comparators, under independently specified equivalent domain obligations, measurement questions, protocol requirements, deployment conditions and resource constraints.
+
+Examine eliminated and relocated work, shared semantic artifacts, independent validation, correlated errors, repeated interpretation, information loss, interaction costs, coordination, retention, recovery, maintenance and migration.
+
+Distinguish functional necessity, mechanism necessity, architectural sufficiency and comparative economy. Neither economic advantage nor successful substitution independently establishes constitutional minimality.
+
+**Interpretive note:** Fully independent longitudinal measurement and the limits of identifiability are understood as specified in Section 2.4.1. Lifecycle comparisons include displaced work and constitutional evolution, including accommodation of new domain responsibilities, under the equivalent-adequacy conditions in Section 2.4.
+
+#### R16 — Open architectural and empirical question
+
+**Protocol minimality of the constitutional interface**
+
+Whether, and under what conditions, a bidirectional constitutional interface can be specified through a minimally sufficient family of consequential event types, semantic distinctions and protocol guarantees that satisfies independently declared operational, observational and communicative obligations; permits reliable qualification and consequential participation across a prospectively specified population of stochastic generators, languages and stages of maturation, including alternative allocations of governance and measurement responsibilities that satisfy equivalent obligations; and supports independent longitudinal measurement at the mature, externalized governance boundary.
+
+Investigate whether a uniquely weakest sufficient contract exists within the declared comparison class, or whether several logically incomparable minimal contracts remain.
+
+**Next challenge**
+
+Distinguish representation, semantic distinction, protocol guarantee and enforcement mechanism, each with its own prospective equivalence and conformance criteria, and distinguish a guarantee from evidence that it was satisfied.
+
+For each candidate guarantee, prospectively specify the obligation it serves; its producer, receivers and independent evaluators; where responsibility for it resides at each stage; its trust assumptions and the consequence when a participant fails to deliver it; its conformance test; and the qualification evidence required. Declare the substrate population, qualification procedures and acceptance thresholds before evaluation.
+
+Distinguish substrate-conditioned model-facing forms from receiver-facing interchange records, and deterministic, versioned translation from translation that requires interpretation.
+
+Compare stronger and weaker guarantees, alternative authority arrangements, explicit declarations and deterministically recoverable structure, and minimal versus redundant model-facing markers. Test the weakening and substitution of guarantees both individually and in composition, without reducing the independently specified obligations against which alternatives are evaluated.
+
+Distinguish interventions on retained records from interventions on the proposer-facing interface. Examine operational and observational adequacy in both directions of the boundary, including independent correction, measurement validity, compositional dependencies and architectural maturation.
+
+Neither field count, logical weakness nor cognitive economy alone establishes protocol minimality. Classify alternatives as different representations, implementations or protocols only against prospectively defined equivalence criteria. Where several minimal contracts remain, their comparative economy is investigated under R15.
 
 This register is an initial map, not a closed taxonomy. New questions may be added, arguments divided, and prior interpretations rejected. Status changes should state their basis. No item is an empirical result in this working draft.
 
@@ -630,4 +751,5 @@ The primary sources are the pinned corpus and its recent amendment history, link
 - [The Recursive Constitution](BRIDGING_DOCUMENTS/07%20The%20Recursive%20Constitution.md).
 - [PR #39](https://github.com/Mastenship/On-The-Top-Constraint-ChaOS/pull/39), [PR #40](https://github.com/Mastenship/On-The-Top-Constraint-ChaOS/pull/40), and [PR #41](https://github.com/Mastenship/On-The-Top-Constraint-ChaOS/pull/41).
 - Author-mediated discussions with Claude, a relatively fresh ChatGPT conversation, and an established ChatGPT conversation, 13 December 2026. These are the provenance of the exploratory sequence in Section 3; no complete public transcript or independent analysis of those conversations is claimed.
+- Methodological extension of 19 December 2026, based on [2055bfd](https://github.com/Mastenship/On-The-Top-Constraint-ChaOS/tree/2055bfd80492221871f200ff627629858ee07588), the [thin-waist review record](https://claude.ai/artifact/JMpJw3XoDLWFgXt68Zxsex#eb4e2d84-2ba6) and [revised decision brief and correction note](https://claude.ai/artifact/GcACeQijvWpbyJXRien2Mo#3d57e926-a461). Author-mediated comparative review developed the proposed R15/R16 methodology. The correction note supersedes conflicting earlier reviewer statements in the brief. These records are provenance of the conceptual and methodological inquiry, not independent empirical validation. The author approved the methodological extension on 19 December 2026 (Revision 4).
 

@@ -46,6 +46,14 @@ This is not a literal equivalence:
 
 Use this analogy only as an orientation aid, not as a safety claim.
 
+[KEEP: Research status — 19 December 2026]
+The Constitutional Minimality Question investigates a candidate shared
+bidirectional constitutional protocol under R16 and the lifecycle economy
+of its realization under R15. These are open research questions, not
+established architectural properties or changes to OTTC compliance.
+The thin-waist analogy is not itself proof of sufficiency, minimality,
+or safety.
+
 === SECTION_BREAK ===
 
 === SECTION: ASSAY_DOCTRINE_AND_ENGINEERING_SEQUENCE ===

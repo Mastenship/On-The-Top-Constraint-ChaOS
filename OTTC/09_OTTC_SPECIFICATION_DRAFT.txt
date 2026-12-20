@@ -20,6 +20,14 @@ INTENT:
 - Identify clean seams for Stage 2/3 externalization.
 - Serve as the target specification when lifting governance out of a Stage 1 square.
 
+RESEARCH_SCOPE:
+This draft specifies current OTTC compliance and its externalization seams.
+The Constitutional Minimality Question investigates whether the applicable
+obligations can be satisfied by alternative functions, guarantees, semantic
+representations or mechanisms. A candidate common interface is not adopted
+by this specification; conformance to a proposed interface is not proof
+of complete OTTC compliance, lawful consequence or validated measurement.
+
 === SECTION_BREAK ===
 
 === SECTION: SYSTEM_SCOPE ===
@@ -517,6 +525,17 @@ Stage 1 discovers viable semantic tokens and lawful movements without claiming d
 
 VALIDATION_RULE:
 The measurement contract makes longitudinal studies possible but does not validate their metrics. Use independent reference judgments, matched scenarios, calibration, and replay before making comparative empirical claims. OTTC/10_OTTC_TESTABLE_HYPOTHESIS.txt owns the test protocol; this section owns measurement-interface semantics.
+
+COMPARATIVE_SCOPE:
+This contract describes OTTC's retained measurement interface. Its required
+information is not a mandate to transmit all fields to every operational
+receiver. Retain equivalent information already present in governed
+structure per REQUIRED_LINKABLE_INFORMATION and RECORD_INTEGRITY. A receiver
+contract, model-facing realization and authorized observational record may
+overlap without being identical. No scope note relaxes original proposal
+declarations, record integrity, applicable observation coverage or the
+authority required for collection and disclosure. R15/R16 investigate
+alternative realizations and minimum shared guarantees separately.
 
 === SECTION_BREAK ===
 

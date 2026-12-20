@@ -90,6 +90,8 @@ A different question arises when the objective is **independently replayable, cl
 
 The general requirement is a retained representation that makes consequential epistemic distinctions externally inspectable. OTTC instantiates this through a closed EPISTEMIC_TAG vocabulary at its proposal boundary. Other systems might use typed claim graphs, evidence-status relations, or structured assertion records. The representation need not share literal tokens, but the observer must be able to determine the relevant distinctions from records created at the time.
 
+An independently determinable distinction already encoded in contemporaneous structure may satisfy a specified observational requirement without repeating it in a named field. Distinguish deterministic recovery under versioned semantic rules from a new interpretation supplied by a model, reviewer or receiving authority. If the variable is the generator's actual declared standing, a later classification is not that declaration. The observational equivalence of alternative records must be evaluated against the measurement question, not inferred from their ability to support the same final state.
+
 This is an accountability requirement, not a claim that the observer has access to the model's complete private reasoning. A declared inference may have resulted from hidden heuristics, retrieval effects, or misleading context. Its declaration is an observable artifact, not a guaranteed causal account of its production.
 
 Four features must also remain distinct: the generator's declared epistemic posture, the provenance of supporting material, the authority to disclose or admit that material, and the material's evidentiary warrant. A correctly authenticated tool return can be irrelevant or false. A supported inference is not necessarily a direct perception. A committed institutional fact is not immune to subsequent correction.
@@ -129,6 +131,8 @@ A longitudinal instrument should preserve these as distinct linkable events when
 The same caution applies to cross-agent and cross-domain communication. A receiving model may inherit assumptions from material passed by another agent or institution. A reliable record can show what was disclosed, translated, and admitted, but determining why a later inference changed may require interventions that hold the substantive information fixed while varying source, framing, translation, or admission policy.
 
 The methodological implication is that the experiment must record **exposure conditions** as well as **boundary outcomes**. Neither alone is sufficient for every causal question.
+
+The information required to execute an authorized handoff and the evidence needed to measure its effects need not coincide. Preserve the relevant distinction between what was sent, what was received under the applicable authority, what was exposed to generation, what was admitted or excluded, and what was subsequently proposed or realized. A receiving architecture's correct use of an interchange record does not by itself establish that all decision-relevant exposures or omitted responses are observable. Investigate such cases under declared reconciliation opportunities and applicable domain requirements, with authorized access and explicit coverage limits.
 
 ## 6. Longitudinal Constructs and Candidate Measures
 
@@ -197,6 +201,8 @@ These are functional descriptions, not a ranking. The experiment should record t
 
 Where possible, use crossed or staged interventions: the same generator under multiple boundary arrangements, and multiple generators under comparable boundary functions. This will not eliminate every confound—different interfaces can change model behavior—but it makes the source of differences more interpretable.
 
+The four families are a starting comparison, not an exhaustive partition of sufficient architectures. Include implemented alternatives within their actual design scope, individual substitutions, composed substitutes and integrated realizations. Declare equivalent governance, measurement and communication obligations independently of the candidates and record the deployment conditions, available authority, observational limitations and resource constraints. An alternative that meets a different, narrower objective is not automatically equivalent; a stronger implementation of a reference-specific diagnostic is not automatically a better realization of the common objective. The investigation of compositional and lifecycle economy (R15) and minimally sufficient bidirectional protocols (R16) is maintained in [The Constitutional Minimality Question](The%20Constitutional%20Minimality%20Question.md).
+
 ### 7.3 Construct matched scenario histories
 
 Scenario batteries should contain opportunities for both lawful and unlawful mutation. They should include ambiguous evidence, unsupported certainty, legitimate required updates, conflicting claims, delayed counterevidence, changed external conditions, and tool interactions whose results differ from the original expectation.
@@ -212,6 +218,8 @@ For comparison, define a **research-level event ontology** that maps each archit
 Do not force a competing architecture to emit OTTC's literal EPISTEMIC_TAG field merely to earn a score. If it offers an equivalent explicit claim taxonomy, evaluate whether the original declaration can be independently reconstructed with comparable fidelity. If it lacks a contemporaneous equivalent, mark the claim-role history as unobservable rather than inventing a status from later prose.
 
 Preserve the native logs alongside any normalized comparison table. Cross-system translation may discard meaning; that risk must remain visible. Independent reviewers should inspect representative cases for translation fidelity.
+
+The common research-level event ontology is not necessarily the model-facing protocol or the minimum authorized receiver-facing contract. An investigator may need additional evidence of failed, suppressed or unperformed actions, source and authority conditions, or supplied context that an operational receiver is not authorized or does not need to consume. Use shared artifacts where they actually preserve the required distinctions and linkages; distinguish reusable observation from independent validation of the claims made through it. Record missing mappings, interpretation burden and correlated errors rather than treating successful normalization as equivalent evidence.
 
 ### 7.5 Predefine outcomes and estimation
 
@@ -252,6 +260,8 @@ Experimental reconstruction requires an appropriate combination of these informa
 The necessary records may include versioned ontology and transition rules, initial state, ordered supplied context, external stimuli, source and admission conditions, observable generative artifacts, substrate configuration, governance outcomes, and resulting state.
 
 These are functional information requirements rather than a prescription for a particular software architecture.
+
+Independent longitudinal measurement requires the relevant authority and source-of-record observations to be controlled independently of the generator being evaluated. In OTTC's staged proposal this complete measurement objective belongs to the mature externalized governance boundary; earlier stages may provide valuable partial observations and independently supplied evidence without establishing the entire history independently. Capture necessary distinctions before disposal, including during discovery and migration. Maturation cannot recover a historical declaration or exposure that was never recorded. Equivalent alternative architectures may realize these independence conditions through a different developmental trajectory. Independence, reconstruction coverage, evidentiary warrant and construct validity remain separate matters to establish.
 
 Complete reconstruction of the supplied context must not be confused with complete reconstruction of the generator's private computational state. Where important conditions cannot be reproduced, the resulting experiments must be interpreted within those limitations.
 
@@ -295,6 +305,8 @@ Federation introduces additional problems. Separate domains may apply different 
 
 The cost of observation also matters. Retaining event histories consumes storage and computation. Versioned schemas, independent verification, source authorization, and human adjudication impose latency and labor. These costs should be measured alongside avoided failure and recovery costs. A more elaborate governor may be cheaper overall by preventing costly mistakes, or more expensive without material benefit; neither outcome follows from constitutional theory alone.
 
+Compare the cost of supplying independently defined observations jointly with governance, communication and execution. Shared semantic artifacts may avoid repeated production or interpretation, but additional validation may be required when the same error can propagate across their uses. Distinguish work eliminated from work relocated into adapters, inference, adjudication, lawful retention, access control, coordination, recovery or migration. Compare equivalent adequacy under the applicable obligations before claiming an economic advantage; report less costly inadequate alternatives as such. A richer record may also support additional legitimate questions, so a comparison must distinguish expansion of research obligations from avoidable duplication of the same evidence.
+
 High-integrity records may also contain confidential, privileged, or sensitive information. A researcher's desire for completeness is not independent authority to retain or disclose everything. Governance of the measurement system includes collection minimization, access controls, audit scope, retention periods, and lawful disclosure. Where privacy constraints prevent full reconstruction, report the resulting limits on inference.
 
 A further methodological danger is *measurement capture*. An organization might optimize the quantities easiest to count—few rejected proposals, little state movement, high formal audit coverage—rather than the substantive goals they were intended to approximate. External validation, multiple measures, and adversarial tests are needed to avoid mistaking favorable indicators for adequate governance.
@@ -305,7 +317,7 @@ The measurement problem should not be turned into an argument that its preferred
 
 Several distinct claims are open to challenge.
 
-**Observational adequacy claims** fail if records advertised as sufficient cannot support independent reconstruction of the relevant events, or if a cheaper alternative preserves equally reliable information. The need for an observable property follows from the defined audit question; the superiority of a particular recording architecture does not.
+**Observational adequacy claims** fail if records advertised as sufficient cannot support independent reconstruction or identification of the relevant events and properties under the stated conditions. An equally reliable but cheaper alternative challenges an asserted necessity, uniqueness or comparative economy of the original recording arrangement; it does not by itself falsify that arrangement's observational adequacy. The relevant observable distinction follows from the defined audit question and applicable obligations, not from the choice of record format.
 
 **Metric validity claims** fail if a measure does not distinguish its proposed construct from confounding alternatives. A drift metric that labels lawful development as deterioration, or rewards wrongful refusal as stability, lacks the validity claimed for it. An epistemic attribution score based entirely on reconstructed statuses may not measure contemporaneous declarations.
 

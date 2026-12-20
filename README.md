@@ -154,7 +154,7 @@ These are OTTC's **ten prescribed kernel invariants**. The first nine specify th
 1. **Canonical Address Space** — One canonical way to refer to any state element. No synonyms at the write surface.
 2. **Propose-Commit Separation** — All mutation is expressed as proposals first; persistent state changes only at commit boundaries.
 3. **Single-Writer Persistent State** — Exactly one authority writes persistent state per cycle.
-4. **Explicit Update Operations** — State changes through a finite, named set of operations (SET, TRANSITION, ADD_MODIFIER, REMOVE_MODIFIER, CAP, VETO).
+4. **Explicit Update Operations** — State changes through a finite, explicitly declared, domain-authorized operation vocabulary. SET, TRANSITION, ADD_MODIFIER, REMOVE_MODIFIER, CAP and VETO constitute the ChaOS reference vocabulary, not a universally prescribed enumeration.
 5. **Hard State vs. Soft Modifiers** — Durable baseline state is distinguished from transient overlays. Short-lived context does not rewrite identity.
 6. **Step Limits and Override Triggers** — Hard-state changes are bounded per cycle. Breaking bounds requires explicit, named override triggers with proof.
 7. **Deterministic Conflict Resolution** — When proposals conflict, resolution follows deterministic policy (precedence + tie-breakers).
@@ -182,6 +182,9 @@ These ten requirements define the proposed **rectangle**; a domain-specific impl
 ### Key Properties
 
 - **Hypothesis Machine (kernel typing; empirical operation to test)** — Invariant 10 makes proposals' epistemic standing explicit so predictions, supporting evidence, refutations, and corrections can be traced without silently promoting speculation to fact. A functioning hypothesis machine additionally needs **actual predictions, independent tests capable of contradiction, truthful evidence handling, and updates responsive to results**. The tags and audit interfaces are necessary to the proposed account; they are not sufficient to produce a real falsification cycle merely by being present.
+
+  In ChaOS's DPF scheme, `RESOLVED_NEGATIVE` denotes a settled contradictory outcome, whereas the local enum `FALSIFIED` denotes abandonment without decisive resolution, not an independently demonstrated empirical refutation. A recorded status alone proves neither the truth of an assertion nor the validity of an independent measurement.
+
 - **Qualification Assay doctrine** — Mandatory fresh, minimally conditioned, **blind pre-build** model-role probes of Canonical Address Obedience (CAA), Write-Surface Discipline (WSD), Epistemic POV Integrity (EPI), and Audit Non-Theater (ANT). They inform GO/NO-GO and authority assignment before architecture design. Blind here does not guarantee that a model cannot infer evaluation; post-build regression and longitudinal tests are distinct instruments, not substitute qualification results.
 - **Substrate physics** — An engineering vocabulary of **mass**, **fields**, and **perceived slopes** for substrate-relative conditioning. **Anti-mass** names the *intended* suppression of competing forms by local prohibition, not a guaranteed effect: naming a forbidden alias might suppress, prime, or leave it unchanged. These are design hypotheses to measure per model, language, and context, not claims that the physics metaphor directly measures neural mechanisms.
 - **Semantic Abacus** — Canonical semantic tokens are the model-facing beads: the generator interprets and proposes, governance adjudicates consequential movement, and an independent downstream instrument encodes and compares the retained event history.
@@ -215,6 +218,8 @@ These comparisons must distinguish removal of a function from removal of its nam
 An unavailable measurement is UNMEASURABLE, not evidence of zero failures. An incoherent experimental condition is not empirical confirmation of necessity.
 
 The purpose of this methodology is to expose the constitutional functions to more discriminating investigation, not to establish minimality by definition. Alternative architectures, equivalent representations, and contrary empirical findings remain legitimate challenges to OTTC's architectural claims.
+
+[The Constitutional Minimality Question](The%20Constitutional%20Minimality%20Question.md) extends this inquiry to compositional and lifecycle economy (R15) and the minimality of a candidate shared bidirectional constitutional protocol (R16). The investigations distinguish functional necessity, mechanism necessity, protocol guarantees, representation, enforcement and comparative economy; they do not establish universal minimality or the superiority of a particular realization. The ten prescribed invariants remain the current OTTC compliance requirements. ChaOS is a reference architecture for comparison, not a design every alternative must reproduce.
 
 ---
 
@@ -258,10 +263,12 @@ ChaOS has **15 character-cognition priorities**, followed by three governance pr
 14. Decision synthesis
 15. **Communication processing**
 16. **STATE_GOVERNANCE_AND_COMMIT — primary pass:** validate and commit authorized ordinary proposals; emit primary audit and trace
-17. **COT_UPDATE_VERIFICATION:** independently check the primary commit and propose bounded governance corrections when warranted; it **does not write persistent state**
+17. **COT_UPDATE_VERIFICATION:** perform a role-separated check of the primary commit and propose bounded governance corrections when warranted; it **does not write persistent state**
 18. **STATE_GOVERNANCE_AND_COMMIT — post-verification pass:** the **same writer** adjudicates restricted verifier-originated governance-runtime proposals; emit post-verification audit and trace
 
 The scratchpad resets after priority 18. The restricted second governance invocation is not a second writer; it preserves the single-writer boundary while allowing verified recovery and correction through accountable proposals.
+
+Stage 1 does not have an independent post-priority-18 verifier. The terminal trace is volatile; the in-model reset remains in force. Where an independent evaluation needs it, authorized capture must occur before disposal (OTTC 09). Capturing evidence is not the same as independently adjudicating the terminal action or achieving mature Stage 3 measurement independence.
 
 
 ### Psychological Grounding
@@ -311,7 +318,7 @@ Honest scope is what separates a framework from a promise.
 - **Not a replacement for software** — For high-stakes decisions, deterministic validators, policy gates, and external enforcement are required, not optional. The in-model layer is the proposal layer; the deterministic layer is where consequential action happens.
 - **Not a substitute for oversight** — Audit artifacts can be performative unless cross-checked. OTTC creates the record. Humans and deterministic validators have to read it.
 - **Not a guarantee of measurability** — Constitutional compliance, complete-looking audits, and deterministic numerical encoding do not establish observational adequacy or metric validity. The retained history, independent reference standards, and measurement procedures must themselves be evaluated.
-- **Not empirically settled or proven minimal** — OTTC prescribes ten candidate kernel functions, and argues why epistemic typing is needed for mixed-epistemic, hypothesis-testing state. [OTTC 10](OTTC/10_OTTC_TESTABLE_HYPOTHESIS.txt) labels minimality **ARGUED, NOT YET CONFIRMED** pending ablation. The framework also lacks the comprehensive running-system comparisons needed to establish its strongest performance claims.
+- **Not empirically settled or proven minimal** — OTTC prescribes ten kernel invariants and argues for their functions, including epistemic typing in mixed-epistemic, hypothesis-testing state. [OTTC 10](OTTC/10_OTTC_TESTABLE_HYPOTHESIS.txt) labels minimality **ARGUED, NOT YET CONFIRMED**. [The Constitutional Minimality Question](The%20Constitutional%20Minimality%20Question.md) investigates alternative functions and realizations, their compositions, candidate protocol sufficiency, and lifecycle economy; finite failed ablations cannot prove universal minimality. The framework also lacks the comprehensive running-system comparisons needed to establish its strongest performance claims.
 
 ---
 
