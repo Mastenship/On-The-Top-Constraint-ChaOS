@@ -25,6 +25,15 @@ This log distinguishes discussion directions, source requirements and proposed c
 | D11 | CORPUS-ESTABLISHED | ChaOS [026](../CHARACTER_OPERATING_SYSTEM/026_COT_SPATIAL_EMBODIMENT_PROCESSING.txt) explicitly consumes external MAP_DATA, scene geometry, narrative input and relevant character state. The Map Generator's established design separates the pre-authored static map, approved runtime changes, character-dependent sensory slicing and the DM-facing view. See [Map Generator notebook](https://github.com/Mastenship/Map-Generator/blob/68ebfb9053eca72c6b0c10f3a5f4ac0e963d9e78/DESIGN_NOTES/World_Generator_Rebuild_Design_Notebook.md#L57-L65), [consumer and perceptual slicing](https://github.com/Mastenship/Map-Generator/blob/68ebfb9053eca72c6b0c10f3a5f4ac0e963d9e78/DESIGN_NOTES/World_Generator_Rebuild_Design_Notebook.md#L180-L240) and [DM interface priority](https://github.com/Mastenship/Map-Generator/blob/68ebfb9053eca72c6b0c10f3a5f4ac0e963d9e78/DESIGN_NOTES/World_Generator_Rebuild_Design_Notebook.md#L308-L333). |
 | D12 | ASSISTANT PROPOSAL | Keep deterministic governor development moving with controlled scene inputs and hand-authored proposal fixtures while the map work proceeds. A small common reference environment could later exercise map authoring, parser behavior and ChaOS without waiting for a complete world simulation. This is a proposed test strategy; it does not narrow the map generator's authoring scope. |
 
+## 2026-12-22 — Automated dynamic maps and project sequencing
+
+| ID | Status | Item |
+| --- | --- | --- |
+| D13 | USER-ESTABLISHED | Automate DM-facing map presentation and character position tracking where feasible. Generating lengthy SVG grids/overlays and manually tracking the character's location have been recurring obstacles. The final UI technology is open. |
+| D14 | USER-ESTABLISHED | The DM must be able to change the map during play and let the passage of time alter its current state. A maintained inn may have its moved furnishings returned by ordinary staff activity after a visit; in a deserted farmhouse the same displaced chair remains where it was left absent an actual intervening cause. Preserve the distinction between the authored map, realized environmental change, and the character's beliefs or memories about the place. |
+| D15 | ASSISTANT PROPOSAL | Render from the map's data with deterministic grid drawing and position tracking. Model DM-authorized environmental activity through time-aware updates to the runtime overlay, using lazy resolution where appropriate (compare [Bridging Document 03](../BRIDGING_DOCUMENTS/03%20Federated%20Governance%20and%20the%20Multi-Disciplinary%20Cognitive%20Substrate.md)). The exact maintenance rules, rendering stack, activity sources and temporal resolution remain open; elapsed time alone does not establish a restoration event. |
+| D16 | USER-ESTABLISHED | Prioritize getting the Map Generator working in its own collaboration session before beginning Stage Three ChaOS implementation. This supersedes the immediate scheduling suggestion in D12; the controlled governor experiment remains a candidate for when ChaOS work resumes. |
+
 ## Open questions
 
 | ID | Topic | Question |
@@ -38,6 +47,7 @@ This log distinguishes discussion directions, source requirements and proposed c
 | Q07 | Deployment economics | What model/API, expected number of cycles, context size, inference budget and latency target are appropriate? No pricing or model selection has been established in this project. |
 | Q08 | Empirical claims | Which comparisons would establish local conformance, independent measurement adequacy and meaningful migration gains? What remains a research question under OTTC 10 and the minimality investigation? |
 | Q09 | Spatial ingress | What data contract will join the static map/runtime overlay, observer-specific perception and ChaOS MAP_DATA? How will the DM's renderer and the parser refer to the same world geometry and object identities while maintaining authorized visibility? See the [working grid reference](https://github.com/Mastenship/Map-Generator/blob/68ebfb9053eca72c6b0c10f3a5f4ac0e963d9e78/DESIGN_NOTES/GRID_COORDINATES_AND_MAP_READING_WORKING_REFERENCE.md). |
+| Q10 | World runtime | How will DM edits, approved world events, elapsed time, maintenance activity and persistent displacements be represented so revisiting a place yields the appropriate current map? The Map Generator workstream owns discovery of these mechanisms and their DM-facing interface. |
 
 ## Recording subsequent decisions
 
