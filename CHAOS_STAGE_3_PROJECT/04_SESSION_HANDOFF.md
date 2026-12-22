@@ -1,6 +1,6 @@
 # Session Handoff
 
-**Last updated:** 2026-12-21  
+**Last updated:** 2026-12-22  
 **Phase:** Project initialization / pre-implementation  
 **Canonical reference:** `978208c41c7b3d1a3ee24c299bc21386484fdf17`
 
@@ -30,3 +30,13 @@ For each material session, append the date and scope, the source revision, chang
 ### 2026-12-21 — Initialization
 
 Created this documentation set to provide shared continuity for future collaborators. No existing canonical or WIP modules were changed. No implementation work or empirical qualification was performed.
+
+### 2026-12-22 — Parallel Map Generator workstream
+
+The architect identified supplying the Spatial COT as a significant concern and will work on the [Map Generator](https://github.com/Mastenship/Map-Generator) in a separate collaboration session. Source review of that repository at revision `68ebfb9053eca72c6b0c10f3a5f4ac0e963d9e78` found a historical LLM passthrough generator, revised draft COT sequences, a textual Black Mesa Facility reference map, grid-generation tools and design notes. A finished gameplay parser/DM viewer was not found in that repository.
+
+Relevant existing decisions are recorded in the [World Generator design notebook](https://github.com/Mastenship/Map-Generator/blob/68ebfb9053eca72c6b0c10f3a5f4ac0e963d9e78/DESIGN_NOTES/World_Generator_Rebuild_Design_Notebook.md#L180-L240). It distinguishes the richer authoritative static map from approved changes during play and the observer-specific perceptual slice. [DM-facing visualization](https://github.com/Mastenship/Map-Generator/blob/68ebfb9053eca72c6b0c10f3a5f4ac0e963d9e78/DESIGN_NOTES/World_Generator_Rebuild_Design_Notebook.md#L308-L333) is the architect's stated major difficulty. The separate [grid convention reference](https://github.com/Mastenship/Map-Generator/blob/68ebfb9053eca72c6b0c10f3a5f4ac0e963d9e78/DESIGN_NOTES/GRID_COORDINATES_AND_MAP_READING_WORKING_REFERENCE.md) records working coordinate conventions. The [ChaOS inventory design notes](../CHARACTER_OPERATING_SYSTEM_WIP_NOTES/02_INVENTORY_DISCOVERY.md#9-external-map-parser-and-mechanical-item-definitions--new-discussion-2026-10-16) also identify parser-facing physical properties and observer-dependent disclosure.
+
+Keep the two efforts distinct. ChaOS's Spatial COT (026) consumes MAP_DATA as an external input and translates accessible environmental information into impulses and proposed effects. It does not require a full WorldState implementation. Preserve the perceptual detail that supports character interpretation and the DM's authority over external facts and action resolution. The map work concerns authored geography, world/play overlays, parsing and human-readable representation; the ChaOS effort concerns character-state cognition and governance. Any shared parser/receiver contract remains open.
+
+The architect clarified that map authoring can use the existing interactive LLM environment; the ongoing inference budget concern is running ChaOS through the API. The proposed first governor exercise still stands. Use controlled, character-available scene description and proposal fixtures when appropriate. No implementation or measurement was performed in this discussion, and no Map Generator files were changed. See D09–D12 and Q09 in the decision log.

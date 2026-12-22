@@ -16,6 +16,15 @@ This log distinguishes discussion directions, source requirements and proposed c
 | D07 | ASSISTANT PROPOSAL | Start with the Priority 15/16 seam and a hand-authored proposal fixture for a single externally governed mutation. Relational trust is an initial candidate. |
 | D08 | ASSISTANT PROPOSAL | Preserve existing canonical and Stage One WIP directories while working separately in this project. Maintain source-linked, dated handoffs and clearly label proposed versus established choices. |
 
+## 2026-12-22 — Spatial input and parallel map work
+
+| ID | Status | Item |
+| --- | --- | --- |
+| D09 | USER-ESTABLISHED | Develop the Map Generator in a separate collaboration session. The human DM's ability to see, inspect and work with the generated map is the primary difficulty identified by the architect. Generating rich map content for LLM and parser use is already familiar work. |
+| D10 | USER-ESTABLISHED | Interactive map authoring is intended to use the existing LLM environment. The recurring incremental inference expense of concern is API use during ChaOS gameplay. No particular API provider or price has been selected. |
+| D11 | CORPUS-ESTABLISHED | ChaOS [026](../CHARACTER_OPERATING_SYSTEM/026_COT_SPATIAL_EMBODIMENT_PROCESSING.txt) explicitly consumes external MAP_DATA, scene geometry, narrative input and relevant character state. The Map Generator's established design separates the pre-authored static map, approved runtime changes, character-dependent sensory slicing and the DM-facing view. See [Map Generator notebook](https://github.com/Mastenship/Map-Generator/blob/68ebfb9053eca72c6b0c10f3a5f4ac0e963d9e78/DESIGN_NOTES/World_Generator_Rebuild_Design_Notebook.md#L57-L65), [consumer and perceptual slicing](https://github.com/Mastenship/Map-Generator/blob/68ebfb9053eca72c6b0c10f3a5f4ac0e963d9e78/DESIGN_NOTES/World_Generator_Rebuild_Design_Notebook.md#L180-L240) and [DM interface priority](https://github.com/Mastenship/Map-Generator/blob/68ebfb9053eca72c6b0c10f3a5f4ac0e963d9e78/DESIGN_NOTES/World_Generator_Rebuild_Design_Notebook.md#L308-L333). |
+| D12 | ASSISTANT PROPOSAL | Keep deterministic governor development moving with controlled scene inputs and hand-authored proposal fixtures while the map work proceeds. A small common reference environment could later exercise map authoring, parser behavior and ChaOS without waiting for a complete world simulation. This is a proposed test strategy; it does not narrow the map generator's authoring scope. |
+
 ## Open questions
 
 | ID | Topic | Question |
@@ -28,6 +37,7 @@ This log distinguishes discussion directions, source requirements and proposed c
 | Q06 | Audit effects | Which administrative state changes have their own lineage? For example, 006's STEP_10B allows a previously recorded deferred cue to close after evidence invalidation even without a new ordinary proposal. Reconcile its administrative lineage with 004's general write contract and 042's verification checks before implementing that case. |
 | Q07 | Deployment economics | What model/API, expected number of cycles, context size, inference budget and latency target are appropriate? No pricing or model selection has been established in this project. |
 | Q08 | Empirical claims | Which comparisons would establish local conformance, independent measurement adequacy and meaningful migration gains? What remains a research question under OTTC 10 and the minimality investigation? |
+| Q09 | Spatial ingress | What data contract will join the static map/runtime overlay, observer-specific perception and ChaOS MAP_DATA? How will the DM's renderer and the parser refer to the same world geometry and object identities while maintaining authorized visibility? See the [working grid reference](https://github.com/Mastenship/Map-Generator/blob/68ebfb9053eca72c6b0c10f3a5f4ac0e963d9e78/DESIGN_NOTES/GRID_COORDINATES_AND_MAP_READING_WORKING_REFERENCE.md). |
 
 ## Recording subsequent decisions
 
