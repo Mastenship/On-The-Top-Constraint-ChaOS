@@ -1,6 +1,6 @@
 # Session Handoff
 
-**Last updated:** 2026-12-22  
+**Last updated:** 2026-12-30  
 **Phase:** Pre-implementation; map project takes priority by architect's decision  
 **Canonical reference:** `978208c41c7b3d1a3ee24c299bc21386484fdf17`
 
@@ -15,7 +15,7 @@
 
 No application code, database schema, API integration, benchmark results or assurance claims exist in this project yet. Python and SQLite were suggested in discussion; neither is a binding dependency. The first functional experiment was proposed, not yet implemented.
 
-Read [README](README.md), [architecture and scope](01_ARCHITECTURE_AND_SCOPE.md), [working plan](02_WORKING_PLAN.md) and [decision log](03_DECISION_AND_QUESTION_LOG.md). Then inspect the exact source sections implicated by the next piece of work. Prior summaries are navigation aids.
+Read [README](README.md), [architecture and scope](01_ARCHITECTURE_AND_SCOPE.md), [working plan](02_WORKING_PLAN.md), [decision log](03_DECISION_AND_QUESTION_LOG.md), and [current input/Shadow retrieval note](05_COGNITIVE_INPUT_AND_SHADOW_RETRIEVAL.md). Then inspect the exact source sections implicated by the next piece of work. Prior summaries are navigation aids.
 
 ## Suggested next ChaOS session
 
@@ -50,3 +50,14 @@ The architect clarified that lengthy SVG output and manual position tracking are
 A map must also support DM-authorized changes and change over elapsed world time. The architect's example contrasts an occupied inn, where staff may restore displaced furnishings after the character leaves, with an abandoned farmhouse, where a chair remains displaced on the later visit unless an intervening event causes another change. The assistant suggested applying time-aware world processes to the static baseline and runtime overlay, potentially using lazy resolution. That suggestion is open; no general reset rule or simulation mechanics have been adopted.
 
 **Current priority:** the architect will work on the Map Generator before beginning Stage Three ChaOS implementation. Preserve this project's initial plan and resume it when the architect returns. The exact generator/parser/renderer interface remains to be worked out with that project. No software implementation was begun, and neither the canonical ChaOS architecture nor the Map Generator repository was changed. See D13–D16 and Q10.
+
+
+### 2026-12-30 — Graphical editor, cycle ingress, distributed lift and Shadow retrieval
+
+The architect confirmed the desire to rebuild the Map Generator/parser from a fresh engineering foundation while retaining the layered human–LLM authoring spirit; move beyond SVG as the primary DM interaction toward a manipulable simple 3D/wireframe view with multiple cameras, overlays and direct environment edits. The map-first sequence remains the priority. A new [Map Generator design note](https://github.com/Mastenship/Map-Generator/blob/main/DESIGN_NOTES/WORLD_EDITOR_AND_RUNTIME_INFORMATION_FLOW.md) records the authoring/editor and runtime data-flow discussion, with a link to it in the historical map notebook. Three.js and a small two-room prototype are proposed options, not approved technology or scope constraints.
+
+ChaOS should receive the DM's character-available narrative, parsed character-specific MAP_DATA and relevant committed STATE together during cognitive processing. The DM normally does not countermand the parser, but supplies exceptional results (for example, unsupported magical sensory modalities). Character-state consequences are handled by the existing proposals and governing law. The 026 Spatial and 029 Shadow COTs have no independent SCHEME/DYNAMICS/STATE domains; they operate on existing inputs and produce bounded outputs.
+
+The architect explicitly established a Stage Three Shadow retrieval direction: request a governed heuristic scan of allocated memory below specified salience for associations relevant to current context, then inject relevant memories for recurring cognitive processing. A deterministic eligibility filter plus bounded heuristic matching, scoped injection, and measurement of result dispositions are candidate mechanisms. The salience boundary, trigger placement, retrieval algorithm and conscious-recall distinction are open.
+
+Read [05 — Cognitive input, spatial ingress and Shadow memory retrieval](05_COGNITIVE_INPUT_AND_SHADOW_RETRIEVAL.md) and [03](03_DECISION_AND_QUESTION_LOG.md) D17–D21 and Q11–Q13 for source links, explicit status labels, and further questions. These notes also identify distributed lift points and selective context assembly; no software implementation, qualification or empirical result was produced. No canonical or Stage One WIP source modules were changed. Resume map development first, then the existing proposed Stage Three engineering experiment once the architect directs the transition.
