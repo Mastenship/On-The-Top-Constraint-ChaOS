@@ -17,6 +17,8 @@ The 70-module [canonical ChaOS](../CHARACTER_OPERATING_SYSTEM/) and the [OTTC co
 3. [03 — Decision and question log](03_DECISION_AND_QUESTION_LOG.md) — established directions, assistant proposals and uncertainties.
 4. [04 — Session handoff](04_SESSION_HANDOFF.md) — where to resume, what was completed and what remains.
 
+5. [05 — Cognitive input, spatial ingress and Shadow memory retrieval](05_COGNITIVE_INPUT_AND_SHADOW_RETRIEVAL.md) — current map/parser input flow, distributed candidate lift points and the architect's governed, low-salience memory-scan direction.
+
 ## Working method
 
 Follow the existing [collaboration method](../CHARACTER_OPERATING_SYSTEM_WIP_NOTES/01_ARCHITECTURAL_METHOD.md). The human architect supplies narrative-domain judgment and approves substantive domain-law changes. LLM collaborators propose, review, implement authorized work and surface disagreements for evaluation.
