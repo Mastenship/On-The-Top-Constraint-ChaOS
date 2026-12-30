@@ -34,6 +34,16 @@ This log distinguishes discussion directions, source requirements and proposed c
 | D15 | ASSISTANT PROPOSAL | Render from the map's data with deterministic grid drawing and position tracking. Model DM-authorized environmental activity through time-aware updates to the runtime overlay, using lazy resolution where appropriate (compare [Bridging Document 03](../BRIDGING_DOCUMENTS/03%20Federated%20Governance%20and%20the%20Multi-Disciplinary%20Cognitive%20Substrate.md)). The exact maintenance rules, rendering stack, activity sources and temporal resolution remain open; elapsed time alone does not establish a restoration event. |
 | D16 | USER-ESTABLISHED | Prioritize getting the Map Generator working in its own collaboration session before beginning Stage Three ChaOS implementation. This supersedes the immediate scheduling suggestion in D12; the controlled governor experiment remains a candidate for when ChaOS work resumes. |
 
+## 2026-12-30 — Graphical rebuild, cycle ingress and Shadow retrieval
+
+| ID | Status | Item |
+| --- | --- | --- |
+| D17 | USER-ESTABLISHED | Rebuild the Map Generator/parser on a fresh engineering foundation while preserving layered, collaborative LLM-assisted environmental construction. Move away from SVG as the primary DM-facing interaction toward an interactive, simple wireframe/basic-color 3D editor with multiple camera angles, overlays and direct DM manipulation. D16 (map-first sequence) remains in force. |
+| D18 | USER-ESTABLISHED | During gameplay, deliver DM input, the parser's character-specific perceptual slice and relevant committed STATE together for ChaOS cognition. DM input ordinarily does not countermand the parser; the DM can supply exceptional observations or adjudicate unsupported mechanics such as magical X-ray vision. Character-state consequences remain governed by ChaOS. |
+| D19 | USER-ESTABLISHED | Lift substantial mechanically decidable ChaOS machinery as it matures; the LLM serves primarily as semantic proposer, with relevant information injected each cycle. Distributed candidate lift points are inventoried in [05](05_COGNITIVE_INPUT_AND_SHADOW_RETRIEVAL.md). No allocation or savings have been measured. |
+| D20 | USER-ESTABLISHED | Shadow COT Stage Three requires a specialized governed tool call during cognitive processing: heuristically scan allocated memory below a specified salience for relevance to current input and context, and inject relevant memories for recurring associative processing. Technical design is open. |
+| D21 | ASSISTANT PROPOSAL | Shared spatial data model and integrated graphical authoring; Three.js or another suitable library as a rendering candidate; purpose-scoped context assembly; deterministic Shadow memory eligibility and bounded heuristic retrieval. No technology, algorithm, allocation, schema, or salience threshold has been ratified. See [Map Generator design note](https://github.com/Mastenship/Map-Generator/blob/main/DESIGN_NOTES/WORLD_EDITOR_AND_RUNTIME_INFORMATION_FLOW.md) and [05](05_COGNITIVE_INPUT_AND_SHADOW_RETRIEVAL.md). |
+
 ## Open questions
 
 | ID | Topic | Question |
@@ -48,6 +58,10 @@ This log distinguishes discussion directions, source requirements and proposed c
 | Q08 | Empirical claims | Which comparisons would establish local conformance, independent measurement adequacy and meaningful migration gains? What remains a research question under OTTC 10 and the minimality investigation? |
 | Q09 | Spatial ingress | What data contract will join the static map/runtime overlay, observer-specific perception and ChaOS MAP_DATA? How will the DM's renderer and the parser refer to the same world geometry and object identities while maintaining authorized visibility? See the [working grid reference](https://github.com/Mastenship/Map-Generator/blob/68ebfb9053eca72c6b0c10f3a5f4ac0e963d9e78/DESIGN_NOTES/GRID_COORDINATES_AND_MAP_READING_WORKING_REFERENCE.md). |
 | Q10 | World runtime | How will DM edits, approved world events, elapsed time, maintenance activity and persistent displacements be represented so revisiting a place yields the appropriate current map? The Map Generator workstream owns discovery of these mechanisms and their DM-facing interface. |
+
+| Q11 | Cycle ingress | How are DM-permitted narrative, world revisions, character position, sensory capabilities and pertinent committed STATE synchronized in a cycle envelope without exposing hidden facts? |
+| Q12 | Shadow retrieval | Define allocated scope, ordinal salience gate, heuristic relevance, query/return contract, trigger order, per-cycle bounds, no-match/failure handling, scoped injection and independent observation. How to prevent automatic conscious recall or unsupported factual promotion? |
+| Q13 | Distributed lift and attention | Which predicates and checks are mechanically decidable, which require qualified semantic interpretation, and what state and law must reach the proposer? Measure context economy without losing requisite cues or lawful responsiveness. |
 
 ## Recording subsequent decisions
 
