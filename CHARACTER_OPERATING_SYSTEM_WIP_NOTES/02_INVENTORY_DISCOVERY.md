@@ -143,6 +143,8 @@ Review actual source modules before designing contracts; this table is navigatio
 
 ## 9. External map parser and mechanical item definitions — new discussion (2026-10-16)
 
+**Cross-references added 2026-12-31:** The parser's numbers, such as a light radius, stay behind the screen. The character receives [prose, never code](https://github.com/Mastenship/Map-Generator/blob/main/DESIGN_NOTES/CHARACTER_FACING_PROSE_AND_TURN_SEQUENCE.md); see [07](07_TURN_INPUT_AND_SHADOW_SCAN.md). For how the map describes objects, see [Semantic objects](https://github.com/Mastenship/Map-Generator/blob/main/DESIGN_NOTES/SEMANTIC_OBJECTS_AND_LIVE_DM_AUTHORING_BRAINSTORM.md). An object that moves from the map into Inventory should stay one object; see [06](06_SPATIAL_REFERENCES_AND_EFFECT_EXPIRY.md).
+
 **USER-ESTABLISHED EXAMPLE:** The human architect is building a map generator and a parser that supplies the character with **slices** of a map. `COT_SPATIAL_EMBODIMENT_PROCESSING` already accepts `MAP_DATA` as external narrative/substrate input. When a character enters darkness carrying a torch, a parser might need the torch's **effective light radius of 20 feet** to determine which parts of a dark map area are illuminated or included in the character's view. The radius is a concrete parameter another system must consume, not simply descriptive prose for the LLM.
 
 **Design consequence under discussion:** We should distinguish at least:

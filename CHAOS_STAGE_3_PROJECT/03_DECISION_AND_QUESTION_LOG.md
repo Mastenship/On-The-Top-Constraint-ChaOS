@@ -63,6 +63,8 @@ This log distinguishes discussion directions, source requirements and proposed c
 | D29 | USER-ESTABLISHED | The amount of earlier context should be adjustable: little for a routine errand, much more for a deep or important scene. |
 | D30 | USER-ESTABLISHED | A memory should not be brought back while its source is still in context, and this must work alongside recontextualizing the memory. |
 | D31 | USER-ESTABLISHED | The memory system needs to reflect changes in a memory's emotional valence. Draft wording for 018 and 050 is in [WIP note 08](../CHARACTER_OPERATING_SYSTEM_WIP_NOTES/08_MEMORY_REFRAMING_AND_CONTEXT.md). It is not yet approved or applied. |
+| D32 | USER-ESTABLISHED | Characters are created with high-salience and low-salience starting memories. The one-memory-per-cycle cap should not hinder creating a character, and explicit exceptions may be added. See [WIP note 09](../CHARACTER_OPERATING_SYSTEM_WIP_NOTES/09_STARTING_MEMORIES_AND_INSTANTIATION_EXCEPTIONS.md). Draft wording is not yet approved or applied. |
+| D33 | USER-ESTABLISHED | Anything created at instantiation is already used up. It has made the character what she is at the start of play and is not fresh evidence for a later shift. |
 
 ## Open questions
 

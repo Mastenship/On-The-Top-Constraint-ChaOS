@@ -91,7 +91,7 @@ No new commit path is needed.
 3. Should an object's wording stay the same across visits? If it does, does that reveal sameness the character has not recognized?
 4. How does the character refer to a stranger who has no `ENT_XX` yet?
 5. After a threat goes out of sight, what lets the fear ease: time, distance, a safe place, or a DM cue?
-6. Who declares a scene transition?
+6. Who declares a scene transition? A control on the DM's screen is proposed in [08](08_MEMORY_REFRAMING_AND_CONTEXT.md) and [World editor, section 7](https://github.com/Mastenship/Map-Generator/blob/main/DESIGN_NOTES/WORLD_EDITOR_AND_RUNTIME_INFORMATION_FLOW.md#7-dm-screen-controls-that-chaos-will-need).
 
 ## 4. Not decided
 

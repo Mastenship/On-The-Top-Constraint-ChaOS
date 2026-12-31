@@ -2,7 +2,8 @@
 
 **Recorded:** 2026-12-31  
 **Status:** Design discussion for a later add-on. Nothing is implemented or measured, and no canonical module changes.  
-**Builds on:** [05 — Cognitive input and Shadow retrieval](05_COGNITIVE_INPUT_AND_SHADOW_RETRIEVAL.md) and [WIP note 07 — Turn input and the Shadow memory scan](../CHARACTER_OPERATING_SYSTEM_WIP_NOTES/07_TURN_INPUT_AND_SHADOW_SCAN.md).
+**Builds on:** [05 — Cognitive input and Shadow retrieval](05_COGNITIVE_INPUT_AND_SHADOW_RETRIEVAL.md) and [WIP note 07 — Turn input and the Shadow memory scan](../CHARACTER_OPERATING_SYSTEM_WIP_NOTES/07_TURN_INPUT_AND_SHADOW_SCAN.md).  
+**Map Generator side:** the dial and the Shadow display are listed among the DM-screen controls in [World editor, section 7](https://github.com/Mastenship/Map-Generator/blob/main/DESIGN_NOTES/WORLD_EDITOR_AND_RUNTIME_INFORMATION_FLOW.md#7-dm-screen-controls-that-chaos-will-need).
 
 ## 1. Direction
 
