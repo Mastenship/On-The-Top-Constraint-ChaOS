@@ -42,6 +42,8 @@ A parser result is evidence, not itself a psychological conclusion. ChaOS interp
 
 **OPEN:** Exact cycle envelope, world and STATE snapshot identifiers, authority and timing of changes between cycles, same-cycle capability changes, sensory profiles and MAP_DATA encoding. Synchronizing these sources is a proposed interface discipline; the present Spatial COT does not prescribe a complete machine schema. The map must remain richer than the current COT's immediate consumption needs.
 
+**USER-ESTABLISHED (2026-12-31):** The character LLM must not be handed JSON or similar code as its picture of the environment. The parser side ends by producing prose as semantically rich and stable as the DM's own input, married to that input every turn. See [WIP note 07](../CHARACTER_OPERATING_SYSTEM_WIP_NOTES/07_TURN_INPUT_AND_SHADOW_SCAN.md) and the [Map Generator companion](https://github.com/Mastenship/Map-Generator/blob/main/DESIGN_NOTES/CHARACTER_FACING_PROSE_AND_TURN_SEQUENCE.md).
+
 ## 3. Distributed candidate lift points
 
 The existing architecture exposes numerous lift points; do not equate a file or a COT with one indivisible implementation component. The following are source-guided candidates, not an adopted allocation or implementation claim.
@@ -67,6 +69,8 @@ A mechanically bounded consequence must not be confused with the semantic predic
 **CORPUS-ESTABLISHED:** [029 — Shadow COT](../CHARACTER_OPERATING_SYSTEM/029_COT_SHADOW_COT.txt) has no separate persistent Shadow SCHEME, DYNAMICS or STATE. It consumes ambient/spatial cues, memory, body and temporary modifiers, and allows low-priority gut feelings, symbolic resonances and intrusive impulses. It may propose only soft temporary overlays, with associative mechanisms using SPECULATION and UNJUSTIFIED_LEAP. An isolated ambient cue is insufficient; firing discipline requires supporting association, recurrent loading or suppressed drive; output strength is bounded and at most one of each named impulse type may be produced in a cycle. It uses the ordinary proposal/impulse/trace surfaces and shared modifier law. The Shadow COT models narrative cognition, not a claim to mechanistically implement a human subconscious.
 
 [018 — SCHEME_MEMORY](../CHARACTER_OPERATING_SYSTEM/018_SCHEME_MEMORY.txt) already provides MEM_XX identity, MEMORY_METADATA (including SALIENCE and EMOTIONAL_VALENCE), NARRATIVE_CONTENT (CORE_EVENT_SUMMARY, SENSORY_IMPRINT, INTERNAL_MONOLOGUE_EXCERPT) and SYSTEM_LINKAGE. [050](../CHARACTER_OPERATING_SYSTEM/050_DYNAMICS_MEMORY.txt) provides decay and reconsolidation rules; decay changes salience rather than silently deleting memories. [003](../CHARACTER_OPERATING_SYSTEM/003_CANONICAL_TOKEN_DICTIONARY.txt) defines QUALITATIVE_INTENSITY as the ordered bands MINIMAL, LOW, MODERATE, HIGH, EXTREME. No new memory schema or dedicated Shadow state is required merely to investigate the retrieval function.
+
+**USER-ESTABLISHED (2026-12-31):** The scan is called by the LLM after the parser has combined the DM's input with the environment, and uses cues from both to see whether Shadow should fire. [WIP note 07](../CHARACTER_OPERATING_SYSTEM_WIP_NOTES/07_TURN_INPUT_AND_SHADOW_SCAN.md) proposes its place in the turn, and returning only a memory's impression rather than the event.
 
 ### Candidate tool mechanism — ASSISTANT PROPOSAL
 

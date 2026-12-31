@@ -19,6 +19,7 @@ Keep these notes **outside the WIP module folder and its load-order table of con
 4. [04 — Research anchors](04_RESEARCH_ANCHORS.md) — research lineages and candidate distinctions for adjudicating the ontology of each backlog item; records the 2026-12-09 embodiment and deferral ("Asynchronous Processing") clarifications.
 5. [05 — Place memory](05_PLACE_MEMORY.md) — what the character knows about places it has been; paired with the Map Generator's [last-seen place record](https://github.com/Mastenship/Map-Generator/blob/main/DESIGN_NOTES/LAST_SEEN_PLACE_RECORD.md).
 6. [06 — Spatial references and ending spatial effects](06_SPATIAL_REFERENCES_AND_EFFECT_EXPIRY.md) — how the character points at a place or object, and when fear or comfort tied to a place should end; paired with the Map Generator's [condition reports](https://github.com/Mastenship/Map-Generator/blob/main/DESIGN_NOTES/SPATIAL_REFERENCES_AND_CONDITION_REPORTS.md).
+7. [07 — Turn input and the Shadow memory scan](07_TURN_INPUT_AND_SHADOW_SCAN.md) — **the environment reaches the character as prose, never as code**; the order of a turn; how low-salience memories are scanned for the Shadow COT. Paired with the Map Generator's [character-facing prose note](https://github.com/Mastenship/Map-Generator/blob/main/DESIGN_NOTES/CHARACTER_FACING_PROSE_AND_TURN_SEQUENCE.md).
 
 ## Interpretation and maintenance
 

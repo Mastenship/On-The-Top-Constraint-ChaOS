@@ -44,6 +44,14 @@ This log distinguishes discussion directions, source requirements and proposed c
 | D20 | USER-ESTABLISHED | Shadow COT Stage Three requires a specialized governed tool call during cognitive processing: heuristically scan allocated memory below a specified salience for relevance to current input and context, and inject relevant memories for recurring associative processing. Technical design is open. |
 | D21 | ASSISTANT PROPOSAL | Shared spatial data model and integrated graphical authoring; Three.js or another suitable library as a rendering candidate; purpose-scoped context assembly; deterministic Shadow memory eligibility and bounded heuristic retrieval. No technology, algorithm, allocation, schema, or salience threshold has been ratified. See [Map Generator design note](https://github.com/Mastenship/Map-Generator/blob/main/DESIGN_NOTES/WORLD_EDITOR_AND_RUNTIME_INFORMATION_FLOW.md) and [05](05_COGNITIVE_INPUT_AND_SHADOW_RETRIEVAL.md). |
 
+## 2026-12-31 — Prose at the character boundary, turn order and Shadow scan
+
+| ID | Status | Item |
+| --- | --- | --- |
+| D22 | USER-ESTABLISHED | The LLM playing the character is never handed JSON, object IDs, coordinates or similar code as its picture of the environment. The parser side's last step is prose as semantically rich and stable as the DM's own input. This supersedes the `OBJ_07`-style labels first proposed on 2026-12-31. See [WIP note 07](../CHARACTER_OPERATING_SYSTEM_WIP_NOTES/07_TURN_INPUT_AND_SHADOW_SCAN.md) and the [Map Generator companion](https://github.com/Mastenship/Map-Generator/blob/main/DESIGN_NOTES/CHARACTER_FACING_PROSE_AND_TURN_SEQUENCE.md). |
+| D23 | USER-ESTABLISHED | Every turn, the DM's input runs through the parser first and is married to the environmental details. The LLM is then expected to call for a heuristic scan of low-salience memories, using the input and environmental cues, to see whether the Shadow COT should fire. Extends D18 and D20. |
+| D24 | ASSISTANT PROPOSAL | Keep the scan on the ChaOS side, separate from the parser. Run it before Priority 04 and detect a skipped call. Return only the memory's impression and hold back the event. The cutoff, cue selection and result limit are open (Q12). |
+
 ## Open questions
 
 | ID | Topic | Question |
