@@ -17,6 +17,8 @@ Keep these notes **outside the WIP module folder and its load-order table of con
 2. [02 — Inventory discovery](02_INVENTORY_DISCOVERY.md) — the principal active design conversation; established directions and unresolved questions.
 3. [03 — Capability backlog](03_CAPABILITY_BACKLOG.md) — other future character capabilities and possible inventory dependencies.
 4. [04 — Research anchors](04_RESEARCH_ANCHORS.md) — research lineages and candidate distinctions for adjudicating the ontology of each backlog item; records the 2026-12-09 embodiment and deferral ("Asynchronous Processing") clarifications.
+5. [05 — Place memory](05_PLACE_MEMORY.md) — what the character knows about places it has been; paired with the Map Generator's [last-seen place record](https://github.com/Mastenship/Map-Generator/blob/main/DESIGN_NOTES/LAST_SEEN_PLACE_RECORD.md).
+6. [06 — Spatial references and ending spatial effects](06_SPATIAL_REFERENCES_AND_EFFECT_EXPIRY.md) — how the character points at a place or object, and when fear or comfort tied to a place should end; paired with the Map Generator's [condition reports](https://github.com/Mastenship/Map-Generator/blob/main/DESIGN_NOTES/SPATIAL_REFERENCES_AND_CONDITION_REPORTS.md).
 
 ## Interpretation and maintenance
 
