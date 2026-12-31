@@ -59,6 +59,10 @@ See [06_SPATIAL_REFERENCES_AND_EFFECT_EXPIRY.md](06_SPATIAL_REFERENCES_AND_EFFEC
 
 See [08_MEMORY_REFRAMING_AND_CONTEXT.md](08_MEMORY_REFRAMING_AND_CONTEXT.md). The architect wants the memory system to reflect changes in a memory's emotional valence. Current rules let a memory's story be reframed but lock its feeling. The change would touch modules 018 and 050 in the WIP architecture. Draft wording is in the note and has not been applied.
 
+## Instantiation exceptions for starting memories — RECORDED DIRECTION (2026-12-31)
+
+See [09_STARTING_MEMORIES_AND_INSTANTIATION_EXCEPTIONS.md](09_STARTING_MEMORIES_AND_INSTANTIATION_EXCEPTIONS.md). Characters are created with a set of high-salience and low-salience memories. The architect may want explicit exceptions so that the one-memory-per-cycle cap and salience minimum do not block them during setup. Draft wording for 041, 004 and 018 is in the note and has not been applied.
+
 ## Design order
 
 Inventory is the present exploration topic. The remaining list is a **backlog, not a mandated sequence**. Dependencies will become clearer as the human architect evaluates concrete DM scenarios. No subsystem here has been canonically registered.
