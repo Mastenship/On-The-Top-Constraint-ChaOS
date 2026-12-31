@@ -47,6 +47,10 @@ A potential `OBL_XX` is **only an assistant-side candidate**, not an approved re
 
 **2026-12-09 (evening) — USER-ESTABLISHED:** Deferred processing is a domain function of the character, not an OTTC invariant. A resurfaced deferral is re-evaluated against the character's present STATE, not the state in which it was deferred. Deferrals carry a "WHY?" reason code, and any sufficiently powerful hypothesis machine would own its deferral reason codes. Directions and assistant proposals: [04 — Research anchors](04_RESEARCH_ANCHORS.md), section 8.
 
+## Place memory — RECORDED DIRECTION (2026-12-31)
+
+See [05_PLACE_MEMORY.md](05_PLACE_MEMORY.md). The architect wants memory of locations recorded and connected to the Map Generator. The character currently has no reliable record of ordinary layout once it leaves a room. The candidate is a last-seen place record, kept by the map runtime and allowed to go stale, with significant events remaining ordinary `MEM_XX` memories. Whether any of it belongs inside ChaOS is open. Parser side: [Map Generator companion note](https://github.com/Mastenship/Map-Generator/blob/main/DESIGN_NOTES/LAST_SEEN_PLACE_RECORD.md).
+
 ## Design order
 
 Inventory is the present exploration topic. The remaining list is a **backlog, not a mandated sequence**. Dependencies will become clearer as the human architect evaluates concrete DM scenarios. No subsystem here has been canonically registered.
