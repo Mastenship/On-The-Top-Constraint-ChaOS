@@ -59,7 +59,9 @@ This is a candidate answer to the isolation question in Stage Three 05.
 2. Who chooses the cues: the LLM, the software, or both?
 3. When does a faint impression become real recall? Repetition, a stronger cue, or a DM decision are candidates.
 4. How many matches should come back at most?
-5. Should the DM see on screen that Shadow found something?
+5. How should the DM's screen show what Shadow found? The architect wants the DM to be able to see it (D27).
+
+How much stays in context, and how ordinary recall relates to this scan, are covered in [Stage Three 06](../CHAOS_STAGE_3_PROJECT/06_CONTEXT_AND_MEMORY_RETRIEVAL.md).
 
 ## 6. Not decided
 

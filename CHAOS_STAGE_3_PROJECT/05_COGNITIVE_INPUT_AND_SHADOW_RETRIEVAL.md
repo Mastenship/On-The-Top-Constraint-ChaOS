@@ -70,7 +70,7 @@ A mechanically bounded consequence must not be confused with the semantic predic
 
 [018 — SCHEME_MEMORY](../CHARACTER_OPERATING_SYSTEM/018_SCHEME_MEMORY.txt) already provides MEM_XX identity, MEMORY_METADATA (including SALIENCE and EMOTIONAL_VALENCE), NARRATIVE_CONTENT (CORE_EVENT_SUMMARY, SENSORY_IMPRINT, INTERNAL_MONOLOGUE_EXCERPT) and SYSTEM_LINKAGE. [050](../CHARACTER_OPERATING_SYSTEM/050_DYNAMICS_MEMORY.txt) provides decay and reconsolidation rules; decay changes salience rather than silently deleting memories. [003](../CHARACTER_OPERATING_SYSTEM/003_CANONICAL_TOKEN_DICTIONARY.txt) defines QUALITATIVE_INTENSITY as the ordered bands MINIMAL, LOW, MODERATE, HIGH, EXTREME. No new memory schema or dedicated Shadow state is required merely to investigate the retrieval function.
 
-**USER-ESTABLISHED (2026-12-31):** The scan is called by the LLM after the parser has combined the DM's input with the environment, and uses cues from both to see whether Shadow should fire. [WIP note 07](../CHARACTER_OPERATING_SYSTEM_WIP_NOTES/07_TURN_INPUT_AND_SHADOW_SCAN.md) proposes its place in the turn, and returning only a memory's impression rather than the event.
+**USER-ESTABLISHED (2026-12-31):** The scan is called by the LLM after the parser has combined the DM's input with the environment, and uses cues from both to see whether Shadow should fire. [WIP note 07](../CHARACTER_OPERATING_SYSTEM_WIP_NOTES/07_TURN_INPUT_AND_SHADOW_SCAN.md) proposes its place in the turn, and returning only a memory's impression rather than the event. [06](06_CONTEXT_AND_MEMORY_RETRIEVAL.md) covers how this depends on what is left in context, and how ordinary recall could share the same search.
 
 ### Candidate tool mechanism — ASSISTANT PROPOSAL
 

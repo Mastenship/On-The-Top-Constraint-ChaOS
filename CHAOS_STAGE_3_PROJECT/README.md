@@ -18,6 +18,7 @@ The 70-module [canonical ChaOS](../CHARACTER_OPERATING_SYSTEM/) and the [OTTC co
 4. [04 — Session handoff](04_SESSION_HANDOFF.md) — where to resume, what was completed and what remains.
 
 5. [05 — Cognitive input, spatial ingress and Shadow memory retrieval](05_COGNITIVE_INPUT_AND_SHADOW_RETRIEVAL.md) — current map/parser input flow, distributed candidate lift points and the architect's governed, low-salience memory-scan direction.
+6. [06 — Context, fresh instancing and memory retrieval](06_CONTEXT_AND_MEMORY_RETRIEVAL.md) — how much stays in context versus what is retrieved, ordinary recall beside the Shadow scan, and what the Semantic Abacus needs recorded.
 
 ## Working method
 

@@ -1,6 +1,6 @@
 # Session Handoff
 
-**Last updated:** 2026-12-30  
+**Last updated:** 2026-12-31  
 **Phase:** Pre-implementation; map project takes priority by architect's decision  
 **Canonical reference:** `978208c41c7b3d1a3ee24c299bc21386484fdf17`
 
@@ -61,3 +61,7 @@ ChaOS should receive the DM's character-available narrative, parsed character-sp
 The architect explicitly established a Stage Three Shadow retrieval direction: request a governed heuristic scan of allocated memory below specified salience for associations relevant to current context, then inject relevant memories for recurring cognitive processing. A deterministic eligibility filter plus bounded heuristic matching, scoped injection, and measurement of result dispositions are candidate mechanisms. The salience boundary, trigger placement, retrieval algorithm and conscious-recall distinction are open.
 
 Read [05 — Cognitive input, spatial ingress and Shadow memory retrieval](05_COGNITIVE_INPUT_AND_SHADOW_RETRIEVAL.md) and [03](03_DECISION_AND_QUESTION_LOG.md) D17–D21 and Q11–Q13 for source links, explicit status labels, and further questions. These notes also identify distributed lift points and selective context assembly; no software implementation, qualification or empirical result was produced. No canonical or Stage One WIP source modules were changed. Resume map development first, then the existing proposed Stage Three engineering experiment once the architect directs the transition.
+
+### 2026-12-31 — Prose boundary, turn order, context and memory retrieval
+
+Notes only; no software was built and no canonical or WIP modules changed. Added WIP notes [05](../CHARACTER_OPERATING_SYSTEM_WIP_NOTES/05_PLACE_MEMORY.md), [06](../CHARACTER_OPERATING_SYSTEM_WIP_NOTES/06_SPATIAL_REFERENCES_AND_EFFECT_EXPIRY.md) and [07](../CHARACTER_OPERATING_SYSTEM_WIP_NOTES/07_TURN_INPUT_AND_SHADOW_SCAN.md), each paired with a Map Generator note, and Stage Three note [06](06_CONTEXT_AND_MEMORY_RETRIEVAL.md). See D22 to D28 and Q14. The rule to carry forward is that the character receives the environment as rich, steady prose, never as code. The map-first sequence still holds. The proposed next step is the two-room map prototype, which the architect has not yet approved.
