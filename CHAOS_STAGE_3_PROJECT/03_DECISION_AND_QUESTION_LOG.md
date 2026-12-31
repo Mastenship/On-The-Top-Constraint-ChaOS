@@ -60,6 +60,9 @@ This log distinguishes discussion directions, source requirements and proposed c
 | D26 | USER-ESTABLISHED | Fresh instancing for each output is under consideration. Balance what stays in context against what is retrieved, and keep context readable by the Semantic Abacus. |
 | D27 | USER-ESTABLISHED | The DM should be able to see which memory the Shadow scan found. The character only feels it. |
 | D28 | ASSISTANT PROPOSAL | Treat fresh instancing as a recorded setting: how many recent turns are sent again. Keep that number small, save exactly what was sent each turn, and give one search two doors, ordinary recall and Shadow. See [06](06_CONTEXT_AND_MEMORY_RETRIEVAL.md). |
+| D29 | USER-ESTABLISHED | The amount of earlier context should be adjustable: little for a routine errand, much more for a deep or important scene. |
+| D30 | USER-ESTABLISHED | A memory should not be brought back while its source is still in context, and this must work alongside recontextualizing the memory. |
+| D31 | USER-ESTABLISHED | The memory system needs to reflect changes in a memory's emotional valence. Draft wording for 018 and 050 is in [WIP note 08](../CHARACTER_OPERATING_SYSTEM_WIP_NOTES/08_MEMORY_REFRAMING_AND_CONTEXT.md). It is not yet approved or applied. |
 
 ## Open questions
 

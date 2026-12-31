@@ -56,6 +56,8 @@ With most model APIs, the model keeps nothing between calls. The program sends t
 
 A starting point to test is committed state, retrieved memories, a small number of recent turns, and the new passage, with the newest material last.
 
+**Follow-up (2026-12-31):** The architect wants this dial to be adjustable by scene, and memories that are still in context left out of retrieval. [WIP note 08](../CHARACTER_OPERATING_SYSTEM_WIP_NOTES/08_MEMORY_REFRAMING_AND_CONTEXT.md) works through both, along with reframing a memory while its source is still in context.
+
 ## 5. What this means for the Semantic Abacus
 
 [Bridging Document 06](<../BRIDGING_DOCUMENTS/06 The Semantic Abacus From Governed Meaning to Longitudinal Measurement.md>) already asks for this. Section 7 calls for retaining "the actual generative context supplied at each invocation," and says truncation and retrieval must be recorded too. Section 8 describes branching: restore a checkpoint and change one condition, which may be the supplied context.
