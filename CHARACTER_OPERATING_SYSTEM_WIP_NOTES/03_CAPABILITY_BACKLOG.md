@@ -51,6 +51,10 @@ A potential `OBL_XX` is **only an assistant-side candidate**, not an approved re
 
 See [05_PLACE_MEMORY.md](05_PLACE_MEMORY.md). The architect wants memory of locations recorded and connected to the Map Generator. The character currently has no reliable record of ordinary layout once it leaves a room. The candidate is a last-seen place record, kept by the map runtime and allowed to go stale, with significant events remaining ordinary `MEM_XX` memories. Whether any of it belongs inside ChaOS is open. Parser side: [Map Generator companion note](https://github.com/Mastenship/Map-Generator/blob/main/DESIGN_NOTES/LAST_SEEN_PLACE_RECORD.md).
 
+## Spatial references and ending spatial effects — RECORDED DIRECTION (2026-12-31)
+
+See [06_SPATIAL_REFERENCES_AND_EFFECT_EXPIRY.md](06_SPATIAL_REFERENCES_AND_EFFECT_EXPIRY.md). Two problems the architect identified as important. The character has no canonical way to name a place or object it acts on. Effects such as hypervigilance end on spatial conditions that a map could check, but checking the true map instead of the character's perception would leak hidden facts. Parser side: [Map Generator companion note](https://github.com/Mastenship/Map-Generator/blob/main/DESIGN_NOTES/SPATIAL_REFERENCES_AND_CONDITION_REPORTS.md).
+
 ## Design order
 
 Inventory is the present exploration topic. The remaining list is a **backlog, not a mandated sequence**. Dependencies will become clearer as the human architect evaluates concrete DM scenarios. No subsystem here has been canonically registered.

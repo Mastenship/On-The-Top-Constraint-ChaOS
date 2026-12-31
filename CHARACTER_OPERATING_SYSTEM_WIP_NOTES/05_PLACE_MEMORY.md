@@ -88,7 +88,7 @@ Keep this distinct from the [governed Shadow retrieval](../CHAOS_STAGE_3_PROJECT
 1. Is option A, B, C, or a combination right for the character domain?
 2. Should place knowledge fade or distort? If so, that part probably belongs in ChaOS. Would it be fair, when a human player can keep a sketch?
 3. Does the character always notice that something changed, or does noticing need a DM check?
-4. How does the character refer to a place or object? 026 keeps spatial references in `JUSTIFICATION` until a canonical spatial ID namespace exists. A place link on `MEM_XX` would need one.
+4. How does the character refer to a place or object? 026 keeps spatial references in `JUSTIFICATION` until a canonical spatial ID namespace exists. A place link on `MEM_XX` would need one. See [06](06_SPATIAL_REFERENCES_AND_EFFECT_EXPIRY.md).
 5. How are places the character was only *told* about kept apart from places it has seen?
 6. How much of the record should reach the character each cycle?
 
