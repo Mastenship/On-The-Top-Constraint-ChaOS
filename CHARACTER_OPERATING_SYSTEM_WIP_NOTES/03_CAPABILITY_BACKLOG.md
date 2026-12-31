@@ -61,7 +61,7 @@ See [08_MEMORY_REFRAMING_AND_CONTEXT.md](08_MEMORY_REFRAMING_AND_CONTEXT.md). Th
 
 ## Instantiation exceptions for starting memories — RECORDED DIRECTION (2026-12-31)
 
-See [09_STARTING_MEMORIES_AND_INSTANTIATION_EXCEPTIONS.md](09_STARTING_MEMORIES_AND_INSTANTIATION_EXCEPTIONS.md). Characters are created with a set of high-salience and low-salience memories. The architect may want explicit exceptions so that the one-memory-per-cycle cap and salience minimum do not block them during setup. Draft wording for 041, 004 and 018 is in the note and has not been applied.
+See [09_STARTING_MEMORIES_AND_INSTANTIATION_EXCEPTIONS.md](09_STARTING_MEMORIES_AND_INSTANTIATION_EXCEPTIONS.md). Characters are created with a set of high-salience and low-salience memories. The architect may want explicit exceptions so that the one-memory-per-cycle cap and salience minimum do not block them during setup. Starting memories count as already used up and are not fresh evidence for a shift. Draft wording for 041, 004, 018, 044 and 046 is in the note and has not been applied.
 
 ## Design order
 

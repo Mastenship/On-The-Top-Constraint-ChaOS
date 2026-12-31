@@ -23,6 +23,11 @@ Keep these notes **outside the WIP module folder and its load-order table of con
 8. [08 — Memory reframing and what is still on the page](08_MEMORY_REFRAMING_AND_CONTEXT.md) — the adjustable context dial, not repeating memories the character can still read, reframing a memory, and draft wording that would let its feeling change.
 9. [09 — Starting memories and instantiation exceptions](09_STARTING_MEMORIES_AND_INSTANTIATION_EXCEPTIONS.md) — **read before helping to create a character**: starting memories are not limited to one per cycle, may be low salience, and may be ordinary.
 
+## Related workstreams
+
+- **[Map Generator](https://github.com/Mastenship/Map-Generator/blob/main/README.md)** — builds the world the character perceives, and comes first. Its README has a table pairing its notes with these. Notes 05, 06, 07 and 08 each have a counterpart there, and so does section 9 of note 02. If you change one side, check the other.
+- **[Stage Three project](../CHAOS_STAGE_3_PROJECT/README.md)** — moving ChaOS into software. Its [decision log](../CHAOS_STAGE_3_PROJECT/03_DECISION_AND_QUESTION_LOG.md) also records decisions made in these notes.
+
 ## Interpretation and maintenance
 
 - **USER-ESTABLISHED** records ideas explicitly introduced or clarified by the human ChaOS architect. It does not mean a complete schema has been approved.
@@ -35,3 +40,5 @@ Keep these notes **outside the WIP module folder and its load-order table of con
 ## Current implementation status
 
 The WIP architecture initially contains an exact copy of the 70 stable ChaOS modules. As of these notes (2026-10-16), **no inventory module or inventory canonical vocabulary has been drafted or committed**.
+
+As of 2026-12-31 the WIP modules are still an exact copy of the stable ones. Notes 08 and 09 hold draft wording that has not been applied.

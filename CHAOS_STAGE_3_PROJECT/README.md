@@ -8,7 +8,7 @@
 
 Develop an executable, externally governed version of ChaOS, with an LLM API as a candidate source of stochastic cognition. Carry the existing constitutional and narrative distinctions across the Stage Two migration into Stage Three deterministic authority. Use this directory to preserve the project’s reasoning and progress across successive LLM collaboration sessions.
 
-The 70-module [canonical ChaOS](../CHARACTER_OPERATING_SYSTEM/) and the [OTTC corpus](../OTTC/) remain the reference architecture. The [Stage One WIP architecture](../CHARACTER_OPERATING_SYSTEM_WIP/) and its [design notes](../CHARACTER_OPERATING_SYSTEM_WIP_NOTES/) are separate workstreams. This project is outside the ChaOS load order. Its notes and experiments do not amend the canonical architecture.
+The 70-module [canonical ChaOS](../CHARACTER_OPERATING_SYSTEM/) and the [OTTC corpus](../OTTC/) remain the reference architecture. The [Stage One WIP architecture](../CHARACTER_OPERATING_SYSTEM_WIP/) and its [design notes](../CHARACTER_OPERATING_SYSTEM_WIP_NOTES/) are separate workstreams. The [Map Generator](https://github.com/Mastenship/Map-Generator/blob/main/README.md) comes first and supplies the world the character perceives; its README pairs its notes with these. This project is outside the ChaOS load order. Its notes and experiments do not amend the canonical architecture.
 
 ## Starting documents
 

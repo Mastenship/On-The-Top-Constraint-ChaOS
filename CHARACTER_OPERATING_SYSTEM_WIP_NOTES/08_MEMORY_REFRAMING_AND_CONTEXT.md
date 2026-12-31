@@ -2,7 +2,8 @@
 
 **Recorded:** 2026-12-31  
 **Status:** Design discussion for the future of ChaOS. No stable or WIP module has been changed. Section 5 holds draft wording that is ready to apply if the architect approves it.  
-**Builds on:** [Stage Three 06 — Context, fresh instancing and memory retrieval](../CHAOS_STAGE_3_PROJECT/06_CONTEXT_AND_MEMORY_RETRIEVAL.md) and [07 — Turn input and the Shadow memory scan](07_TURN_INPUT_AND_SHADOW_SCAN.md).
+**Builds on:** [Stage Three 06 — Context, fresh instancing and memory retrieval](../CHAOS_STAGE_3_PROJECT/06_CONTEXT_AND_MEMORY_RETRIEVAL.md) and [07 — Turn input and the Shadow memory scan](07_TURN_INPUT_AND_SHADOW_SCAN.md).  
+**Map Generator side:** the dial and the end-of-scene control belong on the DM's screen. See [World editor, section 7](https://github.com/Mastenship/Map-Generator/blob/main/DESIGN_NOTES/WORLD_EDITOR_AND_RUNTIME_INFORMATION_FLOW.md#7-dm-screen-controls-that-chaos-will-need).
 
 "On the page" here means still readable in the context sent to the LLM.
 
