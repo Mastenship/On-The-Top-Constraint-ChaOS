@@ -52,6 +52,15 @@ This log distinguishes discussion directions, source requirements and proposed c
 | D23 | USER-ESTABLISHED | Every turn, the DM's input runs through the parser first and is married to the environmental details. The LLM is then expected to call for a heuristic scan of low-salience memories, using the input and environmental cues, to see whether the Shadow COT should fire. Extends D18 and D20. |
 | D24 | ASSISTANT PROPOSAL | Keep the scan on the ChaOS side, separate from the parser. Run it before Priority 04 and detect a skipped call. Return only the memory's impression and hold back the event. The cutoff, cue selection and result limit are open (Q12). |
 
+## 2026-12-31 — Context, fresh instancing and memory retrieval
+
+| ID | Status | Item |
+| --- | --- | --- |
+| D25 | USER-ESTABLISHED | Memory scanning is a program separate from the map parser and a later add-on. Ordinary memory retrieval will probably use the same kind of system as the Shadow scan, through several governed tool calls driven by the cues and the current context. |
+| D26 | USER-ESTABLISHED | Fresh instancing for each output is under consideration. Balance what stays in context against what is retrieved, and keep context readable by the Semantic Abacus. |
+| D27 | USER-ESTABLISHED | The DM should be able to see which memory the Shadow scan found. The character only feels it. |
+| D28 | ASSISTANT PROPOSAL | Treat fresh instancing as a recorded setting: how many recent turns are sent again. Keep that number small, save exactly what was sent each turn, and give one search two doors, ordinary recall and Shadow. See [06](06_CONTEXT_AND_MEMORY_RETRIEVAL.md). |
+
 ## Open questions
 
 | ID | Topic | Question |
@@ -69,6 +78,7 @@ This log distinguishes discussion directions, source requirements and proposed c
 | Q11 | Cycle ingress | How are DM-permitted narrative, world revisions, character position, sensory capabilities and pertinent committed STATE synchronized in a cycle envelope without exposing hidden facts? |
 | Q12 | Shadow retrieval | Define allocated scope, ordinal salience gate, heuristic relevance, query/return contract, trigger order, per-cycle bounds, no-match/failure handling, scoped injection and independent observation. How to prevent automatic conscious recall or unsupported factual promotion? |
 | Q13 | Distributed lift and attention | Which predicates and checks are mechanically decidable, which require qualified semantic interpretation, and what state and law must reach the proposer? Measure context economy without losing requisite cues or lawful responsiveness. |
+| Q14 | Context balance | How many recent turns stay in full, what replaces the rest, and how is the setting recorded so that a change in context is not read as a change in the character? See [06](06_CONTEXT_AND_MEMORY_RETRIEVAL.md). |
 
 ## Recording subsequent decisions
 
